@@ -1,0 +1,337 @@
+<!-- oobb-presentation:start -->
+# Oobb Part Plate L 9 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc
+
+AI-generated images and instructions. Errors possible.
+
+## Summary
+
+Parametric OOBB L plates, upright brackets and angle variants for modular mounting.
+
+This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+
+![CAD preview](3dpr_presentation.png)
+
+## Details
+
+**Full OOMP ID:** `oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc`
+
+[Part folder](./) · [OOBB navigation](../../navigation_oobb/)
+
+| Field | Value |
+| --- | --- |
+| Angle Max | 180 |
+| Arc Radius | 37.5 |
+| Arc Style | full_arc |
+| Depth | 15 |
+| Height | 1 |
+| Oobb Name | plate_l |
+| Thickness | 15 |
+| Width | 9 |
+| Taxonomy | oobb / part / plate_l / 9_width / 1_height / 15_mm_depth / 180_degree_max / full_arc |
+
+<details>
+<summary>Full part details: all working.yaml fields</summary>
+
+```yaml
+angle_max: 180
+arc_radius: 37.5
+arc_style: full_arc
+bip_39_2_word_array:
+- glue
+- frozen
+bip_39_2_word_no_space: gluefrozen
+bip_39_2_word_space: glue frozen
+bip_39_2_word_underscore: glue_frozen
+bip_39_3_word_array:
+- glue
+- frozen
+- divide
+bip_39_3_word_no_space: gluefrozendivide
+bip_39_3_word_space: glue frozen divide
+bip_39_3_word_underscore: glue_frozen_divide
+bip_39_full_array:
+- glue
+- frozen
+- divide
+- soul
+- security
+- dirt
+- snack
+- mechanic
+- issue
+- female
+- ability
+- find
+bip_39_full_no_space: gluefrozendividesoulsecuritydirtsnackmechanicissuefemaleabilityfind
+bip_39_full_space: glue frozen divide soul security dirt snack mechanic issue female
+  ability find
+bip_39_full_underscore: glue_frozen_divide_soul_security_dirt_snack_mechanic_issue_female_ability_find
+classification: oobb
+color: ''
+description_extra: ''
+description_main: 9_width_1_height_15_mm_depth_180_degree_max_full_arc
+directory: parts/oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc
+height: 1
+id: oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc
+id_no_class: part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc
+id_no_size: 9_width_1_height_15_mm_depth_180_degree_max_full_arc
+id_no_type: plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc
+id_oobb: oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc
+kwargs:
+  angle_max: 180
+  arc_radius: 37.5
+  arc_style: full_arc
+  depth: 15
+  filter: ''
+  generate_stl: false
+  height: 1
+  modes:
+  - 3dpr
+  navigation: false
+  oobb_name: plate_l
+  oomp_description_extra: ''
+  oomp_description_main: plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc
+  oomp_mode: project
+  oomp_run: false
+  overwrite: true
+  thickness: 15
+  typ: fast
+  type: default_plate_l
+  width: 9
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc
+manufacturer: ''
+md5: 63ebb4ffe7dc2c7d73445176aa9c00ab
+md5_10: 63ebb4ffe7
+md5_10_upper: 63EBB4FFE7
+md5_5: 63ebb
+md5_5_upper: 63EBB
+md5_6: 63ebb4
+md5_6_alpha: 3wcs4
+md5_6_alpha_upper: 3WCS4
+md5_6_upper: 63EBB4
+name: plate_l
+name_no_class: Part Plate L 9 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc
+name_no_size: 9 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc
+name_no_type: Plate L 9 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc
+name_proper: Oobb Part Plate L 9 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc
+name_space: oobb part plate l 9 width 1 height 15 mm depth 180 degree max full arc
+name_upper: OOBB PART PLATE L 9 WIDTH 1 HEIGHT 15 MM DEPTH 180 DEGREE MAX FULL ARC
+oobb_details:
+  angle_max: 180
+  arc_radius: 37.5
+  arc_style: full_arc
+  depth: 15
+  height: 1
+  oobb_name: plate_l
+  thickness: 15
+  width: 9
+oobb_name: plate_l
+oomlout_ai_roboclick_1:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      angle_max: 180
+      arc_radius: 37.5
+      arc_style: full_arc
+      classification: oobb
+      color: ''
+      description_extra: ''
+      description_main: 9_width_1_height_15_mm_depth_180_degree_max_full_arc
+      directory: parts\oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc
+      height: 1
+      manufacturer: ''
+      name: oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc
+      name_proper: Oobb Part Plate L 9 Width 1 Height 15 Mm Depth 180 Degree Max Full
+        Arc
+      name_space: oobb part plate l 9 width 1 height 15 mm depth 180 degree max full
+        arc
+      name_upper: OOBB PART PLATE L 9 WIDTH 1 HEIGHT 15 MM DEPTH 180 DEGREE MAX FULL
+        ARC
+      oobb_details:
+        angle_max: 180
+        arc_radius: 37.5
+        arc_style: full_arc
+        depth: 15
+        height: 1
+        oobb_name: plate_l
+        thickness: 15
+        width: 9
+      part_number: ''
+      size: plate_l
+      taxonomy_1: oobb
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: part
+      taxonomy_3: plate_l
+      taxonomy_4: 9_width
+      taxonomy_5: 1_height
+      taxonomy_6: 15_mm_depth
+      taxonomy_7: 180_degree_max
+      taxonomy_8: full_arc
+      taxonomy_9: ''
+      thickness: 15
+      type: part
+      url_chat: ''
+      width: 9
+    dict_data_files: {}
+    dict_data_files_exists: {}
+    file_output: label_oomp.svg
+    file_template: C:\gh\oomlout_oobb_part_plate_l_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    search_and_replace: []
+  file_test: label_oomp.pdf
+  retries_until_complete: 0
+oomp_key: oomp_oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc
+part_number: ''
+project_name: C:\gh\oomlout_oobb_part_plate_l_version_5
+size: plate_l
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: plate_l
+taxonomy_3_capital: Plate L
+taxonomy_3_first_letter: p
+taxonomy_3_first_letter_upper: P
+taxonomy_3_length_1: p
+taxonomy_3_length_2: pl
+taxonomy_3_length_3: pla
+taxonomy_3_length_4: plat
+taxonomy_3_length_5: plate
+taxonomy_3_upper: PLATE_L
+taxonomy_3_upper_length_1: P
+taxonomy_3_upper_length_2: PL
+taxonomy_3_upper_length_3: PLA
+taxonomy_3_upper_length_4: PLAT
+taxonomy_3_upper_length_5: PLATE
+taxonomy_4: 9_width
+taxonomy_4_capital: 9 Width
+taxonomy_4_first_letter: '9'
+taxonomy_4_first_letter_upper: '9'
+taxonomy_4_length_1: '9'
+taxonomy_4_length_2: '9_'
+taxonomy_4_length_3: 9_w
+taxonomy_4_length_4: 9_wi
+taxonomy_4_length_5: 9_wid
+taxonomy_4_upper: 9_WIDTH
+taxonomy_4_upper_length_1: '9'
+taxonomy_4_upper_length_2: '9_'
+taxonomy_4_upper_length_3: 9_W
+taxonomy_4_upper_length_4: 9_WI
+taxonomy_4_upper_length_5: 9_WID
+taxonomy_5: 1_height
+taxonomy_5_capital: 1 Height
+taxonomy_5_first_letter: '1'
+taxonomy_5_first_letter_upper: '1'
+taxonomy_5_length_1: '1'
+taxonomy_5_length_2: '1_'
+taxonomy_5_length_3: 1_h
+taxonomy_5_length_4: 1_he
+taxonomy_5_length_5: 1_hei
+taxonomy_5_upper: 1_HEIGHT
+taxonomy_5_upper_length_1: '1'
+taxonomy_5_upper_length_2: '1_'
+taxonomy_5_upper_length_3: 1_H
+taxonomy_5_upper_length_4: 1_HE
+taxonomy_5_upper_length_5: 1_HEI
+taxonomy_6: 15_mm_depth
+taxonomy_6_capital: 15 mm Depth
+taxonomy_6_first_letter: '1'
+taxonomy_6_first_letter_upper: '1'
+taxonomy_6_length_1: '1'
+taxonomy_6_length_2: '15'
+taxonomy_6_length_3: '15_'
+taxonomy_6_length_4: 15_m
+taxonomy_6_length_5: 15_mm
+taxonomy_6_upper: 15_MM_DEPTH
+taxonomy_6_upper_length_1: '1'
+taxonomy_6_upper_length_2: '15'
+taxonomy_6_upper_length_3: '15_'
+taxonomy_6_upper_length_4: 15_M
+taxonomy_6_upper_length_5: 15_MM
+taxonomy_7: 180_degree_max
+taxonomy_7_capital: 180 Degree Max
+taxonomy_7_first_letter: '1'
+taxonomy_7_first_letter_upper: '1'
+taxonomy_7_length_1: '1'
+taxonomy_7_length_2: '18'
+taxonomy_7_length_3: '180'
+taxonomy_7_length_4: '180_'
+taxonomy_7_length_5: 180_d
+taxonomy_7_upper: 180_DEGREE_MAX
+taxonomy_7_upper_length_1: '1'
+taxonomy_7_upper_length_2: '18'
+taxonomy_7_upper_length_3: '180'
+taxonomy_7_upper_length_4: '180_'
+taxonomy_7_upper_length_5: 180_D
+taxonomy_8: full_arc
+taxonomy_8_capital: Full Arc
+taxonomy_8_first_letter: f
+taxonomy_8_first_letter_upper: F
+taxonomy_8_length_1: f
+taxonomy_8_length_2: fu
+taxonomy_8_length_3: ful
+taxonomy_8_length_4: full
+taxonomy_8_length_5: full_
+taxonomy_8_upper: FULL_ARC
+taxonomy_8_upper_length_1: F
+taxonomy_8_upper_length_2: FU
+taxonomy_8_upper_length_3: FUL
+taxonomy_8_upper_length_4: FULL
+taxonomy_8_upper_length_5: FULL_
+taxonomy_9: ''
+thickness: 15
+type: part
+url_chat: ''
+width: 9
+```
+
+</details>
+
+## Parts
+
+Choose the required bracket or angle variant. The preview shows the actual exported geometry; mounting hardware is application-specific.
+
+## Assembly
+
+Use the part metadata to select the dimensions and angle. Prepare the print-adjusted mesh in your slicer and check the intended fit before mounting.
+<!-- oobb-presentation:end -->

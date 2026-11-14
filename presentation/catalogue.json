@@ -1,0 +1,3029 @@
+{
+  "schema": 1,
+  "renders": [
+    {
+      "id": "oobb_part_plate_bracket_l_12_width_12_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_12_width_12_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "f5ff8ea807cda49205af17613def0b03e6f1872d9326d8225dcf9cc2deff7535",
+      "image": "parts/oobb_part_plate_bracket_l_12_width_12_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        179.0,
+        14.98,
+        179.0
+      ],
+      "key": "6b6c27c8f197cd7c2153492a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 12 Width 12 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "ed09a256a51f132974f60f60c23d1fdd8565f978e1c447c8b6a0c366d7978155"
+    },
+    {
+      "id": "oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "c378f9c00854c171ba717bbb985fb60f5bf1d2a0832f97b28c6cdd24d7801ba0",
+      "image": "parts/oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        194.0,
+        14.98,
+        194.0
+      ],
+      "key": "2db11803244cc02ce547bd5c",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 13 Width 13 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "d869d71fd11bc436c0dcf2bb98f619fd624e198048b1ba31a4dc2300218b6edb"
+    },
+    {
+      "id": "oobb_part_plate_bracket_l_14_width_14_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_14_width_14_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "f5f1361cfac82e845c3a3d7a7baad6a4769bdc6e22bb77ae7d27c3bc73ecb7f4",
+      "image": "parts/oobb_part_plate_bracket_l_14_width_14_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        209.0,
+        14.98,
+        209.0
+      ],
+      "key": "9bb1487a8741eb90ec331ad2",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 14 Width 14 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "1211986e352f51016d1f4af7379fb406d71440edf01ce57dd87417749f650695"
+    },
+    {
+      "id": "oobb_part_plate_bracket_l_15_width_15_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_15_width_15_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "1e63a5678597fa0713677573f74f8dc99327cbd3955ed0cf18c5d391bcb1be93",
+      "image": "parts/oobb_part_plate_bracket_l_15_width_15_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        224.0,
+        14.98,
+        224.0
+      ],
+      "key": "69c7d908392dac7f7cc6e80f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 15 Width 15 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "5de3e362f7fcc42826a56d544ccc2d7ffabfcba1c6580068c215eea5924dcc60"
+    },
+    {
+      "id": "oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "d676c0dbd4e6343b4789f92d35fa6ad24db7b18faf7893cfb671fc5f308b7d32",
+      "image": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        14.98,
+        44.0
+      ],
+      "key": "6bdd3fdebd88d33c5d31e75b",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 3 Width 3 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "ed6c58cb48c834a4ab111802fb46dd591a2da7b79636baab23a5770c196b2b53"
+    },
+    {
+      "id": "oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_120_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_120_degree/3dpr.stl",
+      "source_sha256": "f11b8ffadbbba49aeab8d3f42201d4e49fc8668ecc0ff4429e620ac882afe5e3",
+      "image": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_120_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        61.245,
+        14.98,
+        42.86
+      ],
+      "key": "c2b2598b7ebf09424bdb5cdf",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 3 Width 3 Height 15 Mm Depth 120 Degree \u2014 Print layout",
+      "image_sha256": "eb59a68bef788d340e3404701b25eb1de5c33690abada84ea19c6d3c784ce34b"
+    },
+    {
+      "id": "oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_135_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_135_degree/3dpr.stl",
+      "source_sha256": "023269633f0aa0e15344835c1cce283ff02b793f45194fe003de09dac4677a59",
+      "image": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_135_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        67.613,
+        14.98,
+        38.613
+      ],
+      "key": "5ede04b37d57e06f24bcd105",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 3 Width 3 Height 15 Mm Depth 135 Degree \u2014 Print layout",
+      "image_sha256": "8576fc9848723b4acc05e9abba7de1092a7e48402919df67740dca5e088a5b7a"
+    },
+    {
+      "id": "oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree/3dpr.stl",
+      "source_sha256": "358ad1058124a451a94a1ae2110c248f54653aa2b9c0dc072710985e279312c7",
+      "image": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        71.86,
+        14.98,
+        32.245
+      ],
+      "key": "4644b50166f2e98678bb980b",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 3 Width 3 Height 15 Mm Depth 150 Degree \u2014 Print layout",
+      "image_sha256": "40e458068bb2bef6fb12d2712dfb10e73c6a4cda65c3a133cad42b3ca3d65516"
+    },
+    {
+      "id": "oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_30_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_30_degree/3dpr.stl",
+      "source_sha256": "b0d4cd5987eedd15b68909c040757805f7844b9a08fb7b85469dd55fcbe1f68f",
+      "image": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_30_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        14.98,
+        32.245
+      ],
+      "key": "7b9abd6c8e042f231c65a403",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 3 Width 3 Height 15 Mm Depth 30 Degree \u2014 Print layout",
+      "image_sha256": "46ad5ee30a0da1e54eb23a35de8ef6512647efb09aa15ed5b924a50da5bca8a4"
+    },
+    {
+      "id": "oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_45_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_45_degree/3dpr.stl",
+      "source_sha256": "3163e0b1428af17963af4ef619354c5b7a454acbadd88d04864579674cbc47d6",
+      "image": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_45_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        14.98,
+        38.613
+      ],
+      "key": "2ea869c7eb94b8fd9ac11416",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 3 Width 3 Height 15 Mm Depth 45 Degree \u2014 Print layout",
+      "image_sha256": "c13c5b059075146a520018717175613ae5ada8a7e1b69f0e68106b5ae61ab81e"
+    },
+    {
+      "id": "oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree/3dpr.stl",
+      "source_sha256": "2c8e4c793aea54fd831961652d3b69335b81791e063338ee24a677e36cbd0047",
+      "image": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        14.98,
+        42.86
+      ],
+      "key": "6bae87ea87fa2feb9b946fea",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 3 Width 3 Height 15 Mm Depth 60 Degree \u2014 Print layout",
+      "image_sha256": "f0dcd592c6696d136c7e20c86bb748b8c9a514e72529099aa92db243c88a2965"
+    },
+    {
+      "id": "oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "e8573c5fc3265496414ba288a884ba3823f91df58d70205e6192a022c6aeffc7",
+      "image": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        14.98,
+        74.0
+      ],
+      "key": "61e449f2059849a18037d87e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 5 Width 5 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "dfb4555acfa4e0f9146e9e9698de56434c161c0f149e643dd9c99f14ac8422a5"
+    },
+    {
+      "id": "oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_120_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_120_degree/3dpr.stl",
+      "source_sha256": "73bb55af4f1788a043624d65217d787f8ac1a0daab8ca011211654c60df7f027",
+      "image": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_120_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        106.245,
+        14.98,
+        68.841
+      ],
+      "key": "093f106f5cf7bcb63a2d1b1f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 5 Width 5 Height 15 Mm Depth 120 Degree \u2014 Print layout",
+      "image_sha256": "a43bb3fa91b1572f1852ef98891059e64a5b2c8899bedbb1da5c158888d671c1"
+    },
+    {
+      "id": "oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_135_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_135_degree/3dpr.stl",
+      "source_sha256": "c026c35e5d1f060639367b4482d186faf61155358d6dfbc25e8b628428ed9247",
+      "image": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_135_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        118.826,
+        14.98,
+        59.826
+      ],
+      "key": "f490247303d7fa921f3b12de",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 5 Width 5 Height 15 Mm Depth 135 Degree \u2014 Print layout",
+      "image_sha256": "57f76bf4eaa00357d24b9dff20b35fa7fae588d14e13560029745ade17146b14"
+    },
+    {
+      "id": "oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree/3dpr.stl",
+      "source_sha256": "baddbe1d58c74c2aee7f5740fb83e968373da59631fb272d444161214980416d",
+      "image": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        127.841,
+        14.98,
+        47.245
+      ],
+      "key": "92a7ab0a2fe23ac014b45006",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 5 Width 5 Height 15 Mm Depth 150 Degree \u2014 Print layout",
+      "image_sha256": "7db3691fe6751316d3bb33e8ef8e7088b4620998914ac1becc227edd7e880140"
+    },
+    {
+      "id": "oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree/3dpr.stl",
+      "source_sha256": "9720314f478d83550e6f25b658c1385009d199df73e44aa9c386e2915617bec8",
+      "image": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        14.98,
+        47.245
+      ],
+      "key": "54f11b702b3c430e7450a3cb",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 5 Width 5 Height 15 Mm Depth 30 Degree \u2014 Print layout",
+      "image_sha256": "27df722fc14c12f0d5082700f8ee4dd2665bbd8017ed42faedf91932b104915c"
+    },
+    {
+      "id": "oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_45_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_45_degree/3dpr.stl",
+      "source_sha256": "f8b13c6a50f8ca6670775731f9ddaaa00e2d13b3bcff870534bd93dc60cbf0bb",
+      "image": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_45_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        14.98,
+        59.826
+      ],
+      "key": "77f9d02e069df125ae59b244",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 5 Width 5 Height 15 Mm Depth 45 Degree \u2014 Print layout",
+      "image_sha256": "f0fda818339042c122890903fdbb93c68e6ad95c64123fdf798a908a28e87230"
+    },
+    {
+      "id": "oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree/3dpr.stl",
+      "source_sha256": "4c266593251bd937a1fd58fb0754f74cd9630399fcad12daf903adf1f7dcccb4",
+      "image": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        14.98,
+        68.841
+      ],
+      "key": "31ceb12ee0d6c6abc9c4d88e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate Bracket L 5 Width 5 Height 15 Mm Depth 60 Degree \u2014 Print layout",
+      "image_sha256": "48d7e7d371589a2db674bfa9f12bba77bc57352e3840b7b166bb8d33a4b7a237"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_10_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_10_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "0d5e85400eb533f63d79d4f43646cf6d02890ff6d70c864e17bcff2881ef2bef",
+      "image": "parts/oobb_part_plate_l_10_width_10_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.0,
+        148.98,
+        15.0
+      ],
+      "key": "5926cc224c7ec96d927702c6",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 10 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "ac8ac5737ae508303889537cce1453f3157c10817fdba1666a2586f023b5a805"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_10_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_10_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "0d567ec0c78ec89f71fe086836203da6fed129c71a8f255cf982ec0f753aeb29",
+      "image": "parts/oobb_part_plate_l_10_width_10_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.0,
+        148.98,
+        3.0
+      ],
+      "key": "9598155b6c192d676b39c486",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 10 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "3ebe6402f7c7850b6476f425a743991594321f0709780c23c2c341c8a41e9b0f"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_1_height_15_mm_depth_180_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "94a9327174c6af3c5ec9022f87b043f4ad35b7b5356641bfa1f7f548484bf901",
+      "image": "parts/oobb_part_plate_l_10_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        284.0,
+        49.811,
+        15.0
+      ],
+      "key": "69fde88a752df05a647747ee",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "7a3d1573b0bad07d1a4bed66de95c8b034474fc7fd843f0090d76149997375d4"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_1_height_15_mm_depth_180_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_1_height_15_mm_depth_180_degree_max_increment/3dpr.stl",
+      "source_sha256": "fceaac65ac0f23f29c51c7e9dd95cec186d63fe6f919471a935f002beca147b6",
+      "image": "parts/oobb_part_plate_l_10_width_1_height_15_mm_depth_180_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        284.0,
+        49.811,
+        15.0
+      ],
+      "key": "9620e6a14ee0f6b99cb6ee03",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 1 Height 15 Mm Depth 180 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "c4ea958ac720d093e4d95ee3d3bd1509aa4a71cd6d306bf71ccffd13f705edcd"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_1_height_15_mm_depth_90_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_1_height_15_mm_depth_90_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "aea1aec458c1d18ec7e56d17fe24fe8ef835a2d25a8abaa5be32114375547194",
+      "image": "parts/oobb_part_plate_l_10_width_1_height_15_mm_depth_90_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.49,
+        49.811,
+        15.0
+      ],
+      "key": "65956825640955683f432076",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "0e83c357f31edb5f055135e9ede498fef7d5116cf746a24e27cfaba26f209733"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_1_height_15_mm_depth_90_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_1_height_15_mm_depth_90_degree_max_increment/3dpr.stl",
+      "source_sha256": "56bc8a55938e947e9c9d680767a4b780e76d036d538b049192cfd62f1322dead",
+      "image": "parts/oobb_part_plate_l_10_width_1_height_15_mm_depth_90_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.49,
+        49.811,
+        15.0
+      ],
+      "key": "8cb886f4e886757a5bf05ba4",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 1 Height 15 Mm Depth 90 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "2a9621d5d2fb7a4882ddf6c2635b3f3e03f74f671fb4e056fff87e656707602c"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_1_height_3_mm_depth_180_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "5e9444c752f7db8b8abc4af122d8e495e4d11a32901d53711143324d2e1b1aaf",
+      "image": "parts/oobb_part_plate_l_10_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        284.0,
+        49.811,
+        3.0
+      ],
+      "key": "510066a8a0e63ce9ef417cf0",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "4e8a14263523e7b218746513cf7c9a32a50a7571ab5e7d8faa29eff82aad4e23"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_1_height_3_mm_depth_180_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_1_height_3_mm_depth_180_degree_max_increment/3dpr.stl",
+      "source_sha256": "9436ef11c1fec4926b1ee820b06d561df535114a2003011b15e698a9979bf8e5",
+      "image": "parts/oobb_part_plate_l_10_width_1_height_3_mm_depth_180_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        284.0,
+        49.811,
+        3.0
+      ],
+      "key": "8a249a487ad3b605d0924768",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 1 Height 3 Mm Depth 180 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "2190b99bb2dc0de98cd1a470a1ed81a12aa504e52f4b485c026dbd75e880e0a5"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_1_height_3_mm_depth_90_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_1_height_3_mm_depth_90_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "c123042bbb8a7a7d5909bbd93c6ddf9763f093ac07c5ab5a2745575cf0aa753f",
+      "image": "parts/oobb_part_plate_l_10_width_1_height_3_mm_depth_90_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.49,
+        49.811,
+        3.0
+      ],
+      "key": "c58a81391bd7fdfc108c5105",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 1 Height 3 Mm Depth 90 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "af3415946511eea6a2790a89585e1bf1c9c37006ede0433c7fbb94da270058eb"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_1_height_3_mm_depth_90_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_1_height_3_mm_depth_90_degree_max_increment/3dpr.stl",
+      "source_sha256": "b70e88981ab4aac47593265ca7b329075336f32f04b39d3e02ac39cb7964a982",
+      "image": "parts/oobb_part_plate_l_10_width_1_height_3_mm_depth_90_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.49,
+        49.811,
+        3.0
+      ],
+      "key": "0b0fd1890518442814648883",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 1 Height 3 Mm Depth 90 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "1d2c54a2f90428ae7a46b13c26ff73ae36fb79c0cc428ec584c255a73a131502"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_3_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_3_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "b635ba32cb73dd33724d385fa498419bfe4a77373264e352c07755b618037984",
+      "image": "parts/oobb_part_plate_l_10_width_3_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.0,
+        43.98,
+        15.0
+      ],
+      "key": "adead5a2467e2530b6f8e6c0",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 3 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "b75499df8488e7df7a4eed60b04bbe07434d81546635ae311908e1e5ba3b6bd5"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_3_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_3_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "387648e6464bf274f705e7c643ca278ddaf1e60eb1f8b159d2bd0bb505cef49f",
+      "image": "parts/oobb_part_plate_l_10_width_3_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.0,
+        43.98,
+        3.0
+      ],
+      "key": "286e8944f68758f380e8cd39",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 3 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "1a03e09d89194f5c2ddb947e4342043cea7f5d32e98a45f319c9ec1070581d0b"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_4_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_4_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "47a24d1aa6d5efcaf5b3cda38ff3486bca292b04269d9aeaac23ce128a0eee1b",
+      "image": "parts/oobb_part_plate_l_10_width_4_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.0,
+        58.98,
+        15.0
+      ],
+      "key": "73df09f1014b81b3d3d86cb3",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 4 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "1d81ff1352fa9f82e5f0a7a1e385f202dd76c1ada1bee79e0e1e68ba233d15c7"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_4_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_4_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "f49afff6dc9e958324f19e566ae085c50d7ca3d66355f85984c2302fb8a44b8a",
+      "image": "parts/oobb_part_plate_l_10_width_4_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.0,
+        58.98,
+        3.0
+      ],
+      "key": "a670461e910c5a1b1aedd620",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 4 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "f20b4cb18508a3847f99c498fe729a6ab6220a03c4b22cf308d761ff47233fc2"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_5_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_5_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "0fa0676e528e7a70ea62dd67ddc0390d6c94cb285e31b401b4ab791640b8ae94",
+      "image": "parts/oobb_part_plate_l_10_width_5_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.0,
+        73.98,
+        15.0
+      ],
+      "key": "360e5b6f73796a82ef9edc11",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 5 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "6ba67cd55e17f31ced7ba8ab5790ef2b95bab591a9b591cc1b1c715f079cb673"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_5_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_5_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "98c4fa83ac4ec4e61d74d4e6ba7697050174de3bf6d868abf1cb0b2316012dcf",
+      "image": "parts/oobb_part_plate_l_10_width_5_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.0,
+        73.98,
+        3.0
+      ],
+      "key": "87ca72cc3ee258023e545b16",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 5 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "d8e757fe3bafbf9640b250083fc644e3b3aba0335a23f2aeedeed1e555847ac6"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_6_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_6_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "f4c85e6c5ac4aa6b4abf5dd732e5b66af4cd75ead95bb5b6beaa3a48d68ad89a",
+      "image": "parts/oobb_part_plate_l_10_width_6_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.0,
+        88.98,
+        15.0
+      ],
+      "key": "9d9a66c33f585a25ba49f70a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 6 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "d445a06f67f16033bd664a4ae108e3977d9eeb6fd601eba040532e33d83817f9"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_6_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_6_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "67be2eba9da6b8fbf97c09b0b9edbc3ecff8a91253dcf07b80077c294952224f",
+      "image": "parts/oobb_part_plate_l_10_width_6_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.0,
+        88.98,
+        3.0
+      ],
+      "key": "a96edccdacc31b74e450c890",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 6 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "d122d16af02a35249b377e10c2eea8177514d67b5a9b529fe6be1b25d71e4958"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_7_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_7_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "be3b7eec8f06accadb34c90ffb10ef70f01e8907dfac4a7bfbf1b39de9ab6331",
+      "image": "parts/oobb_part_plate_l_10_width_7_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.0,
+        103.98,
+        15.0
+      ],
+      "key": "acb5f244520ee06cf4d7b629",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 7 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "2ed889450bbedeef16f1a02eb03e238086d20adbc648502d0bafa74dff764bd3"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_7_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_7_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "c296922d7493f7a2b261ec87032bf4802a61a6b55d9e3b858dab7993833e7a7d",
+      "image": "parts/oobb_part_plate_l_10_width_7_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.0,
+        103.98,
+        3.0
+      ],
+      "key": "4b71b5acf1fe34509b817d93",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 7 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "c2ec2864e324025006ad33c6f26b66e15fdd83cedb3f6898d377d7924967437b"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_8_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_8_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "2347e6443293d8e4583d212a99da1dc039a2c961776f5c18fb58b0ae5b7000e1",
+      "image": "parts/oobb_part_plate_l_10_width_8_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.0,
+        118.98,
+        15.0
+      ],
+      "key": "c674a9246dbec62cc4a81ec4",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 8 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "536b0c01eec247778880aeded4f41850803222d249108ee20c928ec897a0eaf1"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_8_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_8_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "d1b5d0e5a344e5d35b5f54080d040bcd0b8ad060cb83874e7cd8455b47b577d6",
+      "image": "parts/oobb_part_plate_l_10_width_8_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.0,
+        118.98,
+        3.0
+      ],
+      "key": "6f9fbcaf20e82b5a8ec07482",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 8 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "ab6e722ba77b7aa73fc205e735018e6b0c612911295a6ed3d43e91b69f9a4623"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_9_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_9_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "b83151bf5d7b453e9e0079ef8bc3a0a16e36c5cf2394748d210c37336e59ad42",
+      "image": "parts/oobb_part_plate_l_10_width_9_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.0,
+        133.98,
+        15.0
+      ],
+      "key": "147e94c6f60aa0c8e2ba9ff2",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 9 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "4ed4fc24520ca99234f6a8dbad116b2b8d6224f0adaae135a36655da65a1ffa0"
+    },
+    {
+      "id": "oobb_part_plate_l_10_width_9_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_10_width_9_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "47ece5e67da0427da4a8063d1a4480016b44cb172cd1f77ed8d11fdad57f40ad",
+      "image": "parts/oobb_part_plate_l_10_width_9_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        149.0,
+        133.98,
+        3.0
+      ],
+      "key": "129ba8ca97a55501a814d0a8",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 10 Width 9 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "cc66ed9780efc93d6f97d82197c9797d179ac74309a0e15c7de0b43ad01f825a"
+    },
+    {
+      "id": "oobb_part_plate_l_12_width_12_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_12_width_12_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "41f114a15c11b47bef634601b0f22543dd6960ee5ce269b921e6f7acc39c5de2",
+      "image": "parts/oobb_part_plate_l_12_width_12_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        179.0,
+        178.98,
+        3.0
+      ],
+      "key": "e23d280d38abdc623a0407e9",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 12 Width 12 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "dac8d0862df2a1a66350ea0af2a8f068c6c1c98c0476f1751ef2924024aeceeb"
+    },
+    {
+      "id": "oobb_part_plate_l_13_width_13_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_13_width_13_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "013389415b791d4347e7a5d5c7c19bcb2ffb3b0817d1d25592ba77485096d846",
+      "image": "parts/oobb_part_plate_l_13_width_13_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        194.0,
+        193.98,
+        3.0
+      ],
+      "key": "dabc30c072a9614697bacc4b",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 13 Width 13 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "0ff59b83e4dcb588ac5a8e2e94404820c3b2bf569fc79a4cb2df3faa16627ea1"
+    },
+    {
+      "id": "oobb_part_plate_l_14_width_14_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_14_width_14_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "45811f03d7bf41969be24e718fceb3f7b8f9bf2f858aca9892ea43ac0cd59ecd",
+      "image": "parts/oobb_part_plate_l_14_width_14_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        209.0,
+        208.98,
+        3.0
+      ],
+      "key": "87cfd6fa2a44339f6e43662d",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 14 Width 14 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "f7dcf81230eb79ac34ae7e4d6bec9a65ce9dc06dac57a8fd2a4071c0fbf04930"
+    },
+    {
+      "id": "oobb_part_plate_l_15_width_15_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_15_width_15_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "38de90f29695167523fb47fd7cf275dc10683c8c0e5ba37d679897f133f4463f",
+      "image": "parts/oobb_part_plate_l_15_width_15_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        224.0,
+        223.98,
+        3.0
+      ],
+      "key": "cdbf6d2896b6d4e2631b2fb8",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 15 Width 15 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "2a8c514013fa2c733a78cd5089298d8fe7a029ca615a0c5c36f96a175bcb9c05"
+    },
+    {
+      "id": "oobb_part_plate_l_3_width_1_height_15_mm_depth_180_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "18db1823f226934efd8552ee4020bb9254c4a7264b204106d965549689e5c7c6",
+      "image": "parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        34.831,
+        15.0
+      ],
+      "key": "58104f30ea8d536ff0222079",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 3 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "4c9563b8c329c75294429cf2d52b3143f1e8b4656a75fe3e0a2aed3d5e56fc29"
+    },
+    {
+      "id": "oobb_part_plate_l_3_width_1_height_15_mm_depth_180_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_180_degree_max_increment/3dpr.stl",
+      "source_sha256": "69784dceb7cf8682322f68bf59cc2e331615a72824e90780a52474e714ba1370",
+      "image": "parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_180_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        34.831,
+        15.0
+      ],
+      "key": "627298145758e02ff4286c26",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 3 Width 1 Height 15 Mm Depth 180 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "071a034c8ff3527a3428fece4774c9d407b7e4df27296e51ccdb1a3cdf73939f"
+    },
+    {
+      "id": "oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "59ec64fca621f4c81993f37d22ef412e46b46a224605eef41dabb7b15eba496e",
+      "image": "parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.49,
+        34.831,
+        15.0
+      ],
+      "key": "0adfc0f2450ebd3d63d048c5",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 3 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "8fe3e09066edd93dc4ecf1a292db1a06ed8e0adba62127e27e0e27f0024e5783"
+    },
+    {
+      "id": "oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_increment/3dpr.stl",
+      "source_sha256": "84f75ae886fb95b6faa5ad26dfedef0f737dced23c71d2759c6f79e0a9c22337",
+      "image": "parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.49,
+        34.831,
+        15.0
+      ],
+      "key": "06bb98b2663197b7c60b84ab",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 3 Width 1 Height 15 Mm Depth 90 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "e9987bb154f2b81d6006fb5ca1d61aa9c375284950beb37c71e61014fb6acdb0"
+    },
+    {
+      "id": "oobb_part_plate_l_3_width_1_height_3_mm_depth_180_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_3_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "116dc75bb36f5bbecced11af8d25a37a34f72de5eb66f1e4fee9679ba63b3795",
+      "image": "parts/oobb_part_plate_l_3_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        34.831,
+        3.0
+      ],
+      "key": "e0ed58ab06c1fcbd748405fb",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 3 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "5340ef90e1bfe54efb769396b7eb8316dbea885133cf8a7687791ef6033ef0f9"
+    },
+    {
+      "id": "oobb_part_plate_l_3_width_1_height_3_mm_depth_180_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_3_width_1_height_3_mm_depth_180_degree_max_increment/3dpr.stl",
+      "source_sha256": "515f32ceb40727379d5a57c951ab85b74040e8e14f3732104a6f8a030e69553c",
+      "image": "parts/oobb_part_plate_l_3_width_1_height_3_mm_depth_180_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        34.831,
+        3.0
+      ],
+      "key": "b59c4494a943e1f2060211d0",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 3 Width 1 Height 3 Mm Depth 180 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "d3941cad9f59af7940e84ff61f2788efa47bc25afb8a426e426169d7e0bac783"
+    },
+    {
+      "id": "oobb_part_plate_l_3_width_1_height_3_mm_depth_90_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_3_width_1_height_3_mm_depth_90_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "a84266ba43a978ea1b7151149dfb941c9546bb631e6b4b794256ec669a7aebbe",
+      "image": "parts/oobb_part_plate_l_3_width_1_height_3_mm_depth_90_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.49,
+        34.831,
+        3.0
+      ],
+      "key": "2c71a1a5f2cf47436088feae",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 3 Width 1 Height 3 Mm Depth 90 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "ed6abf4eaffb914cdfa74db63eb7881e92342e4baa30ca0b431757d7773f87a1"
+    },
+    {
+      "id": "oobb_part_plate_l_3_width_1_height_3_mm_depth_90_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_3_width_1_height_3_mm_depth_90_degree_max_increment/3dpr.stl",
+      "source_sha256": "14e48066cbd484fe01a1cdf580219a08740bd19e862a940a2b12f14b865b24e0",
+      "image": "parts/oobb_part_plate_l_3_width_1_height_3_mm_depth_90_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.49,
+        34.831,
+        3.0
+      ],
+      "key": "791b2df3477153e34723a784",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 3 Width 1 Height 3 Mm Depth 90 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "d33f3d044f3a41255438533141e4d2be9446a3ba08a2e23fe72a9786f47665c6"
+    },
+    {
+      "id": "oobb_part_plate_l_3_width_3_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_3_width_3_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "e35fe75411fb164667ae278e5a3289a7d2ea492b42591cc87d98769be2c16e0f",
+      "image": "parts/oobb_part_plate_l_3_width_3_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        43.98,
+        3.0
+      ],
+      "key": "82f77c72330b47fc886ae6e7",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 3 Width 3 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "528c59d53524bf101e23760982d5b245cfd46dbc9a86fbc561ba80398792c792"
+    },
+    {
+      "id": "oobb_part_plate_l_3_width_3_height_3_mm_depth_120_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_3_width_3_height_3_mm_depth_120_degree/3dpr.stl",
+      "source_sha256": "fa6dfa5e00bc3213cd409757765e9478afe27c3c16e666126cee705961a8f7c1",
+      "image": "parts/oobb_part_plate_l_3_width_3_height_3_mm_depth_120_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.911,
+        41.019,
+        3.0
+      ],
+      "key": "9fd9e4e80fcd98c352c6378e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 3 Width 3 Height 3 Mm Depth 120 Degree \u2014 Print layout",
+      "image_sha256": "2d7e5d48c168ba8d601aaa253ee19b661b3795398404e04cafae12702602fdab"
+    },
+    {
+      "id": "oobb_part_plate_l_3_width_3_height_3_mm_depth_135_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_3_width_3_height_3_mm_depth_135_degree/3dpr.stl",
+      "source_sha256": "e6d9b3629cce3ba0ced85c5dbd780ed23ff8063aeb80295c29e41695cd3fb263",
+      "image": "parts/oobb_part_plate_l_3_width_3_height_3_mm_depth_135_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        66.039,
+        36.529,
+        3.0
+      ],
+      "key": "ef3a61eb14c37bd667d4483a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 3 Width 3 Height 3 Mm Depth 135 Degree \u2014 Print layout",
+      "image_sha256": "c23b9beb97449288ccfba771bb1840bfc0e3d2759d2d11bcb3ef901bb08fab9e"
+    },
+    {
+      "id": "oobb_part_plate_l_3_width_3_height_3_mm_depth_150_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_3_width_3_height_3_mm_depth_150_degree/3dpr.stl",
+      "source_sha256": "ba9591deb7f49fe5a34d79333d7339e608b44afae18580400d7d597739660033",
+      "image": "parts/oobb_part_plate_l_3_width_3_height_3_mm_depth_150_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        70.529,
+        30.401,
+        3.0
+      ],
+      "key": "cda89c3506d504d21fccb33e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 3 Width 3 Height 3 Mm Depth 150 Degree \u2014 Print layout",
+      "image_sha256": "6b324fc67d4ca50ea3b2f7662b1be5927ef9d7059cc0a74c906b04eff518b71c"
+    },
+    {
+      "id": "oobb_part_plate_l_3_width_3_height_3_mm_depth_30_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_3_width_3_height_3_mm_depth_30_degree/3dpr.stl",
+      "source_sha256": "32f960efefdbb2756ac6be92b17abd8b33a96a98ca4b141267302196692dabb9",
+      "image": "parts/oobb_part_plate_l_3_width_3_height_3_mm_depth_30_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        30.401,
+        3.0
+      ],
+      "key": "5be55d8e0564f9b8a0126266",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 3 Width 3 Height 3 Mm Depth 30 Degree \u2014 Print layout",
+      "image_sha256": "99ea8662fd0a0885af0377953aee4d2a75796d8d76f3e029eeb4c97828529194"
+    },
+    {
+      "id": "oobb_part_plate_l_3_width_3_height_3_mm_depth_45_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_3_width_3_height_3_mm_depth_45_degree/3dpr.stl",
+      "source_sha256": "bca5c356d078d83a32620cd5eec4e9c5831103c5987904d45d45fd920217ce09",
+      "image": "parts/oobb_part_plate_l_3_width_3_height_3_mm_depth_45_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.0,
+        36.529,
+        3.0
+      ],
+      "key": "0a192f0075a812dbdf9c5d5d",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 3 Width 3 Height 3 Mm Depth 45 Degree \u2014 Print layout",
+      "image_sha256": "a8e202a27fb25b02682e7bf4343fa74afe4c339adc99d83a7cddff7ffcff6674"
+    },
+    {
+      "id": "oobb_part_plate_l_3_width_3_height_3_mm_depth_60_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_3_width_3_height_3_mm_depth_60_degree/3dpr.stl",
+      "source_sha256": "9c9c0724fc0afe484d25eb7cae0e7c79ec4ee9ce13b1f8147da27c810c9c9012",
+      "image": "parts/oobb_part_plate_l_3_width_3_height_3_mm_depth_60_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        44.161,
+        41.019,
+        3.0
+      ],
+      "key": "c0566b980e9fad0b68101704",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 3 Width 3 Height 3 Mm Depth 60 Degree \u2014 Print layout",
+      "image_sha256": "e59d89d88d78fc7f675e7e81d8af0ab14479c294832ee9a1dfae2c34eb034849"
+    },
+    {
+      "id": "oobb_part_plate_l_4_width_1_height_15_mm_depth_180_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_4_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "97be6d2b3a65dd1e4431706be7b0893eab6cb4a39e396ff75b97afb6fe61b1b9",
+      "image": "parts/oobb_part_plate_l_4_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        49.811,
+        15.0
+      ],
+      "key": "2d725d4c94f73f55b8709a72",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 4 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "bdeb8f9b4a8f73f6dbe59d646150cec98871b73f17e7539e0cc29d8e872dcb0f"
+    },
+    {
+      "id": "oobb_part_plate_l_4_width_1_height_15_mm_depth_180_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_4_width_1_height_15_mm_depth_180_degree_max_increment/3dpr.stl",
+      "source_sha256": "9c7ac4cfc70c8c4b514015b359ad13ae6f2cbf74b90b0b58deced548673440b0",
+      "image": "parts/oobb_part_plate_l_4_width_1_height_15_mm_depth_180_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        49.811,
+        15.0
+      ],
+      "key": "2358deadc36e2a1048f46aa2",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 4 Width 1 Height 15 Mm Depth 180 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "0dbe3cc2eb70ff38ea556b457a0cce59b8ec5e98dd8c6597448fb5375ebec6af"
+    },
+    {
+      "id": "oobb_part_plate_l_4_width_1_height_15_mm_depth_90_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_4_width_1_height_15_mm_depth_90_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "7545e87bd815f566c7ee8bf59ae3ae4bb18318670f263e329bdaf86a7f57ce8e",
+      "image": "parts/oobb_part_plate_l_4_width_1_height_15_mm_depth_90_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.49,
+        49.811,
+        15.0
+      ],
+      "key": "89fede69c523021ba3b7c0d4",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 4 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "60552882825701471d1124fab8aef8b84ae1e8bea74ab29eaff9e563a38f69d4"
+    },
+    {
+      "id": "oobb_part_plate_l_4_width_1_height_15_mm_depth_90_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_4_width_1_height_15_mm_depth_90_degree_max_increment/3dpr.stl",
+      "source_sha256": "01441c927e49961a60bf0f0f737fd0d7ee3043f3b07dba8a1339d61d56e62363",
+      "image": "parts/oobb_part_plate_l_4_width_1_height_15_mm_depth_90_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.49,
+        49.811,
+        15.0
+      ],
+      "key": "37e8ad90afbb4e3b748c7338",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 4 Width 1 Height 15 Mm Depth 90 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "dd2f17c5b3d06fc022a0349a7501833ed6c6a31b90fbf118ce74dc135fe44492"
+    },
+    {
+      "id": "oobb_part_plate_l_4_width_1_height_3_mm_depth_180_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_4_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "611ea767c63141c33423a49c17b02a8b545331fd58a634a9c978103c476c6ca1",
+      "image": "parts/oobb_part_plate_l_4_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        49.811,
+        3.0
+      ],
+      "key": "b647030b127f2b4a81522c26",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 4 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "3c7c4d59c53008870a8a19bbaa6f652cf26ec3109b7b03a34a96b38feaff9d24"
+    },
+    {
+      "id": "oobb_part_plate_l_4_width_1_height_3_mm_depth_180_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_4_width_1_height_3_mm_depth_180_degree_max_increment/3dpr.stl",
+      "source_sha256": "c4bd90b5f475b61a7ad80d2f3b6347283f0e59c922e15b43519f56029d7343fc",
+      "image": "parts/oobb_part_plate_l_4_width_1_height_3_mm_depth_180_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        49.811,
+        3.0
+      ],
+      "key": "ae3a4975d0d5089e392ec21f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 4 Width 1 Height 3 Mm Depth 180 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "40f96bc12daca60dc412d7b372fc76a7fc05b2e489a460e3a169ce68956c3057"
+    },
+    {
+      "id": "oobb_part_plate_l_4_width_1_height_3_mm_depth_90_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_4_width_1_height_3_mm_depth_90_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "549fd5b6e8a95c9e93d6ffb4c15617471da5bab7bd4cc2c0cfe66c77194ae29c",
+      "image": "parts/oobb_part_plate_l_4_width_1_height_3_mm_depth_90_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.49,
+        49.811,
+        3.0
+      ],
+      "key": "3d09ba7ae1f4860e54eeda2b",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 4 Width 1 Height 3 Mm Depth 90 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "a338f6db975aefb7d872014c92a0579eb3a96afb4d0fdb2cb8451f6f27ae8e1e"
+    },
+    {
+      "id": "oobb_part_plate_l_4_width_1_height_3_mm_depth_90_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_4_width_1_height_3_mm_depth_90_degree_max_increment/3dpr.stl",
+      "source_sha256": "6658e05bb316e0958dca58d7a224c0a7b8bcc97fdad43e2c15437c9266f4aff5",
+      "image": "parts/oobb_part_plate_l_4_width_1_height_3_mm_depth_90_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.49,
+        49.811,
+        3.0
+      ],
+      "key": "c59488454a4f666eb9c22d91",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 4 Width 1 Height 3 Mm Depth 90 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "4b6ee2ffa4b8a7a7162b2a22db454cd69b60b32f99c80388f93ce0057040339d"
+    },
+    {
+      "id": "oobb_part_plate_l_4_width_3_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_4_width_3_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "d2b887a12f689f0fe8a78e7874b66e8d8d13a083bc5c90fbf72f12ac827ca4f0",
+      "image": "parts/oobb_part_plate_l_4_width_3_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        43.98,
+        15.0
+      ],
+      "key": "57bc9315b93b5ddbcaa45b51",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 4 Width 3 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "e84f9e323a6c522a9ba1441f5703e7318b5729c03c1ca57cfaa117e9bf4ffae5"
+    },
+    {
+      "id": "oobb_part_plate_l_4_width_3_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_4_width_3_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "4cf8d50210935dd6d2550597e6660fcd4bd49b53c4780ef69faf82bdef2f06d7",
+      "image": "parts/oobb_part_plate_l_4_width_3_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        43.98,
+        3.0
+      ],
+      "key": "f3f22ad2b7f19fc666759101",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 4 Width 3 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "358180619bfc20c92c3303061497560f7ae7ebbe562b1e4adcc8d562a9c8fb27"
+    },
+    {
+      "id": "oobb_part_plate_l_4_width_4_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_4_width_4_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "6b8d101c34fed0953028c0a1d9c8c6d613a40c4fd7e42e87f948529ae68f3f57",
+      "image": "parts/oobb_part_plate_l_4_width_4_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        58.98,
+        15.0
+      ],
+      "key": "6ac1863df16ff5037277774e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 4 Width 4 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "8b11961c32f9d77b1a880878e4c6fc07380cb872a6a1823f8dd32a8fb432f0dc"
+    },
+    {
+      "id": "oobb_part_plate_l_4_width_4_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_4_width_4_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "fb04b78790c007d8e1f772afaf88eabb7d3e9b9b62a216354c1b55d703b654b1",
+      "image": "parts/oobb_part_plate_l_4_width_4_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        59.0,
+        58.98,
+        3.0
+      ],
+      "key": "a79f93c99cfb39792074a993",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 4 Width 4 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "2f6050fca05e0553ce26db73054cbe604f7025b2acd91cdc754e69cb148704d3"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "9b82b335a37b814a524391a41f7facb94e789eadcb2ba47a75647b90f00c5592",
+      "image": "parts/oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        49.811,
+        15.0
+      ],
+      "key": "06dcf746573186a979fdf448",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "1e44226d5c4a1bba1ea35467d60171310ef28ccd9ae40ea2ce0ca87d65cf749c"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_increment/3dpr.stl",
+      "source_sha256": "b6277195a92e7f591d5bfec7eb0859cb21aff5cfe57f1e5d80ef5b6f26a80913",
+      "image": "parts/oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        49.811,
+        15.0
+      ],
+      "key": "7f72cdfe761ce913501d24ad",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 1 Height 15 Mm Depth 180 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "936153ea0545963b039cc344bcbc9b2a2860d794967c79c4bcfeddec611981ea"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_1_height_15_mm_depth_90_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_1_height_15_mm_depth_90_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "4bb736301fa2ab17b412cdbe1af49edcd1b46630c6ea736e8e29385610aec162",
+      "image": "parts/oobb_part_plate_l_5_width_1_height_15_mm_depth_90_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.49,
+        49.811,
+        15.0
+      ],
+      "key": "ec5367e61448ca6d3caee81f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "56109b638049b4339bd2e1a00eb538f72518dec920fb5f56fbb2ed2a3e010036"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_1_height_15_mm_depth_90_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_1_height_15_mm_depth_90_degree_max_increment/3dpr.stl",
+      "source_sha256": "9bd46f25ee3eabc3ab1a2f1eceac927fa55d98884fb30f0d37393cdbbfc1c131",
+      "image": "parts/oobb_part_plate_l_5_width_1_height_15_mm_depth_90_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.49,
+        49.811,
+        15.0
+      ],
+      "key": "8b0b3f00e8f5adbca52245dc",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 1 Height 15 Mm Depth 90 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "6184668d44a9fbac28793bf4c75dce7124198db96a3b22c8059efc3a06017286"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "a982e49a9e03d640dc8570ff39c2e2da8784bbd9031d5706e9dea6792cf7bd07",
+      "image": "parts/oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        49.811,
+        3.0
+      ],
+      "key": "056eb2b9dcc40521ff069ddf",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "917d97637653da39d97fee76cfd2e2ef7a3751fad323e779cd0bf913c567007c"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_increment/3dpr.stl",
+      "source_sha256": "6b17b28a4a5a4345bcb75fb859fe5582920d2f46a637a2b6bbecad18d2dce538",
+      "image": "parts/oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        49.811,
+        3.0
+      ],
+      "key": "03fc29721bbf7b0559b9e8ed",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 1 Height 3 Mm Depth 180 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "93021c88470769c5862230c39e448f6c6e4e12393bbc3a4846f15063e173f269"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_1_height_3_mm_depth_90_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_1_height_3_mm_depth_90_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "c5a5dfeb1823da263fdba4f42aba4f39ac1e68bc0f52804befde0eddc1e6558a",
+      "image": "parts/oobb_part_plate_l_5_width_1_height_3_mm_depth_90_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.49,
+        49.811,
+        3.0
+      ],
+      "key": "88b88a50f0b4a398fea1b1e7",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 1 Height 3 Mm Depth 90 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "a31eb9e45f6a05ee164aebf0fb18690eb46622975f0bac4bc737842e4e928bba"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_1_height_3_mm_depth_90_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_1_height_3_mm_depth_90_degree_max_increment/3dpr.stl",
+      "source_sha256": "41920317ce6b8341d45db21e306699bba7866728c07d08a6b095764ba2707762",
+      "image": "parts/oobb_part_plate_l_5_width_1_height_3_mm_depth_90_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.49,
+        49.811,
+        3.0
+      ],
+      "key": "1bffd6c246b24cdbe4aa9f0d",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 1 Height 3 Mm Depth 90 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "99304fed45827af160cf5b010a36df50c6fd2feefd643419a9c1f01fe9b97935"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_3_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_3_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "d313e66a781f409e5368e13303f7aa661390aabf9056a2508ab82a0759de6c8a",
+      "image": "parts/oobb_part_plate_l_5_width_3_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        43.98,
+        15.0
+      ],
+      "key": "9c9e793f66340606f6303327",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 3 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "724a54aa5863483717cafa8c18eb4096a9459c5fb4e3d346d5a96b0b9509a806"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_3_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_3_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "3fc48a329bcb5e8085ce8ece366e0b7cbfc561f8ea48f67e8f943fe42e1abdf8",
+      "image": "parts/oobb_part_plate_l_5_width_3_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        43.98,
+        3.0
+      ],
+      "key": "b0c95c98b95a48a9416dc5fb",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 3 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "e86a668054dfc74c7d56dbf1a3d6845a3a5a183d37e045fe3c3eb2b2a5562fcf"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_4_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_4_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "e64b40550302952033a7de366a862304486356c54c84fbcd3f57c3ca08484ed8",
+      "image": "parts/oobb_part_plate_l_5_width_4_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        58.98,
+        15.0
+      ],
+      "key": "3be30901c872dd1f494e82f8",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 4 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "8ddb36801a49f5eb9485d61f2c8a0957af5cc28f6d319245f0f6c25871d90e91"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_4_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_4_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "d54917e89d330218908f2a5869e23364b4d1b82ec43045cfd655a609bc523f67",
+      "image": "parts/oobb_part_plate_l_5_width_4_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        58.98,
+        3.0
+      ],
+      "key": "58236c181aa59fad2ece078d",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 4 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "2751ec02725691e3afa9e1ae854dddc297a5d2b16a417793c1ea02c6388402bc"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_5_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_5_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "a39af1cb4c63ad0853759ebd13e5775a06fa77c9acd0aec1957608d02a918906",
+      "image": "parts/oobb_part_plate_l_5_width_5_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        73.98,
+        3.0
+      ],
+      "key": "f0f0af92c8711c2869e8684f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 5 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "d4bb4fe328c65debd567669b647992c68ce51d8a31380b839ebdfa507fef853c"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_5_height_3_mm_depth_120_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_120_degree/3dpr.stl",
+      "source_sha256": "3cd53d1ca2b33941153c4f124559f58e1fe82df4c6ce0a0f37fc570b6a6110c6",
+      "image": "parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_120_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.911,
+        67.0,
+        3.0
+      ],
+      "key": "b18ef601d0d113fcc3981bfb",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 5 Height 3 Mm Depth 120 Degree \u2014 Print layout",
+      "image_sha256": "11f555990609abd0a7392acd270261588967c5141540474da65d4154a83ac17f"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_5_height_3_mm_depth_135_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_135_degree/3dpr.stl",
+      "source_sha256": "9ed726a95db0204eb66a17c85eee74a0cb2efe448908421aeb04a35bf2ec3dab",
+      "image": "parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_135_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        117.252,
+        57.742,
+        3.0
+      ],
+      "key": "f8ce34777f731f69fcf920f2",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 5 Height 3 Mm Depth 135 Degree \u2014 Print layout",
+      "image_sha256": "9778b67cfecfc4af55b1bc53fb4057759da8ef0c3c6ace800a6b062a8219b4eb"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_5_height_3_mm_depth_150_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_150_degree/3dpr.stl",
+      "source_sha256": "4eb43fab645aa4ff05f582c38887a811eba3ff41ab4ebc03fbd7d23763ce0198",
+      "image": "parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_150_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        126.509,
+        45.401,
+        3.0
+      ],
+      "key": "77b281b56027040cbe865127",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 5 Height 3 Mm Depth 150 Degree \u2014 Print layout",
+      "image_sha256": "451ca0d16a0e0c9166bbb1d3efaaef9eb2bb2dee4452ec3c91f43f4e7081ab99"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree/3dpr.stl",
+      "source_sha256": "acff98e6d2e70ad8f672e5eb15866574c9d46727894b52d987653f66bea75003",
+      "image": "parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        45.401,
+        3.0
+      ],
+      "key": "b3dc1fc7b564abb05431b3e2",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 5 Height 3 Mm Depth 30 Degree \u2014 Print layout",
+      "image_sha256": "7236641557f667a49270e1cfb16c50602f80af22746c3644a8b18997e9948b20"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_5_height_3_mm_depth_45_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_45_degree/3dpr.stl",
+      "source_sha256": "06ac7459acc4a32c239c26a0a0630ad01e4cd6ecab94e75396fc8e4ebdc37427",
+      "image": "parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_45_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.0,
+        57.742,
+        3.0
+      ],
+      "key": "88b80882d983a5b1d3ca20f5",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 5 Height 3 Mm Depth 45 Degree \u2014 Print layout",
+      "image_sha256": "959e072f34b716c1a92227a8c25d79144a302574af44f8bfd2c5b89bb923cae4"
+    },
+    {
+      "id": "oobb_part_plate_l_5_width_5_height_3_mm_depth_60_degree",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_60_degree/3dpr.stl",
+      "source_sha256": "bd60492085d30639d172470e6420217741d25b1a7da4b581b4a1b8b94d6ad41c",
+      "image": "parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_60_degree/3dpr_presentation.png",
+      "dimensions_mm": [
+        74.161,
+        67.0,
+        3.0
+      ],
+      "key": "256a996f58bfdb5d1f3e22ab",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 5 Width 5 Height 3 Mm Depth 60 Degree \u2014 Print layout",
+      "image_sha256": "df9dc358c96d877fb2455e8b03d0e37037320ff0fbae870ee43be5ff7f77f0cc"
+    },
+    {
+      "id": "oobb_part_plate_l_6_width_1_height_15_mm_depth_180_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_6_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "13e1dc2301b8f5b915210b64ea29ae3746080fb7df9608eb2569c1cc7f5f4494",
+      "image": "parts/oobb_part_plate_l_6_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        164.0,
+        49.811,
+        15.0
+      ],
+      "key": "0024bb3b70d375176bdef5d5",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 6 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "8ce6625d3f6d55eeeffb51350ef82f4af81111505352026a15b716b04f12b1bc"
+    },
+    {
+      "id": "oobb_part_plate_l_6_width_1_height_15_mm_depth_180_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_6_width_1_height_15_mm_depth_180_degree_max_increment/3dpr.stl",
+      "source_sha256": "a23b349ff9bdae0040614f3c3ca76648a3ea8a025db883b48e69068c1b4ac2b2",
+      "image": "parts/oobb_part_plate_l_6_width_1_height_15_mm_depth_180_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        164.0,
+        49.811,
+        15.0
+      ],
+      "key": "7d9dbd0adb613e87a6e81f13",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 6 Width 1 Height 15 Mm Depth 180 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "05110d2b9fefb3a3dac9bd55119cc1f0d3ac4405ac2a74822adfd6e69094f927"
+    },
+    {
+      "id": "oobb_part_plate_l_6_width_1_height_15_mm_depth_90_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_6_width_1_height_15_mm_depth_90_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "3be49f5aa926a3cb35610359bd492f62ebbae540680b1744ca6918d05f1a50c3",
+      "image": "parts/oobb_part_plate_l_6_width_1_height_15_mm_depth_90_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.49,
+        49.811,
+        15.0
+      ],
+      "key": "d9e09de399b8d7e4c49c4000",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 6 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "f6eea21b0c2279e09344a80fb001f39d941ee5636b0c8401305cafc944ba55f7"
+    },
+    {
+      "id": "oobb_part_plate_l_6_width_1_height_15_mm_depth_90_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_6_width_1_height_15_mm_depth_90_degree_max_increment/3dpr.stl",
+      "source_sha256": "86e991a22747b9afeb1fbaa0efcbb38dafb1127e168dfcd000776492e31b5b28",
+      "image": "parts/oobb_part_plate_l_6_width_1_height_15_mm_depth_90_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.49,
+        49.811,
+        15.0
+      ],
+      "key": "ceebc5ccd0a6e13350358d36",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 6 Width 1 Height 15 Mm Depth 90 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "ccf8ae55054392beb828966747047a88e225556a2eede42efdaf9fc18daf2138"
+    },
+    {
+      "id": "oobb_part_plate_l_6_width_1_height_3_mm_depth_180_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_6_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "16886e3f115e274827e9a0a81a8d205c85b73630d9b688edb720f5a1d5cff654",
+      "image": "parts/oobb_part_plate_l_6_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        164.0,
+        49.811,
+        3.0
+      ],
+      "key": "c3fc18f3ec2b21b34fb5fe8f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 6 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "347a64bfd397cd8c5683f31aecbb8ae4fa4c59b43988f6e835105cf2aa2c8333"
+    },
+    {
+      "id": "oobb_part_plate_l_6_width_1_height_3_mm_depth_180_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_6_width_1_height_3_mm_depth_180_degree_max_increment/3dpr.stl",
+      "source_sha256": "e526b42da081000e0f928c19e802bc490bad84eee91cbfac73b6e6d5aadeb305",
+      "image": "parts/oobb_part_plate_l_6_width_1_height_3_mm_depth_180_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        164.0,
+        49.811,
+        3.0
+      ],
+      "key": "a2a3273a7577e37df2e3afef",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 6 Width 1 Height 3 Mm Depth 180 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "84a84e6f218cc3a68dd63647aad83e2315a0bdf55d6d6154f802ac3d3b07976f"
+    },
+    {
+      "id": "oobb_part_plate_l_6_width_1_height_3_mm_depth_90_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_6_width_1_height_3_mm_depth_90_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "564185ba40a49307b1129bbc550f41609e994823e2e24c7fc5868e2d70478fed",
+      "image": "parts/oobb_part_plate_l_6_width_1_height_3_mm_depth_90_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.49,
+        49.811,
+        3.0
+      ],
+      "key": "cb5cf7c5e44ed1589660ed08",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 6 Width 1 Height 3 Mm Depth 90 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "33d02fe089a2f2c639283a04fa7dac212c8abc0afa20fd8060ee761efe7f6f88"
+    },
+    {
+      "id": "oobb_part_plate_l_6_width_1_height_3_mm_depth_90_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_6_width_1_height_3_mm_depth_90_degree_max_increment/3dpr.stl",
+      "source_sha256": "98d148f4784238f9c8c7893e5f71dd8f97ba6ea019d57a7decead701da878b90",
+      "image": "parts/oobb_part_plate_l_6_width_1_height_3_mm_depth_90_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.49,
+        49.811,
+        3.0
+      ],
+      "key": "d2bfe011450bdd528403c11f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 6 Width 1 Height 3 Mm Depth 90 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "4697bbac4e887382157f304a9b72f1f35e3ee391e5195b39023b3c72c9588198"
+    },
+    {
+      "id": "oobb_part_plate_l_6_width_3_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_6_width_3_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "265d9b61a1d0a1fae3d89b7cadb5d78840b4fa7829f14ecf74fae99b698319f6",
+      "image": "parts/oobb_part_plate_l_6_width_3_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        43.98,
+        15.0
+      ],
+      "key": "79b2a0c107540f3c76c91ae7",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 6 Width 3 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "6bdd3e6353a04509573cbc4810d693f41eb1922e1010d4c191ebe572af4ae336"
+    },
+    {
+      "id": "oobb_part_plate_l_6_width_3_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_6_width_3_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "c6df37a3fde64696c0ce61551779fa9e968e896dcd261ce791383d64ba2a6ed6",
+      "image": "parts/oobb_part_plate_l_6_width_3_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        43.98,
+        3.0
+      ],
+      "key": "e0046588de1b835c2067bd29",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 6 Width 3 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "89f26ca906046636cbfde7eb1c8fdce58cb75306ee35d47e342bc4591531f17f"
+    },
+    {
+      "id": "oobb_part_plate_l_6_width_4_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_6_width_4_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "ae91f1a13fc6a20a00448c7137a89f075c22b0a701209d5384d1a1b8ccd52744",
+      "image": "parts/oobb_part_plate_l_6_width_4_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        58.98,
+        15.0
+      ],
+      "key": "1764baea4ca6c9ea21f00320",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 6 Width 4 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "b241405953c9ae970953ed514292552f3ef96480a2661a2ebd415781fe5c4759"
+    },
+    {
+      "id": "oobb_part_plate_l_6_width_4_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_6_width_4_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "d032fb27eeb374545d3a24204f3582ee3472d29dd540121d27de44bd5951c90f",
+      "image": "parts/oobb_part_plate_l_6_width_4_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        58.98,
+        3.0
+      ],
+      "key": "784f8e1e233afbd9cd1caee9",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 6 Width 4 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "108106c227c97e0dc0d942da8c01c4864d801ff78285de17c99ba754bfadef6e"
+    },
+    {
+      "id": "oobb_part_plate_l_6_width_5_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_6_width_5_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "66cf6b2853170b0cd8b460130daeff7a2b2b0fcc8b52b2fee2dc111a5c3c6fc6",
+      "image": "parts/oobb_part_plate_l_6_width_5_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        73.98,
+        15.0
+      ],
+      "key": "1a38dbcde8b9c2a466fa8be3",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 6 Width 5 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "418b923001213ba4c74076a7d0a9b3a4de878e86724a5594d1fb64467fd40f8f"
+    },
+    {
+      "id": "oobb_part_plate_l_6_width_5_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_6_width_5_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "4e55ddd8e0f703e9001e195d1caefd986940697078c80c6b3557ff3f74d0051a",
+      "image": "parts/oobb_part_plate_l_6_width_5_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        73.98,
+        3.0
+      ],
+      "key": "a58c5cf799a07b7f807ff870",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 6 Width 5 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "6c03cedb276e19bab7f0fd9f974caccb8c4bab6c9604205ba622713d413ab2bb"
+    },
+    {
+      "id": "oobb_part_plate_l_6_width_6_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_6_width_6_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "19128a6b4aaa3ecab343ad79cce6c392acd0233a5c587f9ac9306bebf5f5b890",
+      "image": "parts/oobb_part_plate_l_6_width_6_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        88.98,
+        15.0
+      ],
+      "key": "b3dac6fd702fbd057a9b2ca0",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 6 Width 6 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "186d4fd08ce78d7228b775eba55b138a2a61e85e7a16a4ea020789e6741ee14b"
+    },
+    {
+      "id": "oobb_part_plate_l_6_width_6_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_6_width_6_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "04084d3eae8f510e95e37cd71777b6a545ad97238576dd0671f5b5d695aa47a5",
+      "image": "parts/oobb_part_plate_l_6_width_6_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        89.0,
+        88.98,
+        3.0
+      ],
+      "key": "bddde7b9dfdddb575390314a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 6 Width 6 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "6b06bbab5fcba34fc3389788becdf7e004a2e533bd196179a4c6472832b6c29c"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_1_height_15_mm_depth_180_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "b94efe7d26aedb4cdb5495b5ffc49541b848748ada6455809be76ce1635ac71b",
+      "image": "parts/oobb_part_plate_l_7_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        194.0,
+        49.811,
+        15.0
+      ],
+      "key": "5dd5f053b844bef74bc8da08",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "5ba80a3122d757b1d68dd2f677625301ddf577c3d3b284973708860245323194"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_1_height_15_mm_depth_180_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_1_height_15_mm_depth_180_degree_max_increment/3dpr.stl",
+      "source_sha256": "1adebbd61180188a8b482728541d1b5e7de3f328c6c2f43ccf713e786c07b604",
+      "image": "parts/oobb_part_plate_l_7_width_1_height_15_mm_depth_180_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        194.0,
+        49.811,
+        15.0
+      ],
+      "key": "173e7d9586f6dc489f2935cc",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 1 Height 15 Mm Depth 180 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "1807fd40f48194b9f3697efcf0b92027b9c4831a5b7867f82d29dd5d05ed92a1"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_1_height_15_mm_depth_90_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_1_height_15_mm_depth_90_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "d8e63a668ad70f6b25bcfb980c8230cfaa3519ec84e8f3cf5e07d7ae83466d33",
+      "image": "parts/oobb_part_plate_l_7_width_1_height_15_mm_depth_90_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.49,
+        49.811,
+        15.0
+      ],
+      "key": "31d7671a768060a885426d4d",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "7c618cda6f1bec96ed693bd164724e4efa7576d4cf229e8e25e775fce1900086"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_1_height_15_mm_depth_90_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_1_height_15_mm_depth_90_degree_max_increment/3dpr.stl",
+      "source_sha256": "43573cae3ab84a00304106a9c3120ac0181a559066f79faf77feb3cab9b0960f",
+      "image": "parts/oobb_part_plate_l_7_width_1_height_15_mm_depth_90_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.49,
+        49.811,
+        15.0
+      ],
+      "key": "317d3dc1e1890787684cdac0",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 1 Height 15 Mm Depth 90 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "28947443bbc2db0a80cb44ae66343681ecd0587c532ac156b1ea50e7c76894db"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "834dc9dddde02c625402c9e1aaece0eb6e69344d2b427748fe4bc32d2777b9b4",
+      "image": "parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        194.0,
+        49.811,
+        3.0
+      ],
+      "key": "3c445b97dccd7e5287706586",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "0b675c3580fd15a2e234541e1f461e35e3d4527c96c82b53761d9f05fb4be140"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_increment/3dpr.stl",
+      "source_sha256": "c26b411ddf518be59bbc82283a2e77cd71f4a56eb946a9af35505f6318534ddb",
+      "image": "parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        194.0,
+        49.811,
+        3.0
+      ],
+      "key": "25786f9971ce4738e9fd91b8",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 1 Height 3 Mm Depth 180 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "14705f6e1624b5ec118a35669e68511a57b7a817949a821d39d7e2b0528745d7"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_1_height_3_mm_depth_90_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_90_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "2864dfd131d5349bc1e789cdb3fdda36a1a8bfafbe4092152140fb75c0359c24",
+      "image": "parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_90_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.49,
+        49.811,
+        3.0
+      ],
+      "key": "87d33798d0e82f4e857a5c9e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 1 Height 3 Mm Depth 90 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "711b7e530dee5576fd6e350debf208d1df0439e4a5c8748add9ff44dfc02591a"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_1_height_3_mm_depth_90_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_90_degree_max_increment/3dpr.stl",
+      "source_sha256": "c73548937048811b2b0f012ed6d3e31c20fd4508906207255c1e107e53e3fed9",
+      "image": "parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_90_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.49,
+        49.811,
+        3.0
+      ],
+      "key": "294535a70cce3360ac82ee58",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 1 Height 3 Mm Depth 90 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "c0e54651d6426bdcb75244ccc60c2e82c221290a65011d5b24c7d22590fec3be"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_3_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_3_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "a4f6e18086fac8f381f0051df38a68cd516ca8e912562a679a6e7b6cedafbcca",
+      "image": "parts/oobb_part_plate_l_7_width_3_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        43.98,
+        15.0
+      ],
+      "key": "432ec2649d8d82acbcdc9792",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 3 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "977dde48946114b83314af27715828067b2f4988364fdf89ee68678b30e654c0"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_3_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_3_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "71fa33676339da84260ce65a18e0d7523dbd7f2349f60e91939c4232bef69f5f",
+      "image": "parts/oobb_part_plate_l_7_width_3_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        43.98,
+        3.0
+      ],
+      "key": "760f800d624ee918f9befd40",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 3 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "0810c9056af3868027a3d1526e77ccc8fcb6930d1df3771d9a94f70d8b2e39c6"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_4_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_4_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "bc41c0a928cb56c6371746a92efa47573a0d1218394365c77b72a092c648cf08",
+      "image": "parts/oobb_part_plate_l_7_width_4_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        58.98,
+        15.0
+      ],
+      "key": "3bae1258834b4ef87026a81e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 4 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "46503001c5c6dd2e76ba071af363a85af4713d94ccda54fb724ae6d8bf3befc4"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_4_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_4_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "2cfd3750917ddcb8dc17553ebc814829d7453605f25ea82bb481cbcec8140c2a",
+      "image": "parts/oobb_part_plate_l_7_width_4_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        58.98,
+        3.0
+      ],
+      "key": "a31a97d0cef05e971ced5016",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 4 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "4eba2b02fa3c111d234c7740d56688cea1517667dfee33a07784e615f4e69d02"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_5_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_5_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "73379b1e6e387e39c48d88e6c80146320d6077b76b5cbddd0292d04b7255a8e0",
+      "image": "parts/oobb_part_plate_l_7_width_5_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        73.98,
+        15.0
+      ],
+      "key": "13dfc767f8a19e02cf950d1a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 5 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "e537b336df43221b8bd41c3fb09580ab4fe91ca15dada5c42e37d3de04c94f91"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_5_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_5_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "f2ffcb68584fc8d3abe353817b1225b4a4dcfb0f3f09c255671de3a12c31d032",
+      "image": "parts/oobb_part_plate_l_7_width_5_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        73.98,
+        3.0
+      ],
+      "key": "f2351a98db91d3c761e80ff8",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 5 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "1cd04580a5418a083b22734fe1cd5e50ee5a35bf50744ab38208afa8d7521dc6"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_6_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_6_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "8cebef0bf509564557955b96b507b94cddd04459cb339ca11fc59fe20e3e29a7",
+      "image": "parts/oobb_part_plate_l_7_width_6_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        88.98,
+        15.0
+      ],
+      "key": "108a6ea7369f956bb30ea8b4",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 6 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "2326282a94fa32e80b2afe42f5a2b183bd04fef68353977bf37b1b97eb89f1ce"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_6_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_6_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "960a42374f90c053dd39bf08ef26aa9cd04cde9aa2773088fe3127e37f8a9ff4",
+      "image": "parts/oobb_part_plate_l_7_width_6_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        88.98,
+        3.0
+      ],
+      "key": "a1718bbe49285db1e1e7cf15",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 6 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "bedf1a29de9061e15c098992b26f4021d1c0189203b9b8d2333107ac45dc3b88"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_7_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_7_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "0496f77317a225a784e78ab6fcda74e7a57dbb05a7b51e2f47fb94316a17b4e6",
+      "image": "parts/oobb_part_plate_l_7_width_7_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        103.98,
+        15.0
+      ],
+      "key": "a3c97c0f408d6a388aee1f50",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 7 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "98daaf3340617d3e325663987cb64362cb2c48ac1451aa945fa5f759f88cb674"
+    },
+    {
+      "id": "oobb_part_plate_l_7_width_7_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_7_width_7_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "cbc69f12acd205e6d8f123a9f97fe7c3ae6a1bd9ed931435c84fdc3f9ea9d9d4",
+      "image": "parts/oobb_part_plate_l_7_width_7_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        104.0,
+        103.98,
+        3.0
+      ],
+      "key": "ed7820dc390646a9d36728f8",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 7 Width 7 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "7944fb34abc65078d6516c13d971a0b4fead508d34b98fbd5fcb0698c5a9542c"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_1_height_15_mm_depth_180_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "ede4de3b024658c56c49a87b6a1b50068129a0816eac0a805352899c94360544",
+      "image": "parts/oobb_part_plate_l_8_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        224.0,
+        49.811,
+        15.0
+      ],
+      "key": "d27d6ce3e27a10aeb2b832ca",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "3c0380e165a15fecc8e6e88b0c554999c0c87a8b60e1aae439ff447c8205d80c"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_1_height_15_mm_depth_180_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_1_height_15_mm_depth_180_degree_max_increment/3dpr.stl",
+      "source_sha256": "adcabd9a40bdb2d9927b3af1874dbc289288be5a55d013c080f9c61b881046c7",
+      "image": "parts/oobb_part_plate_l_8_width_1_height_15_mm_depth_180_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        224.0,
+        49.811,
+        15.0
+      ],
+      "key": "40d2a13d7db701323541e9eb",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 1 Height 15 Mm Depth 180 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "d191aa767cb2be29011b0a7c58f3878c5b116e306ccb526156cd6bd9c53ff967"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_1_height_15_mm_depth_90_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_1_height_15_mm_depth_90_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "adce33fc0b6813549d3a8e353eaef418a005e2ba85cd32eec141d2ed86fc32b8",
+      "image": "parts/oobb_part_plate_l_8_width_1_height_15_mm_depth_90_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.49,
+        49.811,
+        15.0
+      ],
+      "key": "79910c1ccf0cdf28bf4a2eba",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "4f75fddd08f51d14a6b03f0b5c059f80bb60ec02307d05476ce1fd923989fe3f"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_1_height_15_mm_depth_90_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_1_height_15_mm_depth_90_degree_max_increment/3dpr.stl",
+      "source_sha256": "462c836735fd02801079b398fb2c2a213f424bdae9c8d457e17eee928e688b5f",
+      "image": "parts/oobb_part_plate_l_8_width_1_height_15_mm_depth_90_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.49,
+        49.811,
+        15.0
+      ],
+      "key": "f2c18619c1ce3e2fe27bc9dc",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 1 Height 15 Mm Depth 90 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "1d9d6b4f967dfefcb9c00d88672cc063c72f292cd5099b2655e3f24366c80e85"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_1_height_3_mm_depth_180_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "191020d16941e71ee445194cc57620f983ae853cda8e93c9d4819b980abd4d55",
+      "image": "parts/oobb_part_plate_l_8_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        224.0,
+        49.811,
+        3.0
+      ],
+      "key": "c63d4af92057c2aed2ffc04d",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "d6d0015a95db9799965866d04b3fdfaa06d7521db2c877bc44efe8bb8d50e780"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_1_height_3_mm_depth_180_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_1_height_3_mm_depth_180_degree_max_increment/3dpr.stl",
+      "source_sha256": "c9d1a74ddf1eccacee42a05fe9278be3f2a0dd8fe5f41592d1fd52c01b292cbb",
+      "image": "parts/oobb_part_plate_l_8_width_1_height_3_mm_depth_180_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        224.0,
+        49.811,
+        3.0
+      ],
+      "key": "c64bbb095e3801b8c4461754",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 1 Height 3 Mm Depth 180 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "9399374be9ba074c84bd6d90ebccfa5d09853e841f6b52cb5f0ff73993031cd3"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_1_height_3_mm_depth_90_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_1_height_3_mm_depth_90_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "b43092bf808ab26202e3d1912e0ed6141d4f1389edfc22231b5faf50ccc8ae24",
+      "image": "parts/oobb_part_plate_l_8_width_1_height_3_mm_depth_90_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.49,
+        49.811,
+        3.0
+      ],
+      "key": "5ae8ad4b84abc58e4371451d",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 1 Height 3 Mm Depth 90 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "af0043d3009c5dc71aa501fb03621b7896c4aa18d3fc5a77988b48f7a3b828ee"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_1_height_3_mm_depth_90_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_1_height_3_mm_depth_90_degree_max_increment/3dpr.stl",
+      "source_sha256": "7bd0bbe9a42d2eb1c0340ae9c6481eb9274d19384e853ef7beaaa312ae81cc27",
+      "image": "parts/oobb_part_plate_l_8_width_1_height_3_mm_depth_90_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.49,
+        49.811,
+        3.0
+      ],
+      "key": "4fe067817b672f53198ce2a3",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 1 Height 3 Mm Depth 90 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "75e653385f0b258a51cc518b1e70299c8b3e90a3bfaaf13ed04dca936b9c5474"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_3_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_3_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "db6426701b366af1346963d876e23f1a5241335cf24eda4804467c415cccf47f",
+      "image": "parts/oobb_part_plate_l_8_width_3_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        43.98,
+        15.0
+      ],
+      "key": "9643e6085c79fe20f0f5c4d0",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 3 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "928de43d124ea2da7e314b2c313d5036d7bbed9f8fbf4c9bdb8e346c58c8d3fb"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_3_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_3_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "e0ce7c78fe0bc38fd2f846e650467d1aeaec10bcd0de18bcae432fca4575740f",
+      "image": "parts/oobb_part_plate_l_8_width_3_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        43.98,
+        3.0
+      ],
+      "key": "84813a398e252088a0b1cffb",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 3 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "aef27b3f254470cf07ddabf97d124507df0d191aecf567a0ca1f3f683dab1737"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_4_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_4_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "22930bc210dba80c36ed6f0e94df364e132a30a503898fe32c715a43aa26763c",
+      "image": "parts/oobb_part_plate_l_8_width_4_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        58.98,
+        15.0
+      ],
+      "key": "315aabd795a542037dcc9562",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 4 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "1981bc96848541ae8486ad572067067fc0fd9edcc6a13a92b000a3789845ba83"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_4_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_4_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "f42a7e5af322f8c3226af4b03955146828b8991fe2aa668ef5d3ced693404d34",
+      "image": "parts/oobb_part_plate_l_8_width_4_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        58.98,
+        3.0
+      ],
+      "key": "5868511f92674121d9e8ec84",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 4 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "eef3ca7df946d64d13815852fc7e47d247797ff51c9f6db60396c208b1782268"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_5_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_5_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "1745d29394aba56c181c4e54228d8da4f99135de5360a4ec5f3ea023bc61032c",
+      "image": "parts/oobb_part_plate_l_8_width_5_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        73.98,
+        15.0
+      ],
+      "key": "ab37718e381bb67a42b005f4",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 5 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "8e86a7e22bbcb7be25128df030ddea2db0e7ebcf363ec065765735f68c57dd82"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_5_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_5_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "bef2620fa9705aaa5a2bb04871cadee72f98d9a069f9688b3f732ed77d92866d",
+      "image": "parts/oobb_part_plate_l_8_width_5_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        73.98,
+        3.0
+      ],
+      "key": "1197db4500214bc4d512983f",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 5 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "a2ce1ab6351602a90c4fe86e41a5f9edfbfcb4efec7ffb8cb20fd23698438a34"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_6_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_6_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "7c2d3ff568d1a62502fa2145dfa7a47bbc33148d528ff6a28d0c1aada0bca3df",
+      "image": "parts/oobb_part_plate_l_8_width_6_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        88.98,
+        15.0
+      ],
+      "key": "f1788be7602a3db93f19cd40",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 6 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "d047d85c39158ebfd88781ab341b99fe0ce5667376d2210893b681e34e3a5154"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_6_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_6_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "1a16172e4e62ced425309cb5335754332c0b4f903173a005e717e5763c286e20",
+      "image": "parts/oobb_part_plate_l_8_width_6_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        88.98,
+        3.0
+      ],
+      "key": "82e1254d3d900696e94f30d7",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 6 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "7e8ee0a2a15069ef1ca2d10c56c823dfca673fbdf2167acba3909ebfeb4d9e13"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_7_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_7_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "9da532f200c965fe5dddf34f1d104ab5685d9c404b70af83d7ca097ead4b8c6d",
+      "image": "parts/oobb_part_plate_l_8_width_7_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        103.98,
+        15.0
+      ],
+      "key": "542fa0d9081dfafe8b3d3bd8",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 7 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "672d4d37978bd5ef8c20bab8b747e99e01f1ab393c057089c1cf56352f5e3325"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_7_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_7_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "f7c3a64098e9f3a3df886a3107afa60c34cf77b03b449d20159370d773f00308",
+      "image": "parts/oobb_part_plate_l_8_width_7_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        103.98,
+        3.0
+      ],
+      "key": "9f7a96507fe50da9500c973d",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 7 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "d120be2d54181f52f737e75be1a15175ef5919906e647284e68e8af939518613"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_8_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_8_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "41ead6d77a5b1101dab7a7c3ff859c9e836bddce4309bf85c22bd4170d90248d",
+      "image": "parts/oobb_part_plate_l_8_width_8_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        118.98,
+        15.0
+      ],
+      "key": "2654d1860fdb4683ebe09a3a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 8 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "3a976bb5c4efaefdaec6ed23a6a1213e6132107a8ab1570126e8da2c37683241"
+    },
+    {
+      "id": "oobb_part_plate_l_8_width_8_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_8_width_8_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "80ae243c9cb2f38c0849d31edb29520009d7fd80fc9b15a989265fa2eee5a19e",
+      "image": "parts/oobb_part_plate_l_8_width_8_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        119.0,
+        118.98,
+        3.0
+      ],
+      "key": "45d0668a8e45713042122070",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 8 Width 8 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "ffca3932da71493dbeefc79dc2ea5b54c2321cacd314746a2e5693bfb5177ae3"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "4579b872c28d40fb3c4d79974664071517910d9b13f97730d073e4b2807d663e",
+      "image": "parts/oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        254.0,
+        49.811,
+        15.0
+      ],
+      "key": "95ad82cc7d83e75002be4425",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "9fb078f735a05270542236adef0cc53382c34fb50cba9564e75d901a7e041087"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_increment/3dpr.stl",
+      "source_sha256": "b1b331a6ee8fd4aa8c447a5409dc7f7f7e29ff853f319a37cd5ed0ae007623f4",
+      "image": "parts/oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        254.0,
+        49.811,
+        15.0
+      ],
+      "key": "4e3a430f840f2bcfda050c48",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 1 Height 15 Mm Depth 180 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "7ffaad176797eaca6ca6281b0a7a929fd8cde15bdcb528268a8f5971267c537d"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_1_height_15_mm_depth_90_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_1_height_15_mm_depth_90_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "085c963f4b0d7e16ebda90922684cf925f32e974361bf60c62b194412b9ca979",
+      "image": "parts/oobb_part_plate_l_9_width_1_height_15_mm_depth_90_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.49,
+        49.811,
+        15.0
+      ],
+      "key": "376530f5f874df050efb1368",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "ad07c1d6bad3215ce3c78307efdd9bcc7802e9d2db3b3c095cbc37cfce23dbd9"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_1_height_15_mm_depth_90_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_1_height_15_mm_depth_90_degree_max_increment/3dpr.stl",
+      "source_sha256": "7e6033a27d7fd368759ab08e33aa0bdeb3f8b57b5995895a5d9ad245207e83ee",
+      "image": "parts/oobb_part_plate_l_9_width_1_height_15_mm_depth_90_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.49,
+        49.811,
+        15.0
+      ],
+      "key": "6f6fe03f81479efa5873383e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 1 Height 15 Mm Depth 90 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "27c6065a7fd744fb778bbe33b43a0a25b85141f8ec6150107ff02ba2037772c1"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_1_height_3_mm_depth_180_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "2f5ea48dcd75c113f9362f035b3a0f23ba35fa82f3f032e6dc56836a553c6c8a",
+      "image": "parts/oobb_part_plate_l_9_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        254.0,
+        49.811,
+        3.0
+      ],
+      "key": "2428776a8c9a1e397a3d3e2c",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "dbc19c1745995192de2da4cbf698fd431d44f030a3af99f0ac3616878d45de55"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_1_height_3_mm_depth_180_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_1_height_3_mm_depth_180_degree_max_increment/3dpr.stl",
+      "source_sha256": "6ff0418223a41ac8d7bf0867d59922ec0c80892f240f3480b4f2c998bf6d7d52",
+      "image": "parts/oobb_part_plate_l_9_width_1_height_3_mm_depth_180_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        254.0,
+        49.811,
+        3.0
+      ],
+      "key": "88e4cae3b551dbfa757fb7f8",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 1 Height 3 Mm Depth 180 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "d5d1620de73966c45604341fcb716c92ab1f006c1d06d8c837de4a0b4113da23"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_1_height_3_mm_depth_90_degree_max_full_arc",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_1_height_3_mm_depth_90_degree_max_full_arc/3dpr.stl",
+      "source_sha256": "54e8f84c8b0c1f43d6179f49f5cf94b8f62c78a8501ae8caaff2ffe2f790cde7",
+      "image": "parts/oobb_part_plate_l_9_width_1_height_3_mm_depth_90_degree_max_full_arc/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.49,
+        49.811,
+        3.0
+      ],
+      "key": "d9181e700fad864dec683bd9",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 1 Height 3 Mm Depth 90 Degree Max Full Arc \u2014 Print layout",
+      "image_sha256": "94bb596cf544ecf126325bd96cd3fca38aab38e260d8f66f5043983eb625799f"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_1_height_3_mm_depth_90_degree_max_increment",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_1_height_3_mm_depth_90_degree_max_increment/3dpr.stl",
+      "source_sha256": "abc14b6e844261498ab9bffeeb7b8c027a9875410191c19691cc38fda6869f0c",
+      "image": "parts/oobb_part_plate_l_9_width_1_height_3_mm_depth_90_degree_max_increment/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.49,
+        49.811,
+        3.0
+      ],
+      "key": "da262bf98a16ae0d3e3a3ed5",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 1 Height 3 Mm Depth 90 Degree Max Increment \u2014 Print layout",
+      "image_sha256": "98a2f18ff67dbe07529a17a882887918d57aeb1c390488d676e8ea9fba33e4b3"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_3_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_3_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "ddeb12fbc837c2fb9ba12a986bda345fcef65219d46b7f6925c26840dbf1d83a",
+      "image": "parts/oobb_part_plate_l_9_width_3_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        43.98,
+        15.0
+      ],
+      "key": "c438697b93741ca2b13bbb7e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 3 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "d0a82403b58a4ac49b5759f35df795044f6a0e01051fd6623108b07e59862f4e"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_3_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_3_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "a500cf3ffaa5d2238d2c0831bd43e63530bbb72dfaa4abf1332a274c3b227766",
+      "image": "parts/oobb_part_plate_l_9_width_3_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        43.98,
+        3.0
+      ],
+      "key": "881637e148ebcae2ff033952",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 3 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "8097354c02d412559e2e2b89751b14afb77452e35f6d6637a3e6227187feaa54"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_4_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_4_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "30888b5a57ca01a222fe2348610d0dd1ac2b31a5ac66e058270250f5ba6a5dfd",
+      "image": "parts/oobb_part_plate_l_9_width_4_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        58.98,
+        15.0
+      ],
+      "key": "5b26f5eb5c41b685a123af2d",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 4 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "dfed730a147ba1c67d0f99bd43c48f15dcc7b06e21c5cd4541d4a46d60794f49"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_4_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_4_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "c2c91c444de61bdb404ffa43cfff603890f6a07f2fe3cf6cbf73982823726668",
+      "image": "parts/oobb_part_plate_l_9_width_4_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        58.98,
+        3.0
+      ],
+      "key": "a9dace7f6f3f5af41a665740",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 4 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "e1f533b3c1a3d1c6930d9e4feebc9ad2ba07bc251b28fa19c2a23b412212f3f5"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_5_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_5_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "c883305d801e95a15b08a8dbcf82e915cdc6e7a0fab9974f8a7c30ba0103d42c",
+      "image": "parts/oobb_part_plate_l_9_width_5_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        73.98,
+        15.0
+      ],
+      "key": "e380de23113dad777b760d8c",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 5 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "f5eabdc13224c4c15550aaa4e0bd1b01df43ad743f08f7e980489343758e04ff"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_5_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_5_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "5826381ee2c30b64903321604e22f97c1f22dafb519cddcc17699937300b1191",
+      "image": "parts/oobb_part_plate_l_9_width_5_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        73.98,
+        3.0
+      ],
+      "key": "cce1939c67c73d9dc76bb2b6",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 5 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "6f0205f914ee32aa6c84d1a60800eb6691f061425d6164a9bc6c97a497aac193"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_6_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_6_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "7ac9b1bea0d58c597e3603961c90b4306acd7f0a03eb99da272f8d7ea16a80b7",
+      "image": "parts/oobb_part_plate_l_9_width_6_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        88.98,
+        15.0
+      ],
+      "key": "d0960954f3e0bcd2d8696b57",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 6 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "9141eb5a7cd960d318906ea96e178ec481e135e9125ba3c4d12773d8126e52e5"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_6_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_6_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "5fc7203e1ca7be883e60177c1a281b101c03fab63cebbebdb33c33f44773efbe",
+      "image": "parts/oobb_part_plate_l_9_width_6_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        88.98,
+        3.0
+      ],
+      "key": "5b91a90ed58a8f7f68158863",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 6 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "c3bf109cd54da6e1ee626ea6871ac2571bccc01a0319a3cb3a956fb9aac19f8c"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_7_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_7_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "d47f1e071fc682b199c8a388121dc1dde6348bd8ecb03d254dd5b5bb18ef3567",
+      "image": "parts/oobb_part_plate_l_9_width_7_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        103.98,
+        15.0
+      ],
+      "key": "92b6c484297eda15e0b51e6e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 7 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "df29a6460facb47c7ea2d2a632c024600b56f76a72fcf13da13660f0f6dae08a"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_7_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_7_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "5bda73b45b01137c803dc171745ef69a7514bf45423a279c3210825425041d9f",
+      "image": "parts/oobb_part_plate_l_9_width_7_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        103.98,
+        3.0
+      ],
+      "key": "a496a4a006a739176bf3afbd",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 7 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "982562d29786334c8bca5cc7d0f4b45b7728ed05f20abba4ff6a8f545075bd0a"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_8_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_8_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "cc1b5dc6c7a3b6470fcc1ee881ec88c7ff47855fb66fce83abde4ad1cc47ad13",
+      "image": "parts/oobb_part_plate_l_9_width_8_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        118.98,
+        15.0
+      ],
+      "key": "bab6b63a3ceca2fe35232987",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 8 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "0cb3d49f835d9678f9cce0e7e134126831f16e264cc4b2ee5ed9c74ac8d8f9c0"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_8_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_8_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "49c630f98a9e740857b1ab23bc1d44b980b3ed4fa8154e9e0a95341d4bd8922d",
+      "image": "parts/oobb_part_plate_l_9_width_8_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        118.98,
+        3.0
+      ],
+      "key": "58a73d27bd3827f3c574ac31",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 8 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "b085fe5dd1bbea92954fdb92fac48c252f3f94f8835bbf4bb566ae9de5e8cf37"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_9_height_15_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_9_height_15_mm_depth/3dpr.stl",
+      "source_sha256": "f45ce640066775b7e36c53a69822620b643e0233592ca68560dc66e90750ef58",
+      "image": "parts/oobb_part_plate_l_9_width_9_height_15_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        133.98,
+        15.0
+      ],
+      "key": "f301cb1a39b62fff3d02366d",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 9 Height 15 Mm Depth \u2014 Print layout",
+      "image_sha256": "4de7360ad999d1e3434964be44acf87587ab08560827d44b293a6d0ae689a46a"
+    },
+    {
+      "id": "oobb_part_plate_l_9_width_9_height_3_mm_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_plate_l_9_width_9_height_3_mm_depth/3dpr.stl",
+      "source_sha256": "d776fa7387783fa523dc54f4e7bf4692b9e2f858bd43f3d7fc137dc25cdf2696",
+      "image": "parts/oobb_part_plate_l_9_width_9_height_3_mm_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        134.0,
+        133.98,
+        3.0
+      ],
+      "key": "3f1a79b3f56f9e3401bcbfb3",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Plate L 9 Width 9 Height 3 Mm Depth \u2014 Print layout",
+      "image_sha256": "3b0c066910dc302074ae367f30b2da08e5d1991dae90b9b69a2ee207c4a80d28"
+    }
+  ]
+}

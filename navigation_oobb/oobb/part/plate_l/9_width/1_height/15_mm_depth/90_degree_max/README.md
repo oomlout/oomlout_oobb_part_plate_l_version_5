@@ -1,0 +1,10 @@
+<!-- oobb-presentation:start -->
+# 90 degree max
+
+[Canonical parts](../../../../../../../../parts/)
+
+[Parent category](../)
+
+- [full_arc](../../../../../../../../parts/oobb_part_plate_l_9_width_1_height_15_mm_depth_90_degree_max_full_arc/)
+- [increment](../../../../../../../../parts/oobb_part_plate_l_9_width_1_height_15_mm_depth_90_degree_max_increment/)
+<!-- oobb-presentation:end -->

@@ -1,0 +1,38 @@
+angle: 135
+bracket_style: upright
+classification: oobb
+color: ''
+description_extra: ''
+description_main: 5_width_5_height_15_mm_depth_135_degree
+height: 5
+manufacturer: ''
+name: plate_bracket_l
+oobb_details:
+  angle: 135
+  bracket_style: upright
+  depth: 15
+  height: 5
+  oobb_name: plate_bracket_l
+  thickness: 15
+  width: 5
+part_name: plate_bracket_l
+part_number: ''
+size: plate_bracket_l
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: plate_bracket_l
+taxonomy_4: 5_width
+taxonomy_5: 5_height
+taxonomy_6: 15_mm_depth
+taxonomy_7: 135_degree
+taxonomy_8: ''
+taxonomy_9: ''
+thickness: 15
+type: part
+width: 5

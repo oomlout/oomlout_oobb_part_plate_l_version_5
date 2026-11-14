@@ -1,0 +1,9 @@
+{
+  "title": "OOBB L plates",
+  "summary": "Parametric OOBB L plates, upright brackets and angle variants for modular mounting.",
+  "parts": "Choose the required bracket or angle variant. The preview shows the actual exported geometry; mounting hardware is application-specific.",
+  "assembly": "Use the part metadata to select the dimensions and angle. Prepare the print-adjusted mesh in your slicer and check the intended fit before mounting.",
+  "modes": [
+    "3dpr"
+  ]
+}

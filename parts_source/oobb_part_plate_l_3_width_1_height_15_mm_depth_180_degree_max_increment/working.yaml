@@ -1,0 +1,39 @@
+angle_max: 180
+arc_radius: 22.5
+arc_style: increment
+classification: oobb
+color: ''
+description_extra: ''
+description_main: 3_width_1_height_15_mm_depth_180_degree_max_increment
+height: 1
+manufacturer: ''
+name: plate_l
+oobb_details:
+  angle_max: 180
+  arc_radius: 22.5
+  arc_style: increment
+  depth: 15
+  height: 1
+  oobb_name: plate_l
+  thickness: 15
+  width: 3
+part_number: ''
+size: plate_l
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: plate_l
+taxonomy_4: 3_width
+taxonomy_5: 1_height
+taxonomy_6: 15_mm_depth
+taxonomy_7: 180_degree_max
+taxonomy_8: increment
+taxonomy_9: ''
+thickness: 15
+type: part
+width: 3

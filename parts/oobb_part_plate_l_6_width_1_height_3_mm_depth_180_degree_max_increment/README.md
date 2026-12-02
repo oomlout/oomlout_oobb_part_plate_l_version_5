@@ -328,6 +328,20 @@ width: 6
 
 Choose the required bracket or angle variant. The preview shows the actual exported geometry; mounting hardware is application-specific.
 
+<!-- oobb-print-projects:start -->
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Oobb Part Plate L 6 Width 1 Height 3 Mm Depth 180 Degree Max Increment | 1 | Print one copy flat; longer plates may be rotated on the bed. |
+
+[Plate details (YAML)](plates.yaml)
+<!-- oobb-print-projects:end -->
+
 ## Assembly
 
 Use the part metadata to select the dimensions and angle. Prepare the print-adjusted mesh in your slicer and check the intended fit before mounting.

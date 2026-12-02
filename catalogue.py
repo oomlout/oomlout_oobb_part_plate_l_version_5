@@ -191,6 +191,11 @@ def navigation(root=ROOT):
                 p.unlink()
         for p in sorted((x for x in nav.rglob('*') if x.is_dir()),key=lambda x:len(x.parts),reverse=True):
             if not any(p.iterdir()):p.rmdir()
+    main_index = root / 'output/main/plates.yaml'
+    if main_index.is_file():
+        sys.path.insert(0, str(ROOT / 'components/print_profiles'))
+        from print_project_readmes import update_print_links
+        update_print_links(root, [*root.glob('parts/*/plates.yaml'), main_index])
     return {'records':len(leaves),'navigation_files':sum(p.is_file() for p in nav.rglob('*'))}
 
 def sources(root=ROOT, part_filter=''):

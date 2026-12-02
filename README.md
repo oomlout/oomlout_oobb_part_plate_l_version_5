@@ -1,15 +1,13 @@
 <!-- oobb-presentation:start -->
 # OOBB L plates
 
-AI-generated images and instructions. Errors possible.
-
-## Summary
-
 Parametric OOBB L plates, upright brackets and angle variants for modular mounting.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![Example CAD preview](parts/oobb_part_plate_bracket_l_12_width_12_height_15_mm_depth/3dpr_presentation.png)
+AI-generated images and instructions. Errors possible.
+
+[![Example CAD preview](parts/oobb_part_plate_bracket_l_12_width_12_height_15_mm_depth/3dpr_presentation.png)](parts/oobb_part_plate_bracket_l_12_width_12_height_15_mm_depth/)
 
 [Example part](parts/oobb_part_plate_bracket_l_12_width_12_height_15_mm_depth/)
 

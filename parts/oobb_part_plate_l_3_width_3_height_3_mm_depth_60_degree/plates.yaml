@@ -1,0 +1,54 @@
+project: Oobb Part Plate L 3 Width 3 Height 3 Mm Depth 60 Degree
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 4c59d5f7bdfbf19d32410ff3169e54ac857d96dfd13f891ee23e37bf0133058f
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_plate_l_3_width_3_height_3_mm_depth_60_degree
+    name: Oobb Part Plate L 3 Width 3 Height 3 Mm Depth 60 Degree
+    source_stls:
+    - parts/oobb_part_plate_l_3_width_3_height_3_mm_depth_60_degree/3dpr.stl
+    source_sha256:
+    - 9c9c0724fc0afe484d25eb7cae0e7c79ec4ee9ce13b1f8147da27c810c9c9012
+    objects:
+    - name: Oobb Part Plate L 3 Width 3 Height 3 Mm Depth 60 Degree
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy flat; longer plates may be rotated on the bed.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 4c59d5f7bdfbf19d32410ff3169e54ac857d96dfd13f891ee23e37bf0133058f
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 280984
+    warnings: ''

@@ -45,7 +45,7 @@ kwargs:
   angle: 30
   bracket_style: upright
   depth: 15
-  filter: ''
+  filter: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree
   generate_stl: false
   height: 5
   modes:
@@ -59,7 +59,7 @@ kwargs:
   overwrite: true
   thickness: 15
   typ: fast
-  type: default_plate_bracket_l
+  type: C:\gh\oomlout_oobb_part_plate_l_version_5_plate_bracket_l
   width: 5
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree
 link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree
@@ -335,7 +335,7 @@ thing:
       h: 30.0
       inclusion: laser
       pos:
-      - 45.0
+      - 45.001
       - 0.0
       - -7.5
       r: 1.5
@@ -349,7 +349,7 @@ thing:
       h: 30.0
       inclusion: 3dpr
       pos:
-      - 45.0
+      - 45.001
       - 0.0
       - -7.5
       r: 1.8
@@ -363,7 +363,7 @@ thing:
       h: 30.0
       inclusion: 'true'
       pos:
-      - 45.0
+      - 45.001
       - 0.0
       - -7.5
       r: 1.5
@@ -377,7 +377,7 @@ thing:
       h: 30.0
       inclusion: laser
       pos:
-      - 52.5
+      - 52.501
       - 0.0
       - -7.5
       r: 3.0
@@ -391,7 +391,7 @@ thing:
       h: 30.0
       inclusion: 3dpr
       pos:
-      - 52.5
+      - 52.501
       - 0.0
       - -7.5
       r: 3.25
@@ -405,7 +405,7 @@ thing:
       h: 30.0
       inclusion: 'true'
       pos:
-      - 52.5
+      - 52.501
       - 0.0
       - -7.5
       r: 3.0
@@ -419,7 +419,7 @@ thing:
       h: 30.0
       inclusion: laser
       pos:
-      - 60.0
+      - 60.001
       - 0.0
       - -7.5
       r: 1.5
@@ -433,7 +433,7 @@ thing:
       h: 30.0
       inclusion: 3dpr
       pos:
-      - 60.0
+      - 60.001
       - 0.0
       - -7.5
       r: 1.8
@@ -447,7 +447,7 @@ thing:
       h: 30.0
       inclusion: 'true'
       pos:
-      - 60.0
+      - 60.001
       - 0.0
       - -7.5
       r: 1.5
@@ -461,7 +461,7 @@ thing:
       h: 30.0
       inclusion: laser
       pos:
-      - 67.5
+      - 67.501
       - 0.0
       - -7.5
       r: 3.0
@@ -475,7 +475,7 @@ thing:
       h: 30.0
       inclusion: 3dpr
       pos:
-      - 67.5
+      - 67.501
       - 0.0
       - -7.5
       r: 3.25
@@ -489,7 +489,7 @@ thing:
       h: 30.0
       inclusion: 'true'
       pos:
-      - 67.5
+      - 67.501
       - 0.0
       - -7.5
       r: 3.0
@@ -503,7 +503,7 @@ thing:
       h: 22.5
       inclusion: laser
       pos:
-      - 37.23076211353316
+      - 37.23176211353316
       - 0.0
       - 16.00480947161671
       r: 1.5
@@ -517,7 +517,7 @@ thing:
       h: 22.5
       inclusion: 3dpr
       pos:
-      - 37.23076211353316
+      - 37.23176211353316
       - 0.0
       - 16.00480947161671
       r: 1.8
@@ -531,7 +531,7 @@ thing:
       h: 22.5
       inclusion: 'true'
       pos:
-      - 37.23076211353316
+      - 37.23176211353316
       - 0.0
       - 16.00480947161671
       r: 1.5
@@ -545,7 +545,7 @@ thing:
       h: 22.5
       inclusion: laser
       pos:
-      - 43.72595264191645
+      - 43.72695264191645
       - 0.0
       - 19.754809471616706
       r: 3.0
@@ -559,7 +559,7 @@ thing:
       h: 22.5
       inclusion: 3dpr
       pos:
-      - 43.72595264191645
+      - 43.72695264191645
       - 0.0
       - 19.754809471616706
       r: 3.25
@@ -573,7 +573,7 @@ thing:
       h: 22.5
       inclusion: 'true'
       pos:
-      - 43.72595264191645
+      - 43.72695264191645
       - 0.0
       - 19.754809471616706
       r: 3.0
@@ -587,7 +587,7 @@ thing:
       h: 22.5
       inclusion: laser
       pos:
-      - 50.22114317029974
+      - 50.22214317029974
       - 0.0
       - 23.504809471616706
       r: 1.5
@@ -601,7 +601,7 @@ thing:
       h: 22.5
       inclusion: 3dpr
       pos:
-      - 50.22114317029974
+      - 50.22214317029974
       - 0.0
       - 23.504809471616706
       r: 1.8
@@ -615,7 +615,7 @@ thing:
       h: 22.5
       inclusion: 'true'
       pos:
-      - 50.22114317029974
+      - 50.22214317029974
       - 0.0
       - 23.504809471616706
       r: 1.5
@@ -629,7 +629,7 @@ thing:
       h: 22.5
       inclusion: laser
       pos:
-      - 56.71633369868303
+      - 56.71733369868303
       - 0.0
       - 27.254809471616706
       r: 3.0
@@ -643,7 +643,7 @@ thing:
       h: 22.5
       inclusion: 3dpr
       pos:
-      - 56.71633369868303
+      - 56.71733369868303
       - 0.0
       - 27.254809471616706
       r: 3.25
@@ -657,7 +657,7 @@ thing:
       h: 22.5
       inclusion: 'true'
       pos:
-      - 56.71633369868303
+      - 56.71733369868303
       - 0.0
       - 27.254809471616706
       r: 3.0
@@ -671,7 +671,7 @@ thing:
       h: 22.5
       inclusion: laser
       pos:
-      - 63.21152422706632
+      - 63.21252422706632
       - 0.0
       - 31.004809471616706
       r: 1.5
@@ -685,7 +685,7 @@ thing:
       h: 22.5
       inclusion: 3dpr
       pos:
-      - 63.21152422706632
+      - 63.21252422706632
       - 0.0
       - 31.004809471616706
       r: 1.8
@@ -699,7 +699,7 @@ thing:
       h: 22.5
       inclusion: 'true'
       pos:
-      - 63.21152422706632
+      - 63.21252422706632
       - 0.0
       - 31.004809471616706
       r: 1.5
@@ -742,7 +742,7 @@ thing:
     type: positive
   - depth: 30.0
     pos:
-    - 45.0
+    - 45.001
     - 0.0
     - -7.5
     radius_name: m3
@@ -754,7 +754,7 @@ thing:
     type: negative
   - depth: 30.0
     pos:
-    - 52.5
+    - 52.501
     - 0.0
     - -7.5
     radius_name: m6
@@ -766,7 +766,7 @@ thing:
     type: negative
   - depth: 30.0
     pos:
-    - 60.0
+    - 60.001
     - 0.0
     - -7.5
     radius_name: m3
@@ -778,7 +778,7 @@ thing:
     type: negative
   - depth: 30.0
     pos:
-    - 67.5
+    - 67.501
     - 0.0
     - -7.5
     radius_name: m6
@@ -790,7 +790,7 @@ thing:
     type: negative
   - depth: 22.5
     pos:
-    - 37.23076211353316
+    - 37.23176211353316
     - 0.0
     - 16.00480947161671
     radius_name: m3
@@ -802,7 +802,7 @@ thing:
     type: negative
   - depth: 22.5
     pos:
-    - 43.72595264191645
+    - 43.72695264191645
     - 0.0
     - 19.754809471616706
     radius_name: m6
@@ -814,7 +814,7 @@ thing:
     type: negative
   - depth: 22.5
     pos:
-    - 50.22114317029974
+    - 50.22214317029974
     - 0.0
     - 23.504809471616706
     radius_name: m3
@@ -826,7 +826,7 @@ thing:
     type: negative
   - depth: 22.5
     pos:
-    - 56.71633369868303
+    - 56.71733369868303
     - 0.0
     - 27.254809471616706
     radius_name: m6
@@ -838,7 +838,7 @@ thing:
     type: negative
   - depth: 22.5
     pos:
-    - 63.21152422706632
+    - 63.21252422706632
     - 0.0
     - 31.004809471616706
     radius_name: m3
@@ -851,17 +851,17 @@ thing:
   components_string:
   - rounded_rectangle_shape_positive_type_37.0_0_0_pos_74_15_15_size_5_radius_0_0_0_rot
   - rounded_rectangle_shape_positive_type_40.04534467583259_0_17.629809471616706_pos_66.5_15_15_size_5_radius_0_-30_0_rot
-  - oobb_hole_shape_negative_type_m3_radius_name_30.0_depth_45.0_0.0_-7.5_pos_0_0_0_rot
-  - oobb_hole_shape_negative_type_m6_radius_name_30.0_depth_52.5_0.0_-7.5_pos_0_0_0_rot
-  - oobb_hole_shape_negative_type_m3_radius_name_30.0_depth_60.0_0.0_-7.5_pos_0_0_0_rot
-  - oobb_hole_shape_negative_type_m6_radius_name_30.0_depth_67.5_0.0_-7.5_pos_0_0_0_rot
-  - oobb_hole_shape_negative_type_m3_radius_name_22.5_depth_37.23076211353316_0.0_16.00480947161671_pos_0_-30_0_rot
-  - oobb_hole_shape_negative_type_m6_radius_name_22.5_depth_43.72595264191645_0.0_19.754809471616706_pos_0_-30_0_rot
-  - oobb_hole_shape_negative_type_m3_radius_name_22.5_depth_50.22114317029974_0.0_23.504809471616706_pos_0_-30_0_rot
-  - oobb_hole_shape_negative_type_m6_radius_name_22.5_depth_56.71633369868303_0.0_27.254809471616706_pos_0_-30_0_rot
-  - oobb_hole_shape_negative_type_m3_radius_name_22.5_depth_63.21152422706632_0.0_31.004809471616706_pos_0_-30_0_rot
+  - oobb_hole_shape_negative_type_m3_radius_name_30.0_depth_45.001_0.0_-7.5_pos_0_0_0_rot
+  - oobb_hole_shape_negative_type_m6_radius_name_30.0_depth_52.501_0.0_-7.5_pos_0_0_0_rot
+  - oobb_hole_shape_negative_type_m3_radius_name_30.0_depth_60.001_0.0_-7.5_pos_0_0_0_rot
+  - oobb_hole_shape_negative_type_m6_radius_name_30.0_depth_67.501_0.0_-7.5_pos_0_0_0_rot
+  - oobb_hole_shape_negative_type_m3_radius_name_22.5_depth_37.23176211353316_0.0_16.00480947161671_pos_0_-30_0_rot
+  - oobb_hole_shape_negative_type_m6_radius_name_22.5_depth_43.72695264191645_0.0_19.754809471616706_pos_0_-30_0_rot
+  - oobb_hole_shape_negative_type_m3_radius_name_22.5_depth_50.22214317029974_0.0_23.504809471616706_pos_0_-30_0_rot
+  - oobb_hole_shape_negative_type_m6_radius_name_22.5_depth_56.71733369868303_0.0_27.254809471616706_pos_0_-30_0_rot
+  - oobb_hole_shape_negative_type_m3_radius_name_22.5_depth_63.21252422706632_0.0_31.004809471616706_pos_0_-30_0_rot
   depth: 15
-  description: default plate bracket l 5x5x15
+  description: C:\gh\oomlout oobb part plate l version 5 plate bracket l 5x5x15
   description_extra: ''
   description_main: 5_width_5_height_15_mm_depth_30_degree
   directory: parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree
@@ -871,11 +871,12 @@ thing:
   id_no_class: part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree
   id_no_size: 5_width_5_height_15_mm_depth_30_degree
   id_no_type: plate_bracket_l_5_width_5_height_15_mm_depth_30_degree
+  id_oobb: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree
   kwargs:
     angle: 30
     bracket_style: upright
     depth: 15
-    filter: ''
+    filter: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree
     generate_stl: false
     height: 5
     modes:
@@ -890,7 +891,7 @@ thing:
     save_type: none
     thickness: 15
     typ: fast
-    type: default_plate_bracket_l
+    type: C:\gh\oomlout_oobb_part_plate_l_version_5_plate_bracket_l
     width: 5
   link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree
   link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree
@@ -910,9 +911,10 @@ thing:
   name_no_size: 5 Width 5 Height 15 Mm Depth 30 Degree
   name_no_type: Plate Bracket L 5 Width 5 Height 15 Mm Depth 30 Degree
   name_proper: Oobb Part Plate Bracket L 5 Width 5 Height 15 Mm Depth 30 Degree
-  name_short: Default Plate Bracket L 5x5x15 15 Depth
+  name_short: C:\Gh\Oomlout Plate L Version 5 Plate
   name_space: oobb part plate bracket l 5 width 5 height 15 mm depth 30 degree
-  name_text: Oobb Part Default Plate Bracket L 5 Width 5 Height 15 mm Depth 15 Depth
+  name_text: Oobb Part C:\Gh\Oomlout Oobb Part Plate L Version 5 Plate Bracket L 5
+    Width 5 Height 15 mm Depth 15 Depth
   name_upper: OOBB PART PLATE BRACKET L 5 WIDTH 5 HEIGHT 15 MM DEPTH 30 DEGREE
   oobb_details:
     angle: 30
@@ -982,6 +984,7 @@ thing:
   oomp_key: oomp_oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree
   part_name: plate_bracket_l
   part_number: ''
+  project_name: C:\gh\oomlout_oobb_part_plate_l_version_5
   short_name: ''
   size: plate_bracket_l
   taxonomy_1: oobb

@@ -17,3 +17,4 @@
 *.json whitespace=cr-at-eol
 *.yaml whitespace=cr-at-eol
 /examples/** whitespace=cr-at-eol
+*.3mf binary

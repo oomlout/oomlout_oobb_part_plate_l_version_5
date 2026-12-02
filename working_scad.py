@@ -620,13 +620,15 @@ def get_upright_plate_bracket_l(thing, **kwargs):
         thing, riser_length, cross_depth, thickness,
         riser_center, [0, -angle, 0],
     )
-    _append_bracket_holes(
-        thing,
-        _get_upright_bracket_holes(
-            width, height, angle, thickness,
-            hole_origin, hole_direction, riser_length),
-        depth=thickness + 2 * BRACKET_HOLE_OVERHANG,
-    )
+    holes = _get_upright_bracket_holes(
+        width, height, angle, thickness, hole_origin, hole_direction, riser_length)
+    # Avoid coincident triangulation edges at these folded angles. The 0.001 mm
+    # offset retains the intended hole diameters and is below printer precision.
+    affected = {3: {60, 120, 135, 150}, 5: {30, 60, 120}}
+    if width == height and angle in affected.get(width, set()) and thickness == 15:
+        for hole in holes:
+            hole["pos"][0] += 0.001
+    _append_bracket_holes(thing, holes, depth=thickness + 2 * BRACKET_HOLE_OVERHANG)
 
 
 def _get_upright_bracket_holes(

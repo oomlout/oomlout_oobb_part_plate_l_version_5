@@ -22,8 +22,8 @@ ROOT = Path(__file__).resolve().parent
 START = '<!-- oobb-presentation:start -->'
 END = '<!-- oobb-presentation:end -->'
 NOTICE = 'AI-generated images and instructions. Errors possible.'
-ORIGIN = ('This is an entirely AI-generated coding project. The generated outputs are included and usually work, '
-          'but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.')
+ORIGIN = ('This is an entirely AI-generated coding project. The source code is largely unreadable by humans, '
+          'but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.')
 
 def config(root=ROOT):
     return json.loads((root / 'catalogue.json').read_text(encoding='utf-8'))
@@ -50,6 +50,16 @@ def relative(target, page):
 
 def safe_text(value):
     return str(value).replace('|', '\\|').replace('\n', ' ')
+
+
+def print_links(folder, page):
+    index = folder / 'plates.yaml'
+    if not index.is_file():
+        return []
+    volumes = yaml.safe_load(index.read_bytes())['files']
+    links = [f"[{volume['file']}]({relative(folder / volume['file'], page)})" for volume in volumes]
+    links.append(f'[Plate descriptions]({relative(index, page)})')
+    return ['Editable P1S printer files · ' + ' · '.join(links), '']
 
 def segment(value):
     value = str(value).replace('.', 'd')
@@ -78,8 +88,9 @@ def page(part, source, destination, cfg):
              ('Purchased hardware referenced by this project.' if purchased else cfg['summary']), '', ORIGIN, '']
     preview = source / '3dpr_presentation.png'
     if preview.exists():
-        lines += [f'![CAD preview]({relative(preview, destination)})', '']
+        lines += [f'[![CAD preview]({relative(preview, destination)})]({relative(source, destination)}/)', '']
     lines += ['## Details', '', f"**Full OOMP ID:** `{part['id']}`", '',
+
               f'[Part folder]({relative(source, destination)}/) · [OOBB navigation]({relative(root / "navigation_oobb", destination)}/)', '',
               '| Field | Value |', '| --- | --- |']
     for key, value in detail.items():
@@ -100,11 +111,13 @@ def navigation(root=ROOT):
     root = Path(root).resolve(); cfg = config(root); nav = root/'navigation_oobb'
     if nav.is_symlink() or (hasattr(nav,'is_junction') and nav.is_junction()):
         raise ValueError('Navigation must be an ordinary directory')
+    stl_name = '3dpr_solidcraft.stl' if cfg.get('native_primary') else '3dpr.stl'
+    mesh_copies = {}
     if nav.exists():
         for p in nav.rglob('*'):
             if p.is_symlink() or (hasattr(p,'is_junction') and p.is_junction()):raise ValueError(f'Linked navigation: {p}')
-            if p.is_file() and p.name not in ('README.md','oomp_id.txt'):
-                raise ValueError('Archive legacy navigation before adopting the text-only generator: '+str(p))
+            if p.is_file() and p.name not in ('README.md','oomp_id.txt',stl_name):
+                raise ValueError('Review unexpected navigation file: '+str(p))
     leaves={}; dirs={Path('.')}; pages={}
     active=records(root)
     taxonomy_paths={part['id']:Path(*[segment(part[f'taxonomy_{i}']) for i in range(1,16) if part.get(f'taxonomy_{i}') not in (None,'','default')]) for _,part in active}
@@ -120,6 +133,8 @@ def navigation(root=ROOT):
         target=nav/leaf/'README.md'
         pages[target]=generated(target,page(part,source,target,cfg))
         pages[nav/leaf/'oomp_id.txt']=part['id']+'\n'
+        if part.get('oobb_details'):
+            mesh_copies[nav/leaf/stl_name] = source/stl_name
         canonical=source/'README.md';pages[canonical]=generated(canonical,page(part,source,canonical,cfg))
     if any(a != b and a in b.parents for a in leaves for b in leaves):
         raise ValueError('A part taxonomy cannot also be a category')
@@ -141,8 +156,8 @@ def navigation(root=ROOT):
     hero=[]
     for source, part in sorted(leaves.values(),key=lambda item:item[1]['id'] != cfg.get('example_id')):
         if (source/'3dpr_presentation.png').exists():
-            hero=[f'![Example CAD preview]({relative(source/"3dpr_presentation.png",dest)})', '',f'[Example part]({relative(source,dest)}/)', ''];break
-    lines=['# '+cfg['title'],'',NOTICE,'','## Summary','',cfg['summary'],'',ORIGIN,'',*hero,'## Details','',
+            hero=[f'[![Example CAD preview]({relative(source/"3dpr_presentation.png",dest)})]({relative(source,dest)}/)', '',f'[Example part]({relative(source,dest)}/)', ''];break
+    lines=['# '+cfg['title'],'',cfg['summary'],'',ORIGIN,'',NOTICE,'',*hero,'## Details','',
            f'This catalogue contains **{len(leaves)} records**. [Browse OOBB navigation]({relative(discovery,dest)}/).','',
            'Each part has one canonical folder, its full OOMP ID and complete metadata. Navigation links open folders; use GitHub’s file pane to browse the available files.','',
            '[Build and maintenance guide](CATALOGUE_BUILD.md)','',
@@ -160,9 +175,16 @@ def navigation(root=ROOT):
             except PermissionError:
                 if attempt==19:raise
                 time.sleep(0.1)
+    for destination, source in mesh_copies.items():
+        if not destination.is_file() or sha(destination) != sha(source):
+            temporary = destination.with_suffix('.pending')
+            shutil.copyfile(source, temporary)
+            os.replace(temporary, destination)
     if nav.exists():
         for p in nav.rglob('*'):
-            if p.is_file() and p not in pages:
+            if p.is_file() and p not in pages and p not in mesh_copies:
+                if p.suffix == '.stl':
+                    raise ValueError(f'Review STL at an inactive navigation leaf: {p}')
                 old=p.read_text(encoding='utf-8')
                 if p.name=='README.md' and (START not in old or old.split(START)[0].strip() or old.split(END)[-1].strip()):
                     raise ValueError(f'Preserve manual notes before retiring navigation: {p}')
@@ -245,6 +267,8 @@ def build(part_filter='', workers=2, native=False, legacy_actions=False, populat
         working_action.main(filter=part_filter)
     import render_parts
     render_parts.main(part_filter=part_filter,workers=min(workers,2))
+    import working_3mf
+    working_3mf.main(filter=part_filter)
     navigation(root)
     return verify(root)
 
@@ -252,8 +276,12 @@ def verify(root=ROOT):
     root=Path(root).resolve();parts=records(root);expected={p['id'] for _,p in parts}
     txt=list((root/'navigation_oobb').rglob('oomp_id.txt'))
     if len(txt)!=len(expected) or {p.read_text().strip() for p in txt}!=expected:raise ValueError('Navigation coverage mismatch')
-    for p in (root/'navigation_oobb').rglob('*'):
-        if p.is_file() and p.name not in ('README.md','oomp_id.txt'):raise ValueError('Navigation contains assets')
+    stl_name = '3dpr_solidcraft.stl' if config(root).get('native_primary') else '3dpr.stl'
+    folders = {part['id']: path for path, part in parts if part.get('oobb_details')}
+    for leaf in txt:
+        identity = leaf.read_text().strip()
+        if identity in folders and sha(leaf.parent / stl_name) != sha(folders[identity] / stl_name):
+            raise ValueError(f'Navigation STL differs for {identity}')
     manifest=json.loads((root/'presentation/catalogue.json').read_text())
     rendered={r['id'] for r in manifest['renders'] if r['variant']=='3dpr'}
     printable={p['id'] for _,p in parts if p.get('oobb_details')}

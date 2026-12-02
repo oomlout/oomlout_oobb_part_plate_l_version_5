@@ -95,55 +95,55 @@
       "id": "oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_120_degree",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_120_degree/3dpr.stl",
-      "source_sha256": "f11b8ffadbbba49aeab8d3f42201d4e49fc8668ecc0ff4429e620ac882afe5e3",
+      "source_sha256": "635550758176fbc124c0d20519d49cf919bfa72cd7333da24a29cd181ed2725b",
       "image": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_120_degree/3dpr_presentation.png",
       "dimensions_mm": [
         61.245,
         14.98,
         42.86
       ],
-      "key": "c2b2598b7ebf09424bdb5cdf",
+      "key": "e80d1af832fe7bd6e6ce78e8",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Plate Bracket L 3 Width 3 Height 15 Mm Depth 120 Degree \u2014 Print layout",
-      "image_sha256": "eb59a68bef788d340e3404701b25eb1de5c33690abada84ea19c6d3c784ce34b"
+      "image_sha256": "6460f23f7a1c4b4a105b358f02f6370a5a34888ea79e58dba3e4057cd578217d"
     },
     {
       "id": "oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_135_degree",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_135_degree/3dpr.stl",
-      "source_sha256": "023269633f0aa0e15344835c1cce283ff02b793f45194fe003de09dac4677a59",
+      "source_sha256": "c1977c2b1560dea0db8e8697d1f8cb1ddfc33948b32830c1cf8a57ee53dc9f4d",
       "image": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_135_degree/3dpr_presentation.png",
       "dimensions_mm": [
         67.613,
         14.98,
         38.613
       ],
-      "key": "5ede04b37d57e06f24bcd105",
+      "key": "099f9f22e35a2cb668fcf1be",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Plate Bracket L 3 Width 3 Height 15 Mm Depth 135 Degree \u2014 Print layout",
-      "image_sha256": "8576fc9848723b4acc05e9abba7de1092a7e48402919df67740dca5e088a5b7a"
+      "image_sha256": "a81867a4e3eebe10d0f839223406360f1a6edaa107fce4c8528b450b4d690e86"
     },
     {
       "id": "oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree/3dpr.stl",
-      "source_sha256": "358ad1058124a451a94a1ae2110c248f54653aa2b9c0dc072710985e279312c7",
+      "source_sha256": "9f48243bd5d01fc641574505c9f0f442dfe25bc429efeb447a6be67213ffdd84",
       "image": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree/3dpr_presentation.png",
       "dimensions_mm": [
         71.86,
         14.98,
         32.245
       ],
-      "key": "4644b50166f2e98678bb980b",
+      "key": "a68b74d0108f3048f5fceaae",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Plate Bracket L 3 Width 3 Height 15 Mm Depth 150 Degree \u2014 Print layout",
-      "image_sha256": "40e458068bb2bef6fb12d2712dfb10e73c6a4cda65c3a133cad42b3ca3d65516"
+      "image_sha256": "78e3527097d77e83858c8889e049b158f91ee993eca118c8fbd0e0a9f00f1f61"
     },
     {
       "id": "oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_30_degree",
@@ -185,19 +185,19 @@
       "id": "oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree/3dpr.stl",
-      "source_sha256": "2c8e4c793aea54fd831961652d3b69335b81791e063338ee24a677e36cbd0047",
+      "source_sha256": "349f3400ebae4a21572870fa4e693e2473b80b9a94c653d988a518d298cedceb",
       "image": "parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
         14.98,
         42.86
       ],
-      "key": "6bae87ea87fa2feb9b946fea",
+      "key": "e51cc03f8f0ac842ec508b17",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Plate Bracket L 3 Width 3 Height 15 Mm Depth 60 Degree \u2014 Print layout",
-      "image_sha256": "f0dcd592c6696d136c7e20c86bb748b8c9a514e72529099aa92db243c88a2965"
+      "image_sha256": "ed409029d23a212281e918d06b8fc8211bba716d125d558d9945f8c44dc5f657"
     },
     {
       "id": "oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth",
@@ -221,19 +221,19 @@
       "id": "oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_120_degree",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_120_degree/3dpr.stl",
-      "source_sha256": "73bb55af4f1788a043624d65217d787f8ac1a0daab8ca011211654c60df7f027",
+      "source_sha256": "308f6016dedb7be1dd64e5ce71823fef5377e8eccbe26e91c4e285f42846274b",
       "image": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_120_degree/3dpr_presentation.png",
       "dimensions_mm": [
         106.245,
         14.98,
         68.841
       ],
-      "key": "093f106f5cf7bcb63a2d1b1f",
+      "key": "411c76e19936901cfc3f1866",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Plate Bracket L 5 Width 5 Height 15 Mm Depth 120 Degree \u2014 Print layout",
-      "image_sha256": "a43bb3fa91b1572f1852ef98891059e64a5b2c8899bedbb1da5c158888d671c1"
+      "image_sha256": "3e2f5ab3eb598eb670565b08796c2d93ae7a58b69c95ae4da0066394fa092ab2"
     },
     {
       "id": "oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_135_degree",
@@ -275,19 +275,19 @@
       "id": "oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree/3dpr.stl",
-      "source_sha256": "9720314f478d83550e6f25b658c1385009d199df73e44aa9c386e2915617bec8",
+      "source_sha256": "b908ee7d7ef154f42bf4ad969bbb2888a21a6a4987ff376fc47aaa32278877ad",
       "image": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree/3dpr_presentation.png",
       "dimensions_mm": [
         74.0,
         14.98,
         47.245
       ],
-      "key": "54f11b702b3c430e7450a3cb",
+      "key": "3498a469e53ed5aa54255f43",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Plate Bracket L 5 Width 5 Height 15 Mm Depth 30 Degree \u2014 Print layout",
-      "image_sha256": "27df722fc14c12f0d5082700f8ee4dd2665bbd8017ed42faedf91932b104915c"
+      "image_sha256": "c6ca4b3a75862c95de826b4483913a5235a007fbf0441b69f8e0e7907c148b3b"
     },
     {
       "id": "oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_45_degree",
@@ -311,19 +311,19 @@
       "id": "oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree/3dpr.stl",
-      "source_sha256": "4c266593251bd937a1fd58fb0754f74cd9630399fcad12daf903adf1f7dcccb4",
+      "source_sha256": "cf1e7a64772e9d6012a018ea98102323c2d27906610051565df1bf5e2e02bd3d",
       "image": "parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree/3dpr_presentation.png",
       "dimensions_mm": [
         74.0,
         14.98,
         68.841
       ],
-      "key": "31ceb12ee0d6c6abc9c4d88e",
+      "key": "081ba39256f820cf7da4bda8",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Plate Bracket L 5 Width 5 Height 15 Mm Depth 60 Degree \u2014 Print layout",
-      "image_sha256": "48d7e7d371589a2db674bfa9f12bba77bc57352e3840b7b166bb8d33a4b7a237"
+      "image_sha256": "c4fd90584b89a186fa8132760c51a2368a1d65a8cb4343e6675d58244d6991cd"
     },
     {
       "id": "oobb_part_plate_l_10_width_10_height_15_mm_depth",

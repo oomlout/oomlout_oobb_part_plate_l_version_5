@@ -68,3 +68,18 @@ independent full clone before expiring old local reflogs or collecting objects.
 Do not claim GitHub server storage is reclaimed simply because its branch changed.
 
 [Refresh record](MAINTENANCE.md)
+
+## Editable P1S printer files
+
+Install the printer-project dependencies with
+`python -m pip install -r components/print_profiles/requirements.txt`.
+After producing the STL files, run `python working_3mf.py --slice`, then run
+`python catalogue.py docs` and `python catalogue.py verify`.
+
+The repository collection is under `output/main/` and individual designs are
+beside each STL in `parts/<full-part-id>/`. Each directory has a `plates.yaml` with
+the source STL hashes, named plates and Bambu Studio results. Open the numbered
+3MF that contains the desired plate in Bambu Studio. The normal catalogue build
+regenerates the printer files after mesh export. Oversized rectangular footprints are rotated on the bed when necessary; exclusion areas are checked against the actual projected geometry. Seven angled brackets use a 0.001 mm hole-position offset to avoid coincident mesh edges while retaining their hole diameters.
+
+[Shared OOBB workflow](https://github.com/oomlout/oomlout_oobb_version_5/blob/main/AGENTS.md)

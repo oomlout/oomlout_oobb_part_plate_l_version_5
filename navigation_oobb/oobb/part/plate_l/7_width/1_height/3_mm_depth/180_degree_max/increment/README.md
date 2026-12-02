@@ -7,9 +7,9 @@ AI-generated images and instructions. Errors possible.
 
 Parametric OOBB L plates, upright brackets and angle variants for modular mounting.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![CAD preview](../../../../../../../../../parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_increment/3dpr_presentation.png)
+[![CAD preview](../../../../../../../../../parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_increment/3dpr_presentation.png)](../../../../../../../../../parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_increment/)
 
 ## Details
 

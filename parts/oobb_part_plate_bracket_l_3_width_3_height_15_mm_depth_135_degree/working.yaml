@@ -45,7 +45,7 @@ kwargs:
   angle: 135
   bracket_style: upright
   depth: 15
-  filter: ''
+  filter: oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_135_degree
   generate_stl: false
   height: 3
   modes:

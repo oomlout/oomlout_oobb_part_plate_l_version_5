@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_10_width_5_height_3_mm_depth
+index: 1
+role: plate
+name: Right-angle L plate 10 x 5, 90 degrees, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1yk5iv_1
+  bip: https://oom.lt/bip/cram_switch_lion_cart_1
+  md5: https://oom.lt/md5/323b86_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_10_width_5_height_3_mm_depth_1
+stl_sha256: 98c4fa83ac4ec4e61d74d4e6ba7697050174de3bf6d868abf1cb0b2316012dcf
+scad_sha256: 68e39e3bd449ee67fc7aa33c9d211442593c3992c4e3e32e79adba17d7617204
+filament: 1
+quantity: 1
+png_sha256: 07cc2bb5338b9001cbcd93a75d7dc0027b45ae8dc02300021f9ca09502ebd2af

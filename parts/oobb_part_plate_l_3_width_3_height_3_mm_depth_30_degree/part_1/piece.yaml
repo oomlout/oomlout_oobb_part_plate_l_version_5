@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_3_width_3_height_3_mm_depth_30_degree
+index: 1
+role: plate
+name: Flat angled plate 3 x 3, 30 degrees, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/84joaz_1
+  bip: https://oom.lt/bip/space_cave_object_water_1
+  md5: https://oom.lt/md5/d0449a_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_3_width_3_height_3_mm_depth_30_degree_1
+stl_sha256: 32f960efefdbb2756ac6be92b17abd8b33a96a98ca4b141267302196692dabb9
+scad_sha256: 5f2b486cb4c2f829c576a3cdf8f4517c9f16e601fa9497e6f4bfa158364d839f
+filament: 1
+quantity: 1
+png_sha256: ae50f4310f1ed5f130242da53f5c1dd4bcfe1768a7fd7a07a20d016ff6d10bd5

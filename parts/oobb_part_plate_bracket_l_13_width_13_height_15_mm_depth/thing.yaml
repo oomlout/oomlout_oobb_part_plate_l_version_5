@@ -11,6 +11,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: ceilingfishritual
 bip_39_3_word_space: ceiling fish ritual
 bip_39_3_word_underscore: ceiling_fish_ritual
+bip_39_4_word_array:
+- ceiling
+- fish
+- ritual
+- armor
+bip_39_4_word_no_space: ceilingfishritualarmor
+bip_39_4_word_space: ceiling fish ritual armor
+bip_39_4_word_underscore: ceiling_fish_ritual_armor
 bip_39_full_array:
 - ceiling
 - fish
@@ -34,6 +42,12 @@ color: ''
 description_extra: ''
 description_main: 13_width_13_height_15_mm_depth
 directory: parts/oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published OpenSCAD and STL from 0d5a1a87
+  family: upright
+  open_checks: Check the printed mounting holes and mating parts before use.
 height: 13
 id: oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
 id_no_class: part_plate_bracket_l_13_width_13_height_15_mm_depth
@@ -43,7 +57,6 @@ id_oobb: oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
 kwargs:
   bracket_style: upright
   depth: 15
-  filter: ''
   generate_stl: false
   height: 13
   modes:
@@ -57,11 +70,11 @@ kwargs:
   overwrite: true
   thickness: 15
   typ: fast
-  type: default_plate_bracket_l
+  type: oomlout_oobb_part_plate_l_version_5_plate_bracket_l
   width: 13
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
 manufacturer: ''
 md5: 24eaf6ea05f80c57dfe95872d49ec128
 md5_10: 24eaf6ea05
@@ -69,10 +82,11 @@ md5_10_upper: 24EAF6EA05
 md5_5: 24eaf
 md5_5_upper: 24EAF
 md5_6: 24eaf6
-md5_6_alpha: 1fuuu
-md5_6_alpha_upper: 1FUUU
+md5_6_alpha: 1fuuuy
+md5_6_alpha_legacy: 1fuuu
+md5_6_alpha_upper: 1FUUUY
 md5_6_upper: 24EAF6
-name: plate_bracket_l
+name: Oobb Part Plate Bracket L 13 Width 13 Height 15 Mm Depth
 name_no_class: Part Plate Bracket L 13 Width 13 Height 15 Mm Depth
 name_no_size: 13 Width 13 Height 15 Mm Depth
 name_no_type: Plate Bracket L 13 Width 13 Height 15 Mm Depth
@@ -84,10 +98,19 @@ oobb_details:
   depth: 15
   height: 13
   oobb_name: plate_bracket_l
+  printed_pieces:
+  - index: 1
+    name: Upright bracket 13 x 13, 90 degrees, 15 mm
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   thickness: 15
   width: 13
 oobb_name: plate_bracket_l
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -99,6 +122,12 @@ oomlout_ai_roboclick_1:
       description_extra: ''
       description_main: 13_width_13_height_15_mm_depth
       directory: parts\oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
+      fabrication:
+        assembly: false
+        cut_stock: false
+        evidence: Published OpenSCAD and STL from 0d5a1a87
+        family: upright
+        open_checks: Check the printed mounting holes and mating parts before use.
       height: 13
       manufacturer: ''
       name: oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
@@ -110,6 +139,14 @@ oomlout_ai_roboclick_1:
         depth: 15
         height: 13
         oobb_name: plate_bracket_l
+        printed_pieces:
+        - index: 1
+          name: Upright bracket 13 x 13, 90 degrees, 15 mm
+          plate: 1
+          quantity: 1
+          role: plate
+          slot: 1
+          source: 3dpr
         thickness: 15
         width: 13
       part_name: plate_bracket_l
@@ -132,6 +169,12 @@ oomlout_ai_roboclick_1:
       taxonomy_9: ''
       thickness: 15
       type: part
+      units:
+        angle: degrees
+        height: OOBB
+        radius: mm
+        thickness: mm
+        width: OOBB
       url_chat: ''
       width: 13
     dict_data_files: {}
@@ -144,7 +187,7 @@ oomlout_ai_roboclick_1:
 oomp_key: oomp_oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
 part_name: plate_bracket_l
 part_number: ''
-project_name: C:\gh\oomlout_oobb_part_plate_l_version_5
+project_name: oomlout_oobb_part_plate_l_version_5
 size: plate_bracket_l
 taxonomy_1: oobb
 taxonomy_10: ''
@@ -260,6 +303,14 @@ thing:
   bip_39_3_word_no_space: ceilingfishritual
   bip_39_3_word_space: ceiling fish ritual
   bip_39_3_word_underscore: ceiling_fish_ritual
+  bip_39_4_word_array:
+  - ceiling
+  - fish
+  - ritual
+  - armor
+  bip_39_4_word_no_space: ceilingfishritualarmor
+  bip_39_4_word_space: ceiling fish ritual armor
+  bip_39_4_word_underscore: ceiling_fish_ritual_armor
   bip_39_full_array:
   - ceiling
   - fish
@@ -2876,10 +2927,16 @@ thing:
   - oobb_hole_shape_negative_type_m3_radius_name_22.5_depth_15.0_0.0_180.0_pos_0_-90_0_rot
   - oobb_hole_shape_negative_type_m6_radius_name_22.5_depth_15.0_0.0_187.5_pos_0_-90_0_rot
   depth: 15
-  description: default plate bracket l 13x13x15
+  description: oomlout oobb part plate l version 5 plate bracket l 13x13x15
   description_extra: ''
   description_main: 13_width_13_height_15_mm_depth
   directory: parts/oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
+  fabrication:
+    assembly: false
+    cut_stock: false
+    evidence: Published OpenSCAD and STL from 0d5a1a87
+    family: upright
+    open_checks: Check the printed mounting holes and mating parts before use.
   height: 13
   height_mm: 194
   id: oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
@@ -2904,11 +2961,11 @@ thing:
     save_type: none
     thickness: 15
     typ: fast
-    type: default_plate_bracket_l
+    type: oomlout_oobb_part_plate_l_version_5_plate_bracket_l
     width: 13
-  link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
-  link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
-  link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
+  link_github: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
+  link_main: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
+  link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
   manufacturer: ''
   md5: 24eaf6ea05f80c57dfe95872d49ec128
   md5_10: 24eaf6ea05
@@ -2916,27 +2973,38 @@ thing:
   md5_5: 24eaf
   md5_5_upper: 24EAF
   md5_6: 24eaf6
-  md5_6_alpha: 1fuuu
-  md5_6_alpha_upper: 1FUUU
+  md5_6_alpha: 1fuuuy
+  md5_6_alpha_legacy: 1fuuu
+  md5_6_alpha_upper: 1FUUUY
   md5_6_upper: 24EAF6
-  name: plate_bracket_l
+  name: Oobb Part Plate Bracket L 13 Width 13 Height 15 Mm Depth
   name_no_class: Part Plate Bracket L 13 Width 13 Height 15 Mm Depth
   name_no_size: 13 Width 13 Height 15 Mm Depth
   name_no_type: Plate Bracket L 13 Width 13 Height 15 Mm Depth
   name_proper: Oobb Part Plate Bracket L 13 Width 13 Height 15 Mm Depth
-  name_short: Default Plate Bracket L 13x13x15 15
+  name_short: Oomlout Plate L Version 5 Plate Bracket
   name_space: oobb part plate bracket l 13 width 13 height 15 mm depth
-  name_text: Oobb Part Default Plate Bracket L 13 Width 13 Height 15 mm Depth 15 Depth
+  name_text: Oobb Part Oomlout Oobb Part Plate L Version 5 Plate Bracket L 13 Width
+    13 Height 15 mm Depth 15 Depth
   name_upper: OOBB PART PLATE BRACKET L 13 WIDTH 13 HEIGHT 15 MM DEPTH
   oobb_details:
     bracket_style: upright
     depth: 15
     height: 13
     oobb_name: plate_bracket_l
+    printed_pieces:
+    - index: 1
+      name: Upright bracket 13 x 13, 90 degrees, 15 mm
+      plate: 1
+      quantity: 1
+      role: plate
+      slot: 1
+      source: 3dpr
     thickness: 15
     width: 13
   oobb_name: plate_bracket_l
   oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
     actions:
     - command: text_jinja_template
       convert_to_pdf: false
@@ -2948,6 +3016,12 @@ thing:
         description_extra: ''
         description_main: 13_width_13_height_15_mm_depth
         directory: parts\oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
+        fabrication:
+          assembly: false
+          cut_stock: false
+          evidence: Published OpenSCAD and STL from 0d5a1a87
+          family: upright
+          open_checks: Check the printed mounting holes and mating parts before use.
         height: 13
         manufacturer: ''
         name: oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
@@ -2959,6 +3033,14 @@ thing:
           depth: 15
           height: 13
           oobb_name: plate_bracket_l
+          printed_pieces:
+          - index: 1
+            name: Upright bracket 13 x 13, 90 degrees, 15 mm
+            plate: 1
+            quantity: 1
+            role: plate
+            slot: 1
+            source: 3dpr
           thickness: 15
           width: 13
         part_name: plate_bracket_l
@@ -2981,6 +3063,12 @@ thing:
         taxonomy_9: ''
         thickness: 15
         type: part
+        units:
+          angle: degrees
+          height: OOBB
+          radius: mm
+          thickness: mm
+          width: OOBB
         url_chat: ''
         width: 13
       dict_data_files: {}
@@ -2993,6 +3081,7 @@ thing:
   oomp_key: oomp_oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
   part_name: plate_bracket_l
   part_number: ''
+  project_name: oomlout_oobb_part_plate_l_version_5
   short_name: ''
   size: plate_bracket_l
   taxonomy_1: oobb
@@ -3097,9 +3186,21 @@ thing:
   thickness: 15
   thickness_mm: 15
   type: part
+  units:
+    angle: degrees
+    height: OOBB
+    radius: mm
+    thickness: mm
+    width: OOBB
   url_chat: ''
   width: 13
   width_mm: 194
 type: part
+units:
+  angle: degrees
+  height: OOBB
+  radius: mm
+  thickness: mm
+  width: OOBB
 url_chat: ''
 width: 13

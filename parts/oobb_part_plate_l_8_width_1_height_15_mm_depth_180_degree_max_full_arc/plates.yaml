@@ -18,7 +18,7 @@ files:
     - name: Oobb Part Plate L 8 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 print_setup:
   printer: Bambu Lab P1S
   nozzle_diameter_mm: 0.4

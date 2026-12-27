@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_10_width_4_height_3_mm_depth
+index: 1
+role: plate
+name: Right-angle L plate 10 x 4, 90 degrees, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/5u0ljf_1
+  bip: https://oom.lt/bip/night_bring_steel_trouble_1
+  md5: https://oom.lt/md5/958387_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_10_width_4_height_3_mm_depth_1
+stl_sha256: f49afff6dc9e958324f19e566ae085c50d7ca3d66355f85984c2302fb8a44b8a
+scad_sha256: 0652ab2138849fd63af4a8eac3e2b0bcb8e63a328ab0f09a4b437851db7a17f0
+filament: 1
+quantity: 1
+png_sha256: c984badc22e5464e25ed8b7b4b6831ed141b4269b27a20025942e218b1b6c3fd

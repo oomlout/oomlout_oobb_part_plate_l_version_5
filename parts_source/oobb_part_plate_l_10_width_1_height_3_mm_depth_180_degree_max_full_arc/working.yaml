@@ -5,6 +5,12 @@ classification: oobb
 color: ''
 description_extra: ''
 description_main: 10_width_1_height_3_mm_depth_180_degree_max_full_arc
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published OpenSCAD and STL from 0d5a1a87
+  family: full_arc
+  open_checks: Check the printed mounting holes and mating parts before use.
 height: 1
 manufacturer: ''
 name: plate_l
@@ -15,8 +21,17 @@ oobb_details:
   depth: 3
   height: 1
   oobb_name: plate_l
+  printed_pieces:
+  - index: 1
+    name: Slotted angle base 10 positions, 180 degree sweep, 3 mm
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   thickness: 3
   width: 10
+part_name: plate_l
 part_number: ''
 size: plate_l
 taxonomy_1: oobb
@@ -36,4 +51,10 @@ taxonomy_8: full_arc
 taxonomy_9: ''
 thickness: 3
 type: part
+units:
+  angle: degrees
+  height: OOBB
+  radius: mm
+  thickness: mm
+  width: OOBB
 width: 10

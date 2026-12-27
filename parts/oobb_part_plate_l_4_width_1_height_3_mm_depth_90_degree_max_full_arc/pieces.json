@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_4_width_1_height_3_mm_depth_90_degree_max_full_arc",
+    "index": 1,
+    "role": "plate",
+    "name": "Slotted angle base 4 positions, 90 degree sweep, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8r6h3p_1",
+      "bip": "https://oom.lt/bip/there_around_there_machine_1",
+      "md5": "https://oom.lt/md5/e06187_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_4_width_1_height_3_mm_depth_90_degree_max_full_arc_1"
+    },
+    "stl_sha256": "549fd5b6e8a95c9e93d6ffb4c15617471da5bab7bd4cc2c0cfe66c77194ae29c",
+    "scad_sha256": "c17c151587ea9464e0191e5ba21ed840563245e628c5bf3b129d223ea79ac872",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "d53e76e90764e4f33876a653ba868536f6035454e8e59ee7d699cb5a7485f0e3"
+  }
+]

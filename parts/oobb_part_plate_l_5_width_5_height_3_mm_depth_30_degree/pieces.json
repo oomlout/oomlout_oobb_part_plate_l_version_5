@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree",
+    "index": 1,
+    "role": "plate",
+    "name": "Flat angled plate 5 x 5, 30 degrees, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7r07dl_1",
+      "bip": "https://oom.lt/bip/shop_alien_fringe_modify_1",
+      "md5": "https://oom.lt/md5/c6a0c9_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree_1"
+    },
+    "stl_sha256": "acff98e6d2e70ad8f672e5eb15866574c9d46727894b52d987653f66bea75003",
+    "scad_sha256": "3ec6fbdfb197742a58bfdd7dd1024d159b47293886f02e0059cb794926cb0dc1",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "de0a33cfa796c007f0145d85889284f9b5684ca4dba4c31b0e80435771a47e19"
+  }
+]

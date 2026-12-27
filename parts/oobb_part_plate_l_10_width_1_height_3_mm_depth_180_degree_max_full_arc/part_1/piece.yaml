@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_10_width_1_height_3_mm_depth_180_degree_max_full_arc
+index: 1
+role: plate
+name: Slotted angle base 10 positions, 180 degree sweep, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6n342n_1
+  bip: https://oom.lt/bip/pretty_project_public_author_1
+  md5: https://oom.lt/md5/aa3582_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_10_width_1_height_3_mm_depth_180_degree_max_full_arc_1
+stl_sha256: 5e9444c752f7db8b8abc4af122d8e495e4d11a32901d53711143324d2e1b1aaf
+scad_sha256: 0150d0b290f610423dd67ae85f25415c564b137ec7c406f1e35b943a24573f17
+filament: 1
+quantity: 1
+png_sha256: 119f6c728477555cf4434715967f1f0024f22d9da27cdbfa4675a4abb6cf0016

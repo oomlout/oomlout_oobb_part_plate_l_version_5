@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_3_width_3_height_3_mm_depth_135_degree",
+    "index": 1,
+    "role": "plate",
+    "name": "Flat angled plate 3 x 3, 135 degrees, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/34drib_1",
+      "bip": "https://oom.lt/bip/exotic_aspect_pioneer_enact_1",
+      "md5": "https://oom.lt/md5/5001ae_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_3_width_3_height_3_mm_depth_135_degree_1"
+    },
+    "stl_sha256": "e6d9b3629cce3ba0ced85c5dbd780ed23ff8063aeb80295c29e41695cd3fb263",
+    "scad_sha256": "d527293e928634157e772e10016eca4d2e83357469ad35560d4e610fb6ae5edb",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "22e66a7a869988e071b0269c037db95f7296385860bd0c1f3cb3be2742ae46fd"
+  }
+]

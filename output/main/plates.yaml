@@ -18,7 +18,7 @@ files:
     - name: Oobb Part Plate Bracket L 12 Width 12 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
   - plate: 2
     catalogue_plate: 2
     part_id: oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
@@ -31,7 +31,7 @@ files:
     - name: Oobb Part Plate Bracket L 13 Width 13 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
   - plate: 3
     catalogue_plate: 3
     part_id: oobb_part_plate_bracket_l_14_width_14_height_15_mm_depth
@@ -44,7 +44,7 @@ files:
     - name: Oobb Part Plate Bracket L 14 Width 14 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
   - plate: 4
     catalogue_plate: 4
     part_id: oobb_part_plate_bracket_l_15_width_15_height_15_mm_depth
@@ -57,7 +57,7 @@ files:
     - name: Oobb Part Plate Bracket L 15 Width 15 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
   - plate: 5
     catalogue_plate: 5
     part_id: oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth
@@ -70,7 +70,7 @@ files:
     - name: Oobb Part Plate Bracket L 3 Width 3 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
   - plate: 6
     catalogue_plate: 6
     part_id: oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_120_degree
@@ -83,7 +83,7 @@ files:
     - name: Oobb Part Plate Bracket L 3 Width 3 Height 15 Mm Depth 120 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
   - plate: 7
     catalogue_plate: 7
     part_id: oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_135_degree
@@ -96,7 +96,7 @@ files:
     - name: Oobb Part Plate Bracket L 3 Width 3 Height 15 Mm Depth 135 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
   - plate: 8
     catalogue_plate: 8
     part_id: oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree
@@ -109,7 +109,7 @@ files:
     - name: Oobb Part Plate Bracket L 3 Width 3 Height 15 Mm Depth 150 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
   - plate: 9
     catalogue_plate: 9
     part_id: oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_30_degree
@@ -122,7 +122,7 @@ files:
     - name: Oobb Part Plate Bracket L 3 Width 3 Height 15 Mm Depth 30 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
 - file: working_2.3mf
   sha256: c5a5893ea4d9dc9fe104a9840a02a3b4897e3f4a690c54896e6aa6d0caa7532f
   plates:
@@ -138,7 +138,7 @@ files:
     - name: Oobb Part Plate Bracket L 3 Width 3 Height 15 Mm Depth 45 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
   - plate: 2
     catalogue_plate: 11
     part_id: oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree
@@ -151,7 +151,7 @@ files:
     - name: Oobb Part Plate Bracket L 3 Width 3 Height 15 Mm Depth 60 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
   - plate: 3
     catalogue_plate: 12
     part_id: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth
@@ -164,7 +164,7 @@ files:
     - name: Oobb Part Plate Bracket L 5 Width 5 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
   - plate: 4
     catalogue_plate: 13
     part_id: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_120_degree
@@ -177,7 +177,7 @@ files:
     - name: Oobb Part Plate Bracket L 5 Width 5 Height 15 Mm Depth 120 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
   - plate: 5
     catalogue_plate: 14
     part_id: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_135_degree
@@ -190,7 +190,7 @@ files:
     - name: Oobb Part Plate Bracket L 5 Width 5 Height 15 Mm Depth 135 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
   - plate: 6
     catalogue_plate: 15
     part_id: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
@@ -203,7 +203,7 @@ files:
     - name: Oobb Part Plate Bracket L 5 Width 5 Height 15 Mm Depth 150 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
   - plate: 7
     catalogue_plate: 16
     part_id: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree
@@ -216,7 +216,7 @@ files:
     - name: Oobb Part Plate Bracket L 5 Width 5 Height 15 Mm Depth 30 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
   - plate: 8
     catalogue_plate: 17
     part_id: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_45_degree
@@ -229,7 +229,7 @@ files:
     - name: Oobb Part Plate Bracket L 5 Width 5 Height 15 Mm Depth 45 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
   - plate: 9
     catalogue_plate: 18
     part_id: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree
@@ -242,7 +242,7 @@ files:
     - name: Oobb Part Plate Bracket L 5 Width 5 Height 15 Mm Depth 60 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the base on the bed and check support under the raised flange.
 - file: working_3.3mf
   sha256: e1059b606d6d00c71556cd522928f8ac5c16700c8672b4aa0f206bf6c0ec1418
   plates:
@@ -258,7 +258,7 @@ files:
     - name: Oobb Part Plate L 10 Width 10 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 2
     catalogue_plate: 20
     part_id: oobb_part_plate_l_10_width_10_height_3_mm_depth
@@ -271,7 +271,7 @@ files:
     - name: Oobb Part Plate L 10 Width 10 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 3
     catalogue_plate: 21
     part_id: oobb_part_plate_l_10_width_1_height_15_mm_depth_180_degree_max_full_arc
@@ -284,7 +284,7 @@ files:
     - name: Oobb Part Plate L 10 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the saved 45 degree bed rotation for P1S clearance.
   - plate: 4
     catalogue_plate: 22
     part_id: oobb_part_plate_l_10_width_1_height_15_mm_depth_180_degree_max_increment
@@ -297,7 +297,7 @@ files:
     - name: Oobb Part Plate L 10 Width 1 Height 15 Mm Depth 180 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the saved 45 degree bed rotation for P1S clearance.
   - plate: 5
     catalogue_plate: 23
     part_id: oobb_part_plate_l_10_width_1_height_15_mm_depth_90_degree_max_full_arc
@@ -310,7 +310,7 @@ files:
     - name: Oobb Part Plate L 10 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 6
     catalogue_plate: 24
     part_id: oobb_part_plate_l_10_width_1_height_15_mm_depth_90_degree_max_increment
@@ -323,7 +323,7 @@ files:
     - name: Oobb Part Plate L 10 Width 1 Height 15 Mm Depth 90 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 7
     catalogue_plate: 25
     part_id: oobb_part_plate_l_10_width_1_height_3_mm_depth_180_degree_max_full_arc
@@ -336,7 +336,7 @@ files:
     - name: Oobb Part Plate L 10 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the saved 45 degree bed rotation for P1S clearance.
   - plate: 8
     catalogue_plate: 26
     part_id: oobb_part_plate_l_10_width_1_height_3_mm_depth_180_degree_max_increment
@@ -349,7 +349,7 @@ files:
     - name: Oobb Part Plate L 10 Width 1 Height 3 Mm Depth 180 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the saved 45 degree bed rotation for P1S clearance.
   - plate: 9
     catalogue_plate: 27
     part_id: oobb_part_plate_l_10_width_1_height_3_mm_depth_90_degree_max_full_arc
@@ -362,7 +362,7 @@ files:
     - name: Oobb Part Plate L 10 Width 1 Height 3 Mm Depth 90 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 - file: working_4.3mf
   sha256: be5f2b2814032d458df3fb107a2da7a498dc12ced88a85809581e2115c36b025
   plates:
@@ -378,7 +378,7 @@ files:
     - name: Oobb Part Plate L 10 Width 1 Height 3 Mm Depth 90 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 2
     catalogue_plate: 29
     part_id: oobb_part_plate_l_10_width_3_height_15_mm_depth
@@ -391,7 +391,7 @@ files:
     - name: Oobb Part Plate L 10 Width 3 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 3
     catalogue_plate: 30
     part_id: oobb_part_plate_l_10_width_3_height_3_mm_depth
@@ -404,7 +404,7 @@ files:
     - name: Oobb Part Plate L 10 Width 3 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 4
     catalogue_plate: 31
     part_id: oobb_part_plate_l_10_width_4_height_15_mm_depth
@@ -417,7 +417,7 @@ files:
     - name: Oobb Part Plate L 10 Width 4 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 5
     catalogue_plate: 32
     part_id: oobb_part_plate_l_10_width_4_height_3_mm_depth
@@ -430,7 +430,7 @@ files:
     - name: Oobb Part Plate L 10 Width 4 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 6
     catalogue_plate: 33
     part_id: oobb_part_plate_l_10_width_5_height_15_mm_depth
@@ -443,7 +443,7 @@ files:
     - name: Oobb Part Plate L 10 Width 5 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 7
     catalogue_plate: 34
     part_id: oobb_part_plate_l_10_width_5_height_3_mm_depth
@@ -456,7 +456,7 @@ files:
     - name: Oobb Part Plate L 10 Width 5 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 8
     catalogue_plate: 35
     part_id: oobb_part_plate_l_10_width_6_height_15_mm_depth
@@ -469,7 +469,7 @@ files:
     - name: Oobb Part Plate L 10 Width 6 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 9
     catalogue_plate: 36
     part_id: oobb_part_plate_l_10_width_6_height_3_mm_depth
@@ -482,7 +482,7 @@ files:
     - name: Oobb Part Plate L 10 Width 6 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 - file: working_5.3mf
   sha256: 2fd9d902ba3fee4ab39f9382ce675eb3c9f8334f1cc81700d8494a03371d4d45
   plates:
@@ -498,7 +498,7 @@ files:
     - name: Oobb Part Plate L 10 Width 7 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 2
     catalogue_plate: 38
     part_id: oobb_part_plate_l_10_width_7_height_3_mm_depth
@@ -511,7 +511,7 @@ files:
     - name: Oobb Part Plate L 10 Width 7 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 3
     catalogue_plate: 39
     part_id: oobb_part_plate_l_10_width_8_height_15_mm_depth
@@ -524,7 +524,7 @@ files:
     - name: Oobb Part Plate L 10 Width 8 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 4
     catalogue_plate: 40
     part_id: oobb_part_plate_l_10_width_8_height_3_mm_depth
@@ -537,7 +537,7 @@ files:
     - name: Oobb Part Plate L 10 Width 8 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 5
     catalogue_plate: 41
     part_id: oobb_part_plate_l_10_width_9_height_15_mm_depth
@@ -550,7 +550,7 @@ files:
     - name: Oobb Part Plate L 10 Width 9 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 6
     catalogue_plate: 42
     part_id: oobb_part_plate_l_10_width_9_height_3_mm_depth
@@ -563,7 +563,7 @@ files:
     - name: Oobb Part Plate L 10 Width 9 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 7
     catalogue_plate: 43
     part_id: oobb_part_plate_l_12_width_12_height_3_mm_depth
@@ -576,7 +576,7 @@ files:
     - name: Oobb Part Plate L 12 Width 12 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 8
     catalogue_plate: 44
     part_id: oobb_part_plate_l_13_width_13_height_3_mm_depth
@@ -589,7 +589,7 @@ files:
     - name: Oobb Part Plate L 13 Width 13 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 9
     catalogue_plate: 45
     part_id: oobb_part_plate_l_14_width_14_height_3_mm_depth
@@ -602,7 +602,7 @@ files:
     - name: Oobb Part Plate L 14 Width 14 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 - file: working_6.3mf
   sha256: c5b16950c5d74fc056da0e9552090be6d564e34e03ee5ae56e2c62fa84c8dbca
   plates:
@@ -618,7 +618,7 @@ files:
     - name: Oobb Part Plate L 15 Width 15 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 2
     catalogue_plate: 47
     part_id: oobb_part_plate_l_3_width_1_height_15_mm_depth_180_degree_max_full_arc
@@ -631,7 +631,7 @@ files:
     - name: Oobb Part Plate L 3 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 3
     catalogue_plate: 48
     part_id: oobb_part_plate_l_3_width_1_height_15_mm_depth_180_degree_max_increment
@@ -644,7 +644,7 @@ files:
     - name: Oobb Part Plate L 3 Width 1 Height 15 Mm Depth 180 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 4
     catalogue_plate: 49
     part_id: oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
@@ -657,7 +657,7 @@ files:
     - name: Oobb Part Plate L 3 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 5
     catalogue_plate: 50
     part_id: oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_increment
@@ -670,7 +670,7 @@ files:
     - name: Oobb Part Plate L 3 Width 1 Height 15 Mm Depth 90 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 6
     catalogue_plate: 51
     part_id: oobb_part_plate_l_3_width_1_height_3_mm_depth_180_degree_max_full_arc
@@ -683,7 +683,7 @@ files:
     - name: Oobb Part Plate L 3 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 7
     catalogue_plate: 52
     part_id: oobb_part_plate_l_3_width_1_height_3_mm_depth_180_degree_max_increment
@@ -696,7 +696,7 @@ files:
     - name: Oobb Part Plate L 3 Width 1 Height 3 Mm Depth 180 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 8
     catalogue_plate: 53
     part_id: oobb_part_plate_l_3_width_1_height_3_mm_depth_90_degree_max_full_arc
@@ -709,7 +709,7 @@ files:
     - name: Oobb Part Plate L 3 Width 1 Height 3 Mm Depth 90 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 9
     catalogue_plate: 54
     part_id: oobb_part_plate_l_3_width_1_height_3_mm_depth_90_degree_max_increment
@@ -722,7 +722,7 @@ files:
     - name: Oobb Part Plate L 3 Width 1 Height 3 Mm Depth 90 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 - file: working_7.3mf
   sha256: d44d8b57c3c0fd3cf4c5df02d71c5c78dbf95f46ffee7f47021bee38f7a8920f
   plates:
@@ -738,7 +738,7 @@ files:
     - name: Oobb Part Plate L 3 Width 3 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 2
     catalogue_plate: 56
     part_id: oobb_part_plate_l_3_width_3_height_3_mm_depth_120_degree
@@ -751,7 +751,7 @@ files:
     - name: Oobb Part Plate L 3 Width 3 Height 3 Mm Depth 120 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 3
     catalogue_plate: 57
     part_id: oobb_part_plate_l_3_width_3_height_3_mm_depth_135_degree
@@ -764,7 +764,7 @@ files:
     - name: Oobb Part Plate L 3 Width 3 Height 3 Mm Depth 135 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 4
     catalogue_plate: 58
     part_id: oobb_part_plate_l_3_width_3_height_3_mm_depth_150_degree
@@ -777,7 +777,7 @@ files:
     - name: Oobb Part Plate L 3 Width 3 Height 3 Mm Depth 150 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 5
     catalogue_plate: 59
     part_id: oobb_part_plate_l_3_width_3_height_3_mm_depth_30_degree
@@ -790,7 +790,7 @@ files:
     - name: Oobb Part Plate L 3 Width 3 Height 3 Mm Depth 30 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 6
     catalogue_plate: 60
     part_id: oobb_part_plate_l_3_width_3_height_3_mm_depth_45_degree
@@ -803,7 +803,7 @@ files:
     - name: Oobb Part Plate L 3 Width 3 Height 3 Mm Depth 45 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 7
     catalogue_plate: 61
     part_id: oobb_part_plate_l_3_width_3_height_3_mm_depth_60_degree
@@ -816,7 +816,7 @@ files:
     - name: Oobb Part Plate L 3 Width 3 Height 3 Mm Depth 60 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 8
     catalogue_plate: 62
     part_id: oobb_part_plate_l_4_width_1_height_15_mm_depth_180_degree_max_full_arc
@@ -829,7 +829,7 @@ files:
     - name: Oobb Part Plate L 4 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 9
     catalogue_plate: 63
     part_id: oobb_part_plate_l_4_width_1_height_15_mm_depth_180_degree_max_increment
@@ -842,7 +842,7 @@ files:
     - name: Oobb Part Plate L 4 Width 1 Height 15 Mm Depth 180 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 - file: working_8.3mf
   sha256: d65c52388ac0ac1c51b7c0d5db125e1370080bd64729eba15b69dc74b23544a7
   plates:
@@ -858,7 +858,7 @@ files:
     - name: Oobb Part Plate L 4 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 2
     catalogue_plate: 65
     part_id: oobb_part_plate_l_4_width_1_height_15_mm_depth_90_degree_max_increment
@@ -871,7 +871,7 @@ files:
     - name: Oobb Part Plate L 4 Width 1 Height 15 Mm Depth 90 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 3
     catalogue_plate: 66
     part_id: oobb_part_plate_l_4_width_1_height_3_mm_depth_180_degree_max_full_arc
@@ -884,7 +884,7 @@ files:
     - name: Oobb Part Plate L 4 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 4
     catalogue_plate: 67
     part_id: oobb_part_plate_l_4_width_1_height_3_mm_depth_180_degree_max_increment
@@ -897,7 +897,7 @@ files:
     - name: Oobb Part Plate L 4 Width 1 Height 3 Mm Depth 180 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 5
     catalogue_plate: 68
     part_id: oobb_part_plate_l_4_width_1_height_3_mm_depth_90_degree_max_full_arc
@@ -910,7 +910,7 @@ files:
     - name: Oobb Part Plate L 4 Width 1 Height 3 Mm Depth 90 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 6
     catalogue_plate: 69
     part_id: oobb_part_plate_l_4_width_1_height_3_mm_depth_90_degree_max_increment
@@ -923,7 +923,7 @@ files:
     - name: Oobb Part Plate L 4 Width 1 Height 3 Mm Depth 90 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 7
     catalogue_plate: 70
     part_id: oobb_part_plate_l_4_width_3_height_15_mm_depth
@@ -936,7 +936,7 @@ files:
     - name: Oobb Part Plate L 4 Width 3 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 8
     catalogue_plate: 71
     part_id: oobb_part_plate_l_4_width_3_height_3_mm_depth
@@ -949,7 +949,7 @@ files:
     - name: Oobb Part Plate L 4 Width 3 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 9
     catalogue_plate: 72
     part_id: oobb_part_plate_l_4_width_4_height_15_mm_depth
@@ -962,9 +962,9 @@ files:
     - name: Oobb Part Plate L 4 Width 4 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 - file: working_9.3mf
-  sha256: b76abbe47af5dbf1b2aed5861227b8e11d977c3e3e925043c506d09642a7b58e
+  sha256: d8069b48c6ab3601d2dd932f78cf58eac112464943d182df0383fe6d38cfbdad
   plates:
   - plate: 1
     catalogue_plate: 73
@@ -978,7 +978,7 @@ files:
     - name: Oobb Part Plate L 4 Width 4 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 2
     catalogue_plate: 74
     part_id: oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_full_arc
@@ -986,12 +986,12 @@ files:
     source_stls:
     - parts/oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr.stl
     source_sha256:
-    - 9b82b335a37b814a524391a41f7facb94e789eadcb2ba47a75647b90f00c5592
+    - 8b2bdccb5d2a601655a5ad6580379e69a723683e48cb9bc5c0afd1ac0f2fd78d
     objects:
     - name: Oobb Part Plate L 5 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 3
     catalogue_plate: 75
     part_id: oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_increment
@@ -999,12 +999,12 @@ files:
     source_stls:
     - parts/oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_increment/3dpr.stl
     source_sha256:
-    - b6277195a92e7f591d5bfec7eb0859cb21aff5cfe57f1e5d80ef5b6f26a80913
+    - 181ed89820473daa3a06ecc9f4011a1b1137cab73e2bc7b9b0f9246bf50ca0d2
     objects:
     - name: Oobb Part Plate L 5 Width 1 Height 15 Mm Depth 180 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 4
     catalogue_plate: 76
     part_id: oobb_part_plate_l_5_width_1_height_15_mm_depth_90_degree_max_full_arc
@@ -1017,7 +1017,7 @@ files:
     - name: Oobb Part Plate L 5 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 5
     catalogue_plate: 77
     part_id: oobb_part_plate_l_5_width_1_height_15_mm_depth_90_degree_max_increment
@@ -1030,7 +1030,7 @@ files:
     - name: Oobb Part Plate L 5 Width 1 Height 15 Mm Depth 90 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 6
     catalogue_plate: 78
     part_id: oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_full_arc
@@ -1038,12 +1038,12 @@ files:
     source_stls:
     - parts/oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr.stl
     source_sha256:
-    - a982e49a9e03d640dc8570ff39c2e2da8784bbd9031d5706e9dea6792cf7bd07
+    - 6b83ee114584a286bbfb3847d8b2cd99768b72a76dd2cf720006900fc0429c43
     objects:
     - name: Oobb Part Plate L 5 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 7
     catalogue_plate: 79
     part_id: oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_increment
@@ -1051,12 +1051,12 @@ files:
     source_stls:
     - parts/oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_increment/3dpr.stl
     source_sha256:
-    - 6b17b28a4a5a4345bcb75fb859fe5582920d2f46a637a2b6bbecad18d2dce538
+    - bcd6e8f0b6ff2e635da9a43f28ea9edfc8f49127a339a74a19c2c595afd1421f
     objects:
     - name: Oobb Part Plate L 5 Width 1 Height 3 Mm Depth 180 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 8
     catalogue_plate: 80
     part_id: oobb_part_plate_l_5_width_1_height_3_mm_depth_90_degree_max_full_arc
@@ -1069,7 +1069,7 @@ files:
     - name: Oobb Part Plate L 5 Width 1 Height 3 Mm Depth 90 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 9
     catalogue_plate: 81
     part_id: oobb_part_plate_l_5_width_1_height_3_mm_depth_90_degree_max_increment
@@ -1082,7 +1082,7 @@ files:
     - name: Oobb Part Plate L 5 Width 1 Height 3 Mm Depth 90 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 - file: working_10.3mf
   sha256: 5635b303231b5a1ce91863d8b8f48688a5e204d48c0f6952a1fc41253bce571b
   plates:
@@ -1098,7 +1098,7 @@ files:
     - name: Oobb Part Plate L 5 Width 3 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 2
     catalogue_plate: 83
     part_id: oobb_part_plate_l_5_width_3_height_3_mm_depth
@@ -1111,7 +1111,7 @@ files:
     - name: Oobb Part Plate L 5 Width 3 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 3
     catalogue_plate: 84
     part_id: oobb_part_plate_l_5_width_4_height_15_mm_depth
@@ -1124,7 +1124,7 @@ files:
     - name: Oobb Part Plate L 5 Width 4 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 4
     catalogue_plate: 85
     part_id: oobb_part_plate_l_5_width_4_height_3_mm_depth
@@ -1137,7 +1137,7 @@ files:
     - name: Oobb Part Plate L 5 Width 4 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 5
     catalogue_plate: 86
     part_id: oobb_part_plate_l_5_width_5_height_3_mm_depth
@@ -1150,7 +1150,7 @@ files:
     - name: Oobb Part Plate L 5 Width 5 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 6
     catalogue_plate: 87
     part_id: oobb_part_plate_l_5_width_5_height_3_mm_depth_120_degree
@@ -1163,7 +1163,7 @@ files:
     - name: Oobb Part Plate L 5 Width 5 Height 3 Mm Depth 120 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 7
     catalogue_plate: 88
     part_id: oobb_part_plate_l_5_width_5_height_3_mm_depth_135_degree
@@ -1176,7 +1176,7 @@ files:
     - name: Oobb Part Plate L 5 Width 5 Height 3 Mm Depth 135 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 8
     catalogue_plate: 89
     part_id: oobb_part_plate_l_5_width_5_height_3_mm_depth_150_degree
@@ -1189,7 +1189,7 @@ files:
     - name: Oobb Part Plate L 5 Width 5 Height 3 Mm Depth 150 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 9
     catalogue_plate: 90
     part_id: oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree
@@ -1202,7 +1202,7 @@ files:
     - name: Oobb Part Plate L 5 Width 5 Height 3 Mm Depth 30 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 - file: working_11.3mf
   sha256: bd04ccada19cf734785d46189dafa415cb58817cba8e9b27a4b87b89315a8cd7
   plates:
@@ -1218,7 +1218,7 @@ files:
     - name: Oobb Part Plate L 5 Width 5 Height 3 Mm Depth 45 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 2
     catalogue_plate: 92
     part_id: oobb_part_plate_l_5_width_5_height_3_mm_depth_60_degree
@@ -1231,7 +1231,7 @@ files:
     - name: Oobb Part Plate L 5 Width 5 Height 3 Mm Depth 60 Degree
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 3
     catalogue_plate: 93
     part_id: oobb_part_plate_l_6_width_1_height_15_mm_depth_180_degree_max_full_arc
@@ -1244,7 +1244,7 @@ files:
     - name: Oobb Part Plate L 6 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 4
     catalogue_plate: 94
     part_id: oobb_part_plate_l_6_width_1_height_15_mm_depth_180_degree_max_increment
@@ -1257,7 +1257,7 @@ files:
     - name: Oobb Part Plate L 6 Width 1 Height 15 Mm Depth 180 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 5
     catalogue_plate: 95
     part_id: oobb_part_plate_l_6_width_1_height_15_mm_depth_90_degree_max_full_arc
@@ -1270,7 +1270,7 @@ files:
     - name: Oobb Part Plate L 6 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 6
     catalogue_plate: 96
     part_id: oobb_part_plate_l_6_width_1_height_15_mm_depth_90_degree_max_increment
@@ -1283,7 +1283,7 @@ files:
     - name: Oobb Part Plate L 6 Width 1 Height 15 Mm Depth 90 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 7
     catalogue_plate: 97
     part_id: oobb_part_plate_l_6_width_1_height_3_mm_depth_180_degree_max_full_arc
@@ -1296,7 +1296,7 @@ files:
     - name: Oobb Part Plate L 6 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 8
     catalogue_plate: 98
     part_id: oobb_part_plate_l_6_width_1_height_3_mm_depth_180_degree_max_increment
@@ -1309,7 +1309,7 @@ files:
     - name: Oobb Part Plate L 6 Width 1 Height 3 Mm Depth 180 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 9
     catalogue_plate: 99
     part_id: oobb_part_plate_l_6_width_1_height_3_mm_depth_90_degree_max_full_arc
@@ -1322,7 +1322,7 @@ files:
     - name: Oobb Part Plate L 6 Width 1 Height 3 Mm Depth 90 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 - file: working_12.3mf
   sha256: 8fc5d445eaa0cbb186f6066df676caa85cf72943ad89343bedfc4880cd715fc3
   plates:
@@ -1338,7 +1338,7 @@ files:
     - name: Oobb Part Plate L 6 Width 1 Height 3 Mm Depth 90 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 2
     catalogue_plate: 101
     part_id: oobb_part_plate_l_6_width_3_height_15_mm_depth
@@ -1351,7 +1351,7 @@ files:
     - name: Oobb Part Plate L 6 Width 3 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 3
     catalogue_plate: 102
     part_id: oobb_part_plate_l_6_width_3_height_3_mm_depth
@@ -1364,7 +1364,7 @@ files:
     - name: Oobb Part Plate L 6 Width 3 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 4
     catalogue_plate: 103
     part_id: oobb_part_plate_l_6_width_4_height_15_mm_depth
@@ -1377,7 +1377,7 @@ files:
     - name: Oobb Part Plate L 6 Width 4 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 5
     catalogue_plate: 104
     part_id: oobb_part_plate_l_6_width_4_height_3_mm_depth
@@ -1390,7 +1390,7 @@ files:
     - name: Oobb Part Plate L 6 Width 4 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 6
     catalogue_plate: 105
     part_id: oobb_part_plate_l_6_width_5_height_15_mm_depth
@@ -1403,7 +1403,7 @@ files:
     - name: Oobb Part Plate L 6 Width 5 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 7
     catalogue_plate: 106
     part_id: oobb_part_plate_l_6_width_5_height_3_mm_depth
@@ -1416,7 +1416,7 @@ files:
     - name: Oobb Part Plate L 6 Width 5 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 8
     catalogue_plate: 107
     part_id: oobb_part_plate_l_6_width_6_height_15_mm_depth
@@ -1429,7 +1429,7 @@ files:
     - name: Oobb Part Plate L 6 Width 6 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 9
     catalogue_plate: 108
     part_id: oobb_part_plate_l_6_width_6_height_3_mm_depth
@@ -1442,7 +1442,7 @@ files:
     - name: Oobb Part Plate L 6 Width 6 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 - file: working_13.3mf
   sha256: c96c526bf4cfa285e6fef93e4d9f253f9f745598d1f7a75a311837f96142226c
   plates:
@@ -1458,7 +1458,7 @@ files:
     - name: Oobb Part Plate L 7 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 2
     catalogue_plate: 110
     part_id: oobb_part_plate_l_7_width_1_height_15_mm_depth_180_degree_max_increment
@@ -1471,7 +1471,7 @@ files:
     - name: Oobb Part Plate L 7 Width 1 Height 15 Mm Depth 180 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 3
     catalogue_plate: 111
     part_id: oobb_part_plate_l_7_width_1_height_15_mm_depth_90_degree_max_full_arc
@@ -1484,7 +1484,7 @@ files:
     - name: Oobb Part Plate L 7 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 4
     catalogue_plate: 112
     part_id: oobb_part_plate_l_7_width_1_height_15_mm_depth_90_degree_max_increment
@@ -1497,7 +1497,7 @@ files:
     - name: Oobb Part Plate L 7 Width 1 Height 15 Mm Depth 90 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 5
     catalogue_plate: 113
     part_id: oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_full_arc
@@ -1510,7 +1510,7 @@ files:
     - name: Oobb Part Plate L 7 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 6
     catalogue_plate: 114
     part_id: oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_increment
@@ -1523,7 +1523,7 @@ files:
     - name: Oobb Part Plate L 7 Width 1 Height 3 Mm Depth 180 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 7
     catalogue_plate: 115
     part_id: oobb_part_plate_l_7_width_1_height_3_mm_depth_90_degree_max_full_arc
@@ -1536,7 +1536,7 @@ files:
     - name: Oobb Part Plate L 7 Width 1 Height 3 Mm Depth 90 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 8
     catalogue_plate: 116
     part_id: oobb_part_plate_l_7_width_1_height_3_mm_depth_90_degree_max_increment
@@ -1549,7 +1549,7 @@ files:
     - name: Oobb Part Plate L 7 Width 1 Height 3 Mm Depth 90 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 9
     catalogue_plate: 117
     part_id: oobb_part_plate_l_7_width_3_height_15_mm_depth
@@ -1562,7 +1562,7 @@ files:
     - name: Oobb Part Plate L 7 Width 3 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 - file: working_14.3mf
   sha256: 977541ed225a025badbc8dc978a121d99f5ee6eed087dfb97fe6fcfb4def8343
   plates:
@@ -1578,7 +1578,7 @@ files:
     - name: Oobb Part Plate L 7 Width 3 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 2
     catalogue_plate: 119
     part_id: oobb_part_plate_l_7_width_4_height_15_mm_depth
@@ -1591,7 +1591,7 @@ files:
     - name: Oobb Part Plate L 7 Width 4 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 3
     catalogue_plate: 120
     part_id: oobb_part_plate_l_7_width_4_height_3_mm_depth
@@ -1604,7 +1604,7 @@ files:
     - name: Oobb Part Plate L 7 Width 4 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 4
     catalogue_plate: 121
     part_id: oobb_part_plate_l_7_width_5_height_15_mm_depth
@@ -1617,7 +1617,7 @@ files:
     - name: Oobb Part Plate L 7 Width 5 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 5
     catalogue_plate: 122
     part_id: oobb_part_plate_l_7_width_5_height_3_mm_depth
@@ -1630,7 +1630,7 @@ files:
     - name: Oobb Part Plate L 7 Width 5 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 6
     catalogue_plate: 123
     part_id: oobb_part_plate_l_7_width_6_height_15_mm_depth
@@ -1643,7 +1643,7 @@ files:
     - name: Oobb Part Plate L 7 Width 6 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 7
     catalogue_plate: 124
     part_id: oobb_part_plate_l_7_width_6_height_3_mm_depth
@@ -1656,7 +1656,7 @@ files:
     - name: Oobb Part Plate L 7 Width 6 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 8
     catalogue_plate: 125
     part_id: oobb_part_plate_l_7_width_7_height_15_mm_depth
@@ -1669,7 +1669,7 @@ files:
     - name: Oobb Part Plate L 7 Width 7 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 9
     catalogue_plate: 126
     part_id: oobb_part_plate_l_7_width_7_height_3_mm_depth
@@ -1682,7 +1682,7 @@ files:
     - name: Oobb Part Plate L 7 Width 7 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 - file: working_15.3mf
   sha256: 9d03416e41573a49f3fded1026f6d474a75701807396b592771181faf88c9ea4
   plates:
@@ -1698,7 +1698,7 @@ files:
     - name: Oobb Part Plate L 8 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 2
     catalogue_plate: 128
     part_id: oobb_part_plate_l_8_width_1_height_15_mm_depth_180_degree_max_increment
@@ -1711,7 +1711,7 @@ files:
     - name: Oobb Part Plate L 8 Width 1 Height 15 Mm Depth 180 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 3
     catalogue_plate: 129
     part_id: oobb_part_plate_l_8_width_1_height_15_mm_depth_90_degree_max_full_arc
@@ -1724,7 +1724,7 @@ files:
     - name: Oobb Part Plate L 8 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 4
     catalogue_plate: 130
     part_id: oobb_part_plate_l_8_width_1_height_15_mm_depth_90_degree_max_increment
@@ -1737,7 +1737,7 @@ files:
     - name: Oobb Part Plate L 8 Width 1 Height 15 Mm Depth 90 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 5
     catalogue_plate: 131
     part_id: oobb_part_plate_l_8_width_1_height_3_mm_depth_180_degree_max_full_arc
@@ -1750,7 +1750,7 @@ files:
     - name: Oobb Part Plate L 8 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 6
     catalogue_plate: 132
     part_id: oobb_part_plate_l_8_width_1_height_3_mm_depth_180_degree_max_increment
@@ -1763,7 +1763,7 @@ files:
     - name: Oobb Part Plate L 8 Width 1 Height 3 Mm Depth 180 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 7
     catalogue_plate: 133
     part_id: oobb_part_plate_l_8_width_1_height_3_mm_depth_90_degree_max_full_arc
@@ -1776,7 +1776,7 @@ files:
     - name: Oobb Part Plate L 8 Width 1 Height 3 Mm Depth 90 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 8
     catalogue_plate: 134
     part_id: oobb_part_plate_l_8_width_1_height_3_mm_depth_90_degree_max_increment
@@ -1789,7 +1789,7 @@ files:
     - name: Oobb Part Plate L 8 Width 1 Height 3 Mm Depth 90 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 9
     catalogue_plate: 135
     part_id: oobb_part_plate_l_8_width_3_height_15_mm_depth
@@ -1802,7 +1802,7 @@ files:
     - name: Oobb Part Plate L 8 Width 3 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 - file: working_16.3mf
   sha256: b12fcc259349d604a774de175f651f810cdcc160031bb5024a231adc39c19e79
   plates:
@@ -1818,7 +1818,7 @@ files:
     - name: Oobb Part Plate L 8 Width 3 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 2
     catalogue_plate: 137
     part_id: oobb_part_plate_l_8_width_4_height_15_mm_depth
@@ -1831,7 +1831,7 @@ files:
     - name: Oobb Part Plate L 8 Width 4 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 3
     catalogue_plate: 138
     part_id: oobb_part_plate_l_8_width_4_height_3_mm_depth
@@ -1844,7 +1844,7 @@ files:
     - name: Oobb Part Plate L 8 Width 4 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 4
     catalogue_plate: 139
     part_id: oobb_part_plate_l_8_width_5_height_15_mm_depth
@@ -1857,7 +1857,7 @@ files:
     - name: Oobb Part Plate L 8 Width 5 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 5
     catalogue_plate: 140
     part_id: oobb_part_plate_l_8_width_5_height_3_mm_depth
@@ -1870,7 +1870,7 @@ files:
     - name: Oobb Part Plate L 8 Width 5 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 6
     catalogue_plate: 141
     part_id: oobb_part_plate_l_8_width_6_height_15_mm_depth
@@ -1883,7 +1883,7 @@ files:
     - name: Oobb Part Plate L 8 Width 6 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 7
     catalogue_plate: 142
     part_id: oobb_part_plate_l_8_width_6_height_3_mm_depth
@@ -1896,7 +1896,7 @@ files:
     - name: Oobb Part Plate L 8 Width 6 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 8
     catalogue_plate: 143
     part_id: oobb_part_plate_l_8_width_7_height_15_mm_depth
@@ -1909,7 +1909,7 @@ files:
     - name: Oobb Part Plate L 8 Width 7 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 9
     catalogue_plate: 144
     part_id: oobb_part_plate_l_8_width_7_height_3_mm_depth
@@ -1922,7 +1922,7 @@ files:
     - name: Oobb Part Plate L 8 Width 7 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 - file: working_17.3mf
   sha256: 8db440f902462f29d0a5ddb663c38ef4ab5d3390b7cadac00c12b9b4ccc71271
   plates:
@@ -1938,7 +1938,7 @@ files:
     - name: Oobb Part Plate L 8 Width 8 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 2
     catalogue_plate: 146
     part_id: oobb_part_plate_l_8_width_8_height_3_mm_depth
@@ -1951,7 +1951,7 @@ files:
     - name: Oobb Part Plate L 8 Width 8 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 3
     catalogue_plate: 147
     part_id: oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc
@@ -1964,7 +1964,7 @@ files:
     - name: Oobb Part Plate L 9 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the saved 45 degree bed rotation for P1S clearance.
   - plate: 4
     catalogue_plate: 148
     part_id: oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_increment
@@ -1977,7 +1977,7 @@ files:
     - name: Oobb Part Plate L 9 Width 1 Height 15 Mm Depth 180 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the saved 45 degree bed rotation for P1S clearance.
   - plate: 5
     catalogue_plate: 149
     part_id: oobb_part_plate_l_9_width_1_height_15_mm_depth_90_degree_max_full_arc
@@ -1990,7 +1990,7 @@ files:
     - name: Oobb Part Plate L 9 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 6
     catalogue_plate: 150
     part_id: oobb_part_plate_l_9_width_1_height_15_mm_depth_90_degree_max_increment
@@ -2003,7 +2003,7 @@ files:
     - name: Oobb Part Plate L 9 Width 1 Height 15 Mm Depth 90 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 7
     catalogue_plate: 151
     part_id: oobb_part_plate_l_9_width_1_height_3_mm_depth_180_degree_max_full_arc
@@ -2016,7 +2016,7 @@ files:
     - name: Oobb Part Plate L 9 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the saved 45 degree bed rotation for P1S clearance.
   - plate: 8
     catalogue_plate: 152
     part_id: oobb_part_plate_l_9_width_1_height_3_mm_depth_180_degree_max_increment
@@ -2029,7 +2029,7 @@ files:
     - name: Oobb Part Plate L 9 Width 1 Height 3 Mm Depth 180 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Keep the saved 45 degree bed rotation for P1S clearance.
   - plate: 9
     catalogue_plate: 153
     part_id: oobb_part_plate_l_9_width_1_height_3_mm_depth_90_degree_max_full_arc
@@ -2042,7 +2042,7 @@ files:
     - name: Oobb Part Plate L 9 Width 1 Height 3 Mm Depth 90 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 - file: working_18.3mf
   sha256: dccf45b82ff3b40253fd67aa260892ab255b171f1a92e99ef4a2bfadc43aeae1
   plates:
@@ -2058,7 +2058,7 @@ files:
     - name: Oobb Part Plate L 9 Width 1 Height 3 Mm Depth 90 Degree Max Increment
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 2
     catalogue_plate: 155
     part_id: oobb_part_plate_l_9_width_3_height_15_mm_depth
@@ -2071,7 +2071,7 @@ files:
     - name: Oobb Part Plate L 9 Width 3 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 3
     catalogue_plate: 156
     part_id: oobb_part_plate_l_9_width_3_height_3_mm_depth
@@ -2084,7 +2084,7 @@ files:
     - name: Oobb Part Plate L 9 Width 3 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 4
     catalogue_plate: 157
     part_id: oobb_part_plate_l_9_width_4_height_15_mm_depth
@@ -2097,7 +2097,7 @@ files:
     - name: Oobb Part Plate L 9 Width 4 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 5
     catalogue_plate: 158
     part_id: oobb_part_plate_l_9_width_4_height_3_mm_depth
@@ -2110,7 +2110,7 @@ files:
     - name: Oobb Part Plate L 9 Width 4 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 6
     catalogue_plate: 159
     part_id: oobb_part_plate_l_9_width_5_height_15_mm_depth
@@ -2123,7 +2123,7 @@ files:
     - name: Oobb Part Plate L 9 Width 5 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 7
     catalogue_plate: 160
     part_id: oobb_part_plate_l_9_width_5_height_3_mm_depth
@@ -2136,7 +2136,7 @@ files:
     - name: Oobb Part Plate L 9 Width 5 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 8
     catalogue_plate: 161
     part_id: oobb_part_plate_l_9_width_6_height_15_mm_depth
@@ -2149,7 +2149,7 @@ files:
     - name: Oobb Part Plate L 9 Width 6 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 9
     catalogue_plate: 162
     part_id: oobb_part_plate_l_9_width_6_height_3_mm_depth
@@ -2162,7 +2162,7 @@ files:
     - name: Oobb Part Plate L 9 Width 6 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 - file: working_19.3mf
   sha256: 6d1059f5b71987694e21f92ef5329e53b890919c0ec04d883b22bf07283310de
   plates:
@@ -2178,7 +2178,7 @@ files:
     - name: Oobb Part Plate L 9 Width 7 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 2
     catalogue_plate: 164
     part_id: oobb_part_plate_l_9_width_7_height_3_mm_depth
@@ -2191,7 +2191,7 @@ files:
     - name: Oobb Part Plate L 9 Width 7 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 3
     catalogue_plate: 165
     part_id: oobb_part_plate_l_9_width_8_height_15_mm_depth
@@ -2204,7 +2204,7 @@ files:
     - name: Oobb Part Plate L 9 Width 8 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 4
     catalogue_plate: 166
     part_id: oobb_part_plate_l_9_width_8_height_3_mm_depth
@@ -2217,7 +2217,7 @@ files:
     - name: Oobb Part Plate L 9 Width 8 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 5
     catalogue_plate: 167
     part_id: oobb_part_plate_l_9_width_9_height_15_mm_depth
@@ -2230,7 +2230,7 @@ files:
     - name: Oobb Part Plate L 9 Width 9 Height 15 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
   - plate: 6
     catalogue_plate: 168
     part_id: oobb_part_plate_l_9_width_9_height_3_mm_depth
@@ -2243,7 +2243,7 @@ files:
     - name: Oobb Part Plate L 9 Width 9 Height 3 Mm Depth
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 makerworld:
   design_type: Original
   model_name: OOBB L plates
@@ -2885,8 +2885,8 @@ slice_validation:
     gcode_bytes: 1865736
     warnings: ''
 - file: working_9.3mf
-  sha256: b76abbe47af5dbf1b2aed5861227b8e11d977c3e3e925043c506d09642a7b58e
-  slicer: Bambu Studio 02.09.02.62
+  sha256: d8069b48c6ab3601d2dd932f78cf58eac112464943d182df0383fe6d38cfbdad
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 1
@@ -2895,62 +2895,71 @@ slice_validation:
     - 1
     gcode_bytes: 411394
     warnings: ''
+    pause_after_mm: []
   - plate: 2
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 6455175
+    gcode_bytes: 6490630
     warnings: ''
+    pause_after_mm: []
   - plate: 3
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 5936935
+    gcode_bytes: 5913273
     warnings: ''
+    pause_after_mm: []
   - plate: 4
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3590843
+    gcode_bytes: 3590787
     warnings: ''
+    pause_after_mm: []
   - plate: 5
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3289072
+    gcode_bytes: 3289109
     warnings: ''
+    pause_after_mm: []
   - plate: 6
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1330366
+    gcode_bytes: 1328099
     warnings: ''
+    pause_after_mm: []
   - plate: 7
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1224981
+    gcode_bytes: 1226552
     warnings: ''
+    pause_after_mm: []
   - plate: 8
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 759460
+    gcode_bytes: 759440
     warnings: ''
+    pause_after_mm: []
   - plate: 9
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 702417
+    gcode_bytes: 702369
     warnings: ''
+    pause_after_mm: []
 - file: working_10.3mf
   sha256: 5635b303231b5a1ce91863d8b8f48688a5e204d48c0f6952a1fc41253bce571b
   slicer: Bambu Studio 02.09.02.62

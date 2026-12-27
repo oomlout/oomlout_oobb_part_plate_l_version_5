@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_9_width_3_height_3_mm_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "Right-angle L plate 9 x 3, 90 degrees, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/sladqa_1",
+      "bip": "https://oom.lt/bip/begin_stomach_inflict_order_1",
+      "md5": "https://oom.lt/md5/145ac5_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_9_width_3_height_3_mm_depth_1"
+    },
+    "stl_sha256": "a500cf3ffaa5d2238d2c0831bd43e63530bbb72dfaa4abf1332a274c3b227766",
+    "scad_sha256": "b9cb7b44558fad0030f9fb751404bba6eeab20ebb9463fc398a95061a16c5774",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "2b333363fab5e918cfddc9dce177442953b8646d27b5c93c15fdd6891339de31"
+  }
+]

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_5_width_5_height_3_mm_depth_150_degree
+index: 1
+role: plate
+name: Flat angled plate 5 x 5, 150 degrees, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3anlog_1
+  bip: https://oom.lt/bip/federal_side_alpha_increase_1
+  md5: https://oom.lt/md5/5478fc_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_5_width_5_height_3_mm_depth_150_degree_1
+stl_sha256: 4eb43fab645aa4ff05f582c38887a811eba3ff41ab4ebc03fbd7d23763ce0198
+scad_sha256: 2ce65e217a81711f6b491d5b6983cdbb054fe46651057a0f1d9d246ad993b82a
+filament: 1
+quantity: 1
+png_sha256: 805a7a44a60a06a0e4f153eb8814eafb9f028a3de350bee2d334340d94ccabf0

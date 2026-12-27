@@ -1,56 +1,30 @@
-# Catalogue build and maintenance
+# L plates and brackets
 
-The canonical catalogue is `parts/`; each `parts_source/<OOMP ID>/working.yaml`
-supplies its metadata and geometry parameters. The existing project geometry
-functions remain in `working_scad.py`. The refresh preserves the active catalogue,
-including local geometry changes, and never scans archived or legacy folders.
+Each [source record](config/part_details/) describes one independently printable component. Width and height use the OOBB grid. Thickness and locking radius use millimetres. Match the folder ID to the taxonomy when adding a variant. The adjustable bases accept a separate mating arm. These files supply the base alone.
 
-## Rebuild
+## Build from the project root
 
-Install `requirements-catalogue.txt` in the project's configured Python environment.
-The existing OOBB library must also be importable. OpenSCAD and Blender are required;
-use `OPENSCAD_EXE` and `BLENDER_EXE` when they are not on PATH. Native projects retain
-their `solidcraft/config.json` helper and Python configuration.
+Use Python 3.12 with OOBB, OOMP and Roboclick importable. Install OpenSCAD and Blender on PATH or set OPENSCAD_EXE and BLENDER_EXE. Bambu Studio is required for slicing. Set BAMBU_STUDIO_EXE if needed.
 
-Run `python catalogue.py build` (or the project's make-all entry). All active source
-records are merged synchronously, CAD is generated using the project's recipes,
-STLs are exported with checked subprocess results, previews are completed, and only
-then are READMEs/navigation generated and validated. A failed export or render
-fails the build. OpenSCAD STLs remain enabled where they are the production source.
-The timing-belt storage adapter uses its native recipe and avoids duplicate STL export.
+~~~powershell
+python -m pip install -r requirements-catalogue.txt
+python action_make_all.py --filter oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_135_degree --slice
+python action_make_all.py --slice
+python working_verify.py --require-slice --scad
+python -m unittest discover -s tests
+~~~
 
-Use `--filter <OOMP-ID-substring>` for a focused build; unchanged parts stay in the
-catalogue. Use `--populate` explicitly to regenerate the source catalogue definitions.
-Use `--native` to additionally run an available native adapter. Legacy Roboclick/
-CorelDraw actions are opt-in with `--legacy-actions`; make-all does not launch desktop
-automation by default. Existing labels and specialised examples are preserved.
+Make-all always populates the selected records and materialises them with working_oomp. It exports binary STL via OpenSCAD, builds studio images, writes printer projects and publishes the indexed pieces, README pairs and navigation. The optional --slice flag requires a warning-free result. Matching archive hashes retain previous slice results. Use the full build after changing geometry to regenerate the combined 3MFs. Filtered commands leave the combined files untouched.
 
-`python catalogue.py render` refreshes previews and docs. `python catalogue.py docs`
-refreshes documentation alone; `python catalogue.py verify` checks coverage, artifact
-hashes, PNGs and generated local links. `python working_navigation.py` is compatible
-with older navigation callers and generates only text.
+Run `python action_generate_readmes.py` to refresh the Markdown, thumbnails and navigation for existing files. Run `python catalogue.py verify` to check linked pages and render provenance. The independent verifier also checks part identities, the two print scopes, actual mesh and placement data, and optionally recompiles the portable SCAD from each piece folder.
 
-## Documentation contract
+## Geometry and presentation
 
-Root READMEs contain Summary, Details, Parts and Assembly, one example and a link
-to the first branching discovery category. They do not enumerate every part or
-file. Every part page includes the full OOMP ID, complete YAML details, a preview
-where printable geometry exists, and links to folders. Purchased hardware is labelled
-explicitly and gets no invented mesh. Existing project instructions are retained in
-`PROJECT_GUIDE.md` when present. Text outside generation markers is preserved.
+Standard L plates use the original 5 mm corner radius. The angle bases use an M6 pivot and M3 locking circle, inset 15 degrees from either end. A 90 degree sweep allows locking from 15 to 75 degrees. A 180 degree sweep allows 15 to 165 degrees. The indexed versions use 15 degree steps. The slot versions connect the positions along the arc.
 
-Navigation categories contain README files; terminal records contain README.md and
-oomp_id.txt only. Final selection links go directly to the canonical part folder.
-The generator refuses to silently remove legacy copied assets: archive those first.
+The export stage checks every mesh for a single closed body. Some OpenSCAD builds leave a pair of zero-area triangles on the five-position 180 degree bases. The exporter removes only zero-area faces and checks that every remaining triangle, the bounds and volume are unchanged. The indexed STL is the production mesh.
 
-## Rendering and validation
-
-The vendored Blender worker uses the OOBB satin-teal, warm-background studio style
-on actual STL geometry, with angled/top views and a measured envelope. It does not
-invent details, alter holes or smooth away geometry. Raw views and logs stay under
-ignored `build/`; final 1600×1000 sheets and a SHA256 manifest are published.
-Cache identity includes geometry, renderer, Blender version, label and sheet code.
-Both ASCII and binary STL are accepted. Purchased hardware records are not rendered.
+The studio uses the [OOBB style](https://github.com/oomlout/oomlout_oobb_version_5/blob/main/RENDER_STYLE.md). The full sheet shows angled and top views. Its first panel supplies both PNG thumbnails. Each taxonomy leaf carries the identical production STL beside the full ID and README. Unqualified right-angle records share a prefix with some angled designs and use the _part leaf.
 
 ## Storage and Git history
 

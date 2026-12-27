@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_3_width_3_height_3_mm_depth_120_degree",
+    "index": 1,
+    "role": "plate",
+    "name": "Flat angled plate 3 x 3, 120 degrees, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/5etxjs_1",
+      "bip": "https://oom.lt/bip/melt_parent_you_pistol_1",
+      "md5": "https://oom.lt/md5/8ab407_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_3_width_3_height_3_mm_depth_120_degree_1"
+    },
+    "stl_sha256": "fa6dfa5e00bc3213cd409757765e9478afe27c3c16e666126cee705961a8f7c1",
+    "scad_sha256": "b46b7fbed097a57174e50a6bf9eeddb3dd1e8721cdf1bc7f26edead9b5ac4c23",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "43ffd9dfffacd02e376fa44a83d8185c2edc39c5f9af09368b929dce9dd58095"
+  }
+]

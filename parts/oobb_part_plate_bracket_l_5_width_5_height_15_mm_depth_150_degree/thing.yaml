@@ -12,6 +12,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: innocentwageprosper
 bip_39_3_word_space: innocent wage prosper
 bip_39_3_word_underscore: innocent_wage_prosper
+bip_39_4_word_array:
+- innocent
+- wage
+- prosper
+- slow
+bip_39_4_word_no_space: innocentwageprosperslow
+bip_39_4_word_space: innocent wage prosper slow
+bip_39_4_word_underscore: innocent_wage_prosper_slow
 bip_39_full_array:
 - innocent
 - wage
@@ -35,6 +43,12 @@ color: ''
 description_extra: ''
 description_main: 5_width_5_height_15_mm_depth_150_degree
 directory: parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published OpenSCAD and STL from 0d5a1a87
+  family: upright
+  open_checks: Check the printed mounting holes and mating parts before use.
 height: 5
 id: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
 id_no_class: part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
@@ -45,7 +59,6 @@ kwargs:
   angle: 150
   bracket_style: upright
   depth: 15
-  filter: ''
   generate_stl: false
   height: 5
   modes:
@@ -59,11 +72,11 @@ kwargs:
   overwrite: true
   thickness: 15
   typ: fast
-  type: default_plate_bracket_l
+  type: oomlout_oobb_part_plate_l_version_5_plate_bracket_l
   width: 5
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
 manufacturer: ''
 md5: 749ec6b26613afc3c34c7df7ca22986e
 md5_10: 749ec6b266
@@ -71,10 +84,11 @@ md5_10_upper: 749EC6B266
 md5_5: 749ec
 md5_5_upper: 749EC
 md5_6: 749ec6
-md5_6_alpha: 4jt8m
-md5_6_alpha_upper: 4JT8M
+md5_6_alpha: 4jt8mi
+md5_6_alpha_legacy: 4jt8m
+md5_6_alpha_upper: 4JT8MI
 md5_6_upper: 749EC6
-name: plate_bracket_l
+name: Oobb Part Plate Bracket L 5 Width 5 Height 15 Mm Depth 150 Degree
 name_no_class: Part Plate Bracket L 5 Width 5 Height 15 Mm Depth 150 Degree
 name_no_size: 5 Width 5 Height 15 Mm Depth 150 Degree
 name_no_type: Plate Bracket L 5 Width 5 Height 15 Mm Depth 150 Degree
@@ -87,10 +101,19 @@ oobb_details:
   depth: 15
   height: 5
   oobb_name: plate_bracket_l
+  printed_pieces:
+  - index: 1
+    name: Upright bracket 5 x 5, 150 degrees, 15 mm
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   thickness: 15
   width: 5
 oobb_name: plate_bracket_l
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -103,6 +126,12 @@ oomlout_ai_roboclick_1:
       description_extra: ''
       description_main: 5_width_5_height_15_mm_depth_150_degree
       directory: parts\oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
+      fabrication:
+        assembly: false
+        cut_stock: false
+        evidence: Published OpenSCAD and STL from 0d5a1a87
+        family: upright
+        open_checks: Check the printed mounting holes and mating parts before use.
       height: 5
       manufacturer: ''
       name: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
@@ -115,6 +144,14 @@ oomlout_ai_roboclick_1:
         depth: 15
         height: 5
         oobb_name: plate_bracket_l
+        printed_pieces:
+        - index: 1
+          name: Upright bracket 5 x 5, 150 degrees, 15 mm
+          plate: 1
+          quantity: 1
+          role: plate
+          slot: 1
+          source: 3dpr
         thickness: 15
         width: 5
       part_name: plate_bracket_l
@@ -137,6 +174,12 @@ oomlout_ai_roboclick_1:
       taxonomy_9: ''
       thickness: 15
       type: part
+      units:
+        angle: degrees
+        height: OOBB
+        radius: mm
+        thickness: mm
+        width: OOBB
       url_chat: ''
       width: 5
     dict_data_files: {}
@@ -149,7 +192,7 @@ oomlout_ai_roboclick_1:
 oomp_key: oomp_oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
 part_name: plate_bracket_l
 part_number: ''
-project_name: C:\gh\oomlout_oobb_part_plate_l_version_5
+project_name: oomlout_oobb_part_plate_l_version_5
 size: plate_bracket_l
 taxonomy_1: oobb
 taxonomy_10: ''
@@ -280,6 +323,14 @@ thing:
   bip_39_3_word_no_space: innocentwageprosper
   bip_39_3_word_space: innocent wage prosper
   bip_39_3_word_underscore: innocent_wage_prosper
+  bip_39_4_word_array:
+  - innocent
+  - wage
+  - prosper
+  - slow
+  bip_39_4_word_no_space: innocentwageprosperslow
+  bip_39_4_word_space: innocent wage prosper slow
+  bip_39_4_word_underscore: innocent_wage_prosper_slow
   bip_39_full_array:
   - innocent
   - wage
@@ -1136,10 +1187,16 @@ thing:
   - oobb_hole_shape_negative_type_m6_radius_name_22.5_depth_-34.21633369868303_0.0_40.24519052838329_pos_0_-150_0_rot
   - oobb_hole_shape_negative_type_m3_radius_name_22.5_depth_-40.71152422706632_0.0_43.99519052838329_pos_0_-150_0_rot
   depth: 15
-  description: default plate bracket l 5x5x15
+  description: oomlout oobb part plate l version 5 plate bracket l 5x5x15
   description_extra: ''
   description_main: 5_width_5_height_15_mm_depth_150_degree
   directory: parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
+  fabrication:
+    assembly: false
+    cut_stock: false
+    evidence: Published OpenSCAD and STL from 0d5a1a87
+    family: upright
+    open_checks: Check the printed mounting holes and mating parts before use.
   height: 5
   height_mm: 74
   id: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
@@ -1165,11 +1222,11 @@ thing:
     save_type: none
     thickness: 15
     typ: fast
-    type: default_plate_bracket_l
+    type: oomlout_oobb_part_plate_l_version_5_plate_bracket_l
     width: 5
-  link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
-  link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
-  link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
+  link_github: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
+  link_main: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
+  link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
   manufacturer: ''
   md5: 749ec6b26613afc3c34c7df7ca22986e
   md5_10: 749ec6b266
@@ -1177,17 +1234,19 @@ thing:
   md5_5: 749ec
   md5_5_upper: 749EC
   md5_6: 749ec6
-  md5_6_alpha: 4jt8m
-  md5_6_alpha_upper: 4JT8M
+  md5_6_alpha: 4jt8mi
+  md5_6_alpha_legacy: 4jt8m
+  md5_6_alpha_upper: 4JT8MI
   md5_6_upper: 749EC6
-  name: plate_bracket_l
+  name: Oobb Part Plate Bracket L 5 Width 5 Height 15 Mm Depth 150 Degree
   name_no_class: Part Plate Bracket L 5 Width 5 Height 15 Mm Depth 150 Degree
   name_no_size: 5 Width 5 Height 15 Mm Depth 150 Degree
   name_no_type: Plate Bracket L 5 Width 5 Height 15 Mm Depth 150 Degree
   name_proper: Oobb Part Plate Bracket L 5 Width 5 Height 15 Mm Depth 150 Degree
-  name_short: Default Plate Bracket L 5x5x15 15 Depth
+  name_short: Oomlout Plate L Version 5 Plate Bracket
   name_space: oobb part plate bracket l 5 width 5 height 15 mm depth 150 degree
-  name_text: Oobb Part Default Plate Bracket L 5 Width 5 Height 15 mm Depth 15 Depth
+  name_text: Oobb Part Oomlout Oobb Part Plate L Version 5 Plate Bracket L 5 Width
+    5 Height 15 mm Depth 15 Depth
   name_upper: OOBB PART PLATE BRACKET L 5 WIDTH 5 HEIGHT 15 MM DEPTH 150 DEGREE
   oobb_details:
     angle: 150
@@ -1195,10 +1254,19 @@ thing:
     depth: 15
     height: 5
     oobb_name: plate_bracket_l
+    printed_pieces:
+    - index: 1
+      name: Upright bracket 5 x 5, 150 degrees, 15 mm
+      plate: 1
+      quantity: 1
+      role: plate
+      slot: 1
+      source: 3dpr
     thickness: 15
     width: 5
   oobb_name: plate_bracket_l
   oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
     actions:
     - command: text_jinja_template
       convert_to_pdf: false
@@ -1211,6 +1279,12 @@ thing:
         description_extra: ''
         description_main: 5_width_5_height_15_mm_depth_150_degree
         directory: parts\oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
+        fabrication:
+          assembly: false
+          cut_stock: false
+          evidence: Published OpenSCAD and STL from 0d5a1a87
+          family: upright
+          open_checks: Check the printed mounting holes and mating parts before use.
         height: 5
         manufacturer: ''
         name: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
@@ -1223,6 +1297,14 @@ thing:
           depth: 15
           height: 5
           oobb_name: plate_bracket_l
+          printed_pieces:
+          - index: 1
+            name: Upright bracket 5 x 5, 150 degrees, 15 mm
+            plate: 1
+            quantity: 1
+            role: plate
+            slot: 1
+            source: 3dpr
           thickness: 15
           width: 5
         part_name: plate_bracket_l
@@ -1245,6 +1327,12 @@ thing:
         taxonomy_9: ''
         thickness: 15
         type: part
+        units:
+          angle: degrees
+          height: OOBB
+          radius: mm
+          thickness: mm
+          width: OOBB
         url_chat: ''
         width: 5
       dict_data_files: {}
@@ -1257,6 +1345,7 @@ thing:
   oomp_key: oomp_oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_150_degree
   part_name: plate_bracket_l
   part_number: ''
+  project_name: oomlout_oobb_part_plate_l_version_5
   short_name: ''
   size: plate_bracket_l
   taxonomy_1: oobb
@@ -1375,9 +1464,21 @@ thing:
   thickness: 15
   thickness_mm: 15
   type: part
+  units:
+    angle: degrees
+    height: OOBB
+    radius: mm
+    thickness: mm
+    width: OOBB
   url_chat: ''
   width: 5
   width_mm: 74
 type: part
+units:
+  angle: degrees
+  height: OOBB
+  radius: mm
+  thickness: mm
+  width: OOBB
 url_chat: ''
 width: 5

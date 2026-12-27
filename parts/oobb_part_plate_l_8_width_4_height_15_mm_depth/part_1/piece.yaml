@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_8_width_4_height_15_mm_depth
+index: 1
+role: plate
+name: Right-angle L plate 8 x 4, 90 degrees, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4bzmga_1
+  bip: https://oom.lt/bip/humor_hand_consider_mask_1
+  md5: https://oom.lt/md5/6f0d18_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_8_width_4_height_15_mm_depth_1
+stl_sha256: 22930bc210dba80c36ed6f0e94df364e132a30a503898fe32c715a43aa26763c
+scad_sha256: 3b45e2c82892373bb93b53e41c6f417dbd758ce4e06e4d3c575906733bca237f
+filament: 1
+quantity: 1
+png_sha256: 20f79e1a29ba16df24abb7758c49a6f3018aa338d800474fb63f7a0dbe2045d1

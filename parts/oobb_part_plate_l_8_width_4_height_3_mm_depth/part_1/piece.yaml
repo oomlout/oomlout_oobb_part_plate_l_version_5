@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_8_width_4_height_3_mm_depth
+index: 1
+role: plate
+name: Right-angle L plate 8 x 4, 90 degrees, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6q55oc_1
+  bip: https://oom.lt/bip/property_belt_cool_rival_1
+  md5: https://oom.lt/md5/ac629c_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_8_width_4_height_3_mm_depth_1
+stl_sha256: f42a7e5af322f8c3226af4b03955146828b8991fe2aa668ef5d3ced693404d34
+scad_sha256: c6f5ce2ddff1879fc9d3efc3e8fe2565d6e70ae96fd9c28d5e1aa5d199b2dfe1
+filament: 1
+quantity: 1
+png_sha256: ba71fe984592537c17120d0b898338e036d64b30eefd13bffbbe13bf98640a38

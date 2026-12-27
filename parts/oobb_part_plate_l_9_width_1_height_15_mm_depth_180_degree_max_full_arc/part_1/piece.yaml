@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc
+index: 1
+role: plate
+name: Slotted angle base 9 positions, 180 degree sweep, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3wcs4z_1
+  bip: https://oom.lt/bip/glue_frozen_divide_soul_1
+  md5: https://oom.lt/md5/63ebb4_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_full_arc_1
+stl_sha256: 4579b872c28d40fb3c4d79974664071517910d9b13f97730d073e4b2807d663e
+scad_sha256: 1adb0123f7ff67768867b9f75bfe7c74464175ff33275fcf7d5d5b85c3a6e99a
+filament: 1
+quantity: 1
+png_sha256: 7e850dd372eddd63cd5a6e6edb1e39d851585a52e94e6cd94ebcf2d7a8581c12

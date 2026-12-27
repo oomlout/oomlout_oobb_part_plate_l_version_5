@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_increment",
+    "index": 1,
+    "role": "plate",
+    "name": "Indexed angle base 9 positions, 180 degree sweep, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/36xmxp_1",
+      "bip": "https://oom.lt/bip/fade_north_goddess_insect_1",
+      "md5": "https://oom.lt/md5/51d2c9_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_9_width_1_height_15_mm_depth_180_degree_max_increment_1"
+    },
+    "stl_sha256": "b1b331a6ee8fd4aa8c447a5409dc7f7f7e29ff853f319a37cd5ed0ae007623f4",
+    "scad_sha256": "b00c8898cf15c32a6a601d5f81a189944323a0e6458e1d81eacb9d74d1d47d70",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "600b561d2a10abc180f10997aebb71617ac3dd84640d036974b058951fd1a8cd"
+  }
+]

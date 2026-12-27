@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_10_width_1_height_15_mm_depth_180_degree_max_increment",
+    "index": 1,
+    "role": "plate",
+    "name": "Indexed angle base 10 positions, 180 degree sweep, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/45pukv_1",
+      "bip": "https://oom.lt/bip/hedgehog_rail_athlete_survey_1",
+      "md5": "https://oom.lt/md5/6a961c_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_10_width_1_height_15_mm_depth_180_degree_max_increment_1"
+    },
+    "stl_sha256": "fceaac65ac0f23f29c51c7e9dd95cec186d63fe6f919471a935f002beca147b6",
+    "scad_sha256": "b60a10266135f58aa3a50eca575caed88b8035f33a33e45cbb280f2f14e91182",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "9fe6ef72e8d499a794a43fe4bb8b7fe86769629104513451b9b52791b34ff26a"
+  }
+]

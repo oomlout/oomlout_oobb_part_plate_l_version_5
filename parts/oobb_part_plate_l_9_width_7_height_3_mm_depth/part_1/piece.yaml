@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_9_width_7_height_3_mm_depth
+index: 1
+role: plate
+name: Right-angle L plate 9 x 7, 90 degrees, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/zll2lo_1
+  bip: https://oom.lt/bip/bone_scan_luggage_ripple_1
+  md5: https://oom.lt/md5/195806_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_9_width_7_height_3_mm_depth_1
+stl_sha256: 5bda73b45b01137c803dc171745ef69a7514bf45423a279c3210825425041d9f
+scad_sha256: 32fe66e199ea8904c22949d1d0797a7c58da741c69b72ecfd2a9b78ecd0a877e
+filament: 1
+quantity: 1
+png_sha256: 2ae88cfa1539ff70949bac3498a2deba18f0ff9f9430e4746fa5ef0c2cd46b13

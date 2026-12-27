@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_8_width_1_height_15_mm_depth_180_degree_max_increment
+index: 1
+role: plate
+name: Indexed angle base 8 positions, 180 degree sweep, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/54alco_1
+  bip: https://oom.lt/bip/lobster_other_anchor_light_1
+  md5: https://oom.lt/md5/8333a0_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_8_width_1_height_15_mm_depth_180_degree_max_increment_1
+stl_sha256: adcabd9a40bdb2d9927b3af1874dbc289288be5a55d013c080f9c61b881046c7
+scad_sha256: c4b775c604c4ecf0ac69c358cfd282125bca2c32fcd355558fabb408070012b0
+filament: 1
+quantity: 1
+png_sha256: 46f4148b8fef209d32b636979b416e3ff49b39203726647bae37ff5673bd28b6

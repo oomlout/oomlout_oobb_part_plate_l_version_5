@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_3_width_3_height_3_mm_depth_150_degree
+index: 1
+role: plate
+name: Flat angled plate 3 x 3, 150 degrees, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/60h45o_1
+  bip: https://oom.lt/bip/old_topple_innocent_catalog_1
+  md5: https://oom.lt/md5/9a1ca5_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_3_width_3_height_3_mm_depth_150_degree_1
+stl_sha256: ba9591deb7f49fe5a34d79333d7339e608b44afae18580400d7d597739660033
+scad_sha256: 24ee7259f222464eabb3bc6db39e34614ee7b407269217e7d0170d3767390294
+filament: 1
+quantity: 1
+png_sha256: 7f47b21909704c3478157dc1b09da4350abb8ace517757f916ff04ab355e7531

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_7_width_1_height_3_mm_depth_90_degree_max_increment
+index: 1
+role: plate
+name: Indexed angle base 7 positions, 90 degree sweep, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/9z84vz_1
+  bip: https://oom.lt/bip/zero_trash_stay_tattoo_1
+  md5: https://oom.lt/md5/ffbcef_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_7_width_1_height_3_mm_depth_90_degree_max_increment_1
+stl_sha256: c73548937048811b2b0f012ed6d3e31c20fd4508906207255c1e107e53e3fed9
+scad_sha256: e7cd479e7b00196d2d257b14abbf77b4a86ae1463bf13282be291ef05d7c6934
+filament: 1
+quantity: 1
+png_sha256: 0154b7aab1cb3d24ac13c387ac62cf8214f8851e3f8d7ca15348558a1d9be7f3

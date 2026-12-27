@@ -1,0 +1,16 @@
+parent: oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree
+index: 1
+role: plate
+name: Upright bracket 3 x 3, 150 degrees, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/9vys4t_1
+  bip: https://oom.lt/bip/word_find_alone_raw_1
+  md5: https://oom.lt/md5/fd6ad4_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree_1
+stl_sha256: 9f48243bd5d01fc641574505c9f0f442dfe25bc429efeb447a6be67213ffdd84
+scad_sha256: 11b26586af92efeebb79072d3ef257a6984a1b6e83d7d4d89f5fff4f5222aeb2
+filament: 1
+quantity: 1
+png_sha256: 204276872faed37ab78f56a46cbb709632d883eba006eed97d634c6633a93c7a

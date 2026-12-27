@@ -1,0 +1,30 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: plate_l
+taxonomy_4: 6_width
+taxonomy_5: 6_height
+taxonomy_6: 15_mm_depth
+part_name: plate_l
+width: 6
+height: 6
+thickness: 15
+corner_radius: 5
+units:
+  width: OOBB
+  height: OOBB
+  thickness: mm
+  angle: degrees
+  radius: mm
+printed_pieces:
+- index: 1
+  role: plate
+  quantity: 1
+  slot: 1
+  plate: 1
+  source: 3dpr
+fabrication:
+  family: standard
+  cut_stock: false
+  assembly: false
+  evidence: Published OpenSCAD and STL from 0d5a1a87
+  open_checks: Check the printed mounting holes and mating parts before use.

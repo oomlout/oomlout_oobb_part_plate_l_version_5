@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_9_width_1_height_15_mm_depth_90_degree_max_increment
+index: 1
+role: plate
+name: Indexed angle base 9 positions, 90 degree sweep, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4c3a1y_1
+  bip: https://oom.lt/bip/humor_wolf_gown_assault_1
+  md5: https://oom.lt/md5/6f1f99_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_9_width_1_height_15_mm_depth_90_degree_max_increment_1
+stl_sha256: 7e6033a27d7fd368759ab08e33aa0bdeb3f8b57b5995895a5d9ad245207e83ee
+scad_sha256: ca61f7b7bbeb9f84a81cd8085dabe0161768639abb02a2d174fc1878604b0a2c
+filament: 1
+quantity: 1
+png_sha256: b1aaba9fd606003668b2ec3e6803cf0f5e46157e0de67f3a179d699650e049bd

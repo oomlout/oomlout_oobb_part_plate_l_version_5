@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_7_width_1_height_15_mm_depth_90_degree_max_full_arc",
+    "index": 1,
+    "role": "plate",
+    "name": "Slotted angle base 7 positions, 90 degree sweep, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8ir02y_1",
+      "bip": "https://oom.lt/bip/surprise_another_ritual_cable_1",
+      "md5": "https://oom.lt/md5/da6132_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_7_width_1_height_15_mm_depth_90_degree_max_full_arc_1"
+    },
+    "stl_sha256": "d8e63a668ad70f6b25bcfb980c8230cfaa3519ec84e8f3cf5e07d7ae83466d33",
+    "scad_sha256": "8d214a1ed978c605c42f1b58355008b60f43bbd0cd90c69881aa9031f584f1a7",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "2f7aff28343ef8c210a77899abba72e6f0271937e059341216a53f1229c753fc"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_8_width_8_height_3_mm_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "Right-angle L plate 8 x 8, 90 degrees, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1xjjpc_1",
+      "bip": "https://oom.lt/bip/cover_balance_fault_scare_1",
+      "md5": "https://oom.lt/md5/318235_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_8_width_8_height_3_mm_depth_1"
+    },
+    "stl_sha256": "80ae243c9cb2f38c0849d31edb29520009d7fd80fc9b15a989265fa2eee5a19e",
+    "scad_sha256": "3956effcb61d5c9c2b43b9187ab7334981c8e00cb522a2cfeaddb43d17c1f0e7",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "2e4312e6e6127cbefc4cc7d8b97cc014992531e80ee23f738c9e428fd8eaa83c"
+  }
+]

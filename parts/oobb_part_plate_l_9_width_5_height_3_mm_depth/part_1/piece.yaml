@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_9_width_5_height_3_mm_depth
+index: 1
+role: plate
+name: Right-angle L plate 9 x 5, 90 degrees, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1pjj9u_1
+  bip: https://oom.lt/bip/cloth_license_giant_bleak_1
+  md5: https://oom.lt/md5/2bd025_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_9_width_5_height_3_mm_depth_1
+stl_sha256: 5826381ee2c30b64903321604e22f97c1f22dafb519cddcc17699937300b1191
+scad_sha256: 84f6a310d1dcc3fd6a04a119cfa32037f610b4f04fe94804e7df1ddf70816abf
+filament: 1
+quantity: 1
+png_sha256: ba0ff1138e95a5c31455b38f808f17e2d3f284b7c24f3d3016d0cee58323972f

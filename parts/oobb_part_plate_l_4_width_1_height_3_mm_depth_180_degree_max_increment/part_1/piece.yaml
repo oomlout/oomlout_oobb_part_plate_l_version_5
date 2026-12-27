@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_4_width_1_height_3_mm_depth_180_degree_max_increment
+index: 1
+role: plate
+name: Indexed angle base 4 positions, 180 degree sweep, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4qbfhu_1
+  bip: https://oom.lt/bip/junk_actual_kind_limit_1
+  md5: https://oom.lt/md5/79405d_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_4_width_1_height_3_mm_depth_180_degree_max_increment_1
+stl_sha256: c4bd90b5f475b61a7ad80d2f3b6347283f0e59c922e15b43519f56029d7343fc
+scad_sha256: 25d8f32cc70cd558167d3c44624c1afcf5bc58546b8bc545ff9985d2ce452a26
+filament: 1
+quantity: 1
+png_sha256: 513d0e36b20728684c3ef781760130f66bbc73bdaadabde80d526e9137ebe5df

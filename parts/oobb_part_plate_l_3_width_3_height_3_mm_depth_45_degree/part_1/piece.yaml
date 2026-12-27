@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_3_width_3_height_3_mm_depth_45_degree
+index: 1
+role: plate
+name: Flat angled plate 3 x 3, 45 degrees, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1o7cte_1
+  bip: https://oom.lt/bip/client_tiger_horse_habit_1
+  md5: https://oom.lt/md5/2adc3d_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_3_width_3_height_3_mm_depth_45_degree_1
+stl_sha256: bca5c356d078d83a32620cd5eec4e9c5831103c5987904d45d45fd920217ce09
+scad_sha256: 1cbf02b009e3810f0aae9447279ad6a195aca8d57a33ac81d41130ec1e0d4a00
+filament: 1
+quantity: 1
+png_sha256: 716696f70724544d42dd43285c97ea10a4892954fe1e69989067d98189072224

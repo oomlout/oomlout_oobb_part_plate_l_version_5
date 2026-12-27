@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_8_width_1_height_3_mm_depth_90_degree_max_increment
+index: 1
+role: plate
+name: Indexed angle base 8 positions, 90 degree sweep, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/9idwss_1
+  bip: https://oom.lt/bip/victory_youth_deposit_summer_1
+  md5: https://oom.lt/md5/f3bfec_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_8_width_1_height_3_mm_depth_90_degree_max_increment_1
+stl_sha256: 7bd0bbe9a42d2eb1c0340ae9c6481eb9274d19384e853ef7beaaa312ae81cc27
+scad_sha256: e9dc118808db8c04a39f22fa24b8f618de61a9c5ef91fa34bc8999d76d9f0a9b
+filament: 1
+quantity: 1
+png_sha256: 75eea64c61160a51cc05a85c6aae19e8a025e6f61e2c39fa838c4de2653ccd17

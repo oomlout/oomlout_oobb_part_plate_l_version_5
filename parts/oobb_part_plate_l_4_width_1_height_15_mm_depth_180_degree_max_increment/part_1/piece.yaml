@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_4_width_1_height_15_mm_depth_180_degree_max_increment
+index: 1
+role: plate
+name: Indexed angle base 4 positions, 180 degree sweep, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4j5v1j_1
+  bip: https://oom.lt/bip/injury_drop_just_tell_1
+  md5: https://oom.lt/md5/74286d_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_4_width_1_height_15_mm_depth_180_degree_max_increment_1
+stl_sha256: 9c7ac4cfc70c8c4b514015b359ad13ae6f2cbf74b90b0b58deced548673440b0
+scad_sha256: 657f2e19e83ab20a8530c74a83c2f92c4d4c6c85449bff4f13977471790500a3
+filament: 1
+quantity: 1
+png_sha256: dcd36287fcfd8656955b95cd32cd548d3a4ecde3f9249c44c089d4ad7d24236a

@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_6_width_1_height_15_mm_depth_180_degree_max_increment",
+    "index": 1,
+    "role": "plate",
+    "name": "Indexed angle base 6 positions, 180 degree sweep, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/15inla_1",
+      "bip": "https://oom.lt/bip/budget_intact_inch_search_1",
+      "md5": "https://oom.lt/md5/1d8eb1_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_6_width_1_height_15_mm_depth_180_degree_max_increment_1"
+    },
+    "stl_sha256": "a23b349ff9bdae0040614f3c3ca76648a3ea8a025db883b48e69068c1b4ac2b2",
+    "scad_sha256": "b2ac327292d9ccb14e4f38fb137bf76ffee6145a002b842c976000c0fa674e21",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "ca07cbc0334db5a82462ff05ce2feeaa31a00d1db1e34f31631d317970e4372b"
+  }
+]

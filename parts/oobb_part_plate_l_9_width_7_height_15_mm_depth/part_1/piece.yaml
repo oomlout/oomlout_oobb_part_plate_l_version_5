@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_9_width_7_height_15_mm_depth
+index: 1
+role: plate
+name: Right-angle L plate 9 x 7, 90 degrees, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6cwq7l_1
+  bip: https://oom.lt/bip/pepper_rely_wonder_opera_1
+  md5: https://oom.lt/md5/a2f6af_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_9_width_7_height_15_mm_depth_1
+stl_sha256: d47f1e071fc682b199c8a388121dc1dde6348bd8ecb03d254dd5b5bb18ef3567
+scad_sha256: 29bafa14eb8c88f31b527d4486898acf5c38a819c8d12fdde96cc26759b6aa7d
+filament: 1
+quantity: 1
+png_sha256: f513cce1dc5957499e84a55c533c7e5f355fc2236b001017e2776b707901169b

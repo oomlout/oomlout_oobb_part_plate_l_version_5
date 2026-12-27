@@ -1,6 +1,4 @@
 
-import copy
-
 from oomp_populate_helper import build_oomp_id, write_extras
 
 
@@ -56,72 +54,11 @@ def apply_plate_details(option):
 
 
 def main(**kwargs):
-    options = []
-
-    # The two initial 15 mm versions are folded brackets.  Their 3 mm
-    # counterparts remain the established flat plate_l family.
-    for thickness in (3, 15):
-        for width in range(3, 11):
-            for height in range(3, width + 1):
-                option = {"width": width, "height": height, "thickness": thickness}
-                if thickness == 15 and (width, height) in ((3, 3), (5, 5)):
-                    option["part_name"] = "plate_bracket_l"
-                    option["bracket_style"] = "upright"
-                options.append(option)
-        #add equal numbered ones 12 to 15
-        for side in range(12, 16):
-            option = {"width": side, "height": side, "thickness": thickness}
-            if thickness == 15:
-                option["part_name"] = "plate_bracket_l"
-                option["bracket_style"] = "upright"
-            options.append(option)
-
-    # The flat family stays plate_l.  Only the folded 15 mm family is named
-    # plate_bracket_l.
-    for width, height in ((3, 3), (5, 5)):
-        for thickness in (3, 15):
-            bracket_style = "upright" if thickness == 15 else "flat"
-            for angle in (30, 45, 60, 120, 135, 150):
-                options.append(
-                    {
-                        "width": width,
-                        "height": height,
-                        "thickness": thickness,
-                        "part_name": "plate_bracket_l" if thickness == 15 else "plate_l",
-                        "bracket_style": bracket_style,
-                        "angle": angle,
-                    }
-                )
-
-    # Adjustable-angle bases: a 1-unit wide strip with a pivot hub and an
-    # arc, so a standard plate can be bolted on at a chosen angle.  The
-    # locking radius sits further out on the longer strips; the 3 length
-    # locks through its m3 holes at 22.5.
-    for length in range(3, 11):
-        arc_radius = 22.5 if length == 3 else 37.5
-        for thickness in (3, 15):
-            for angle_max in (90, 180):
-                for arc_style in ("increment", "full_arc"):
-                    options.append(
-                        {
-                            "width": length,
-                            "height": 1,
-                            "thickness": thickness,
-                            "angle_max": angle_max,
-                            "arc_style": arc_style,
-                            "arc_radius": arc_radius,
-                        }
-                    )
-
-    for option in options:
-        apply_plate_details(option)
-
-    extras = [copy.deepcopy(option) for option in options]
-
+    from working_populate import definitions
     import working_oomp_populate_extra_detail
-
-    working_oomp_populate_extra_detail.main(extras=extras)
-    write_extras(extras)
+    options = definitions(**kwargs)
+    working_oomp_populate_extra_detail.main(extras=options)
+    write_extras(options)
 
 
 if __name__ == "__main__":

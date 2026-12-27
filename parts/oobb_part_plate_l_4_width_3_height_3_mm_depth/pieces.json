@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_4_width_3_height_3_mm_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "Right-angle L plate 4 x 3, 90 degrees, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/4wgs2e_1",
+      "bip": "https://oom.lt/bip/laundry_always_please_race_1",
+      "md5": "https://oom.lt/md5/7da0f2_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_4_width_3_height_3_mm_depth_1"
+    },
+    "stl_sha256": "4cf8d50210935dd6d2550597e6660fcd4bd49b53c4780ef69faf82bdef2f06d7",
+    "scad_sha256": "dc11e99f1b2091bf238b53e4c57432ea6f5fc4f88de39e39b36d32f24159fed4",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "68ef711495791c41026dda6a22f6835b1cd0bf2ddd4177820a98e500919cea83"
+  }
+]

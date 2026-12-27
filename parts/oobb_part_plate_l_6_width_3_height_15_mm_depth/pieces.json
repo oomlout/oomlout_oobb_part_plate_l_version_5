@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_6_width_3_height_15_mm_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "Right-angle L plate 6 x 3, 90 degrees, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8sppgx_1",
+      "bip": "https://oom.lt/bip/thumb_since_bubble_victory_1",
+      "md5": "https://oom.lt/md5/e17924_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_6_width_3_height_15_mm_depth_1"
+    },
+    "stl_sha256": "265d9b61a1d0a1fae3d89b7cadb5d78840b4fa7829f14ecf74fae99b698319f6",
+    "scad_sha256": "1c409ac75222ddde13eabe4fbcc454551a4c380c10f13df1114799cb5241bb20",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "23063e5766bfbd8bc1b710f296b9abb631caa485fff76d4b695dac01f2644333"
+  }
+]

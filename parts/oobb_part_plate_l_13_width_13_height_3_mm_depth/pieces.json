@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_13_width_13_height_3_mm_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "Right-angle L plate 13 x 13, 90 degrees, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/60vtzl_1",
+      "bip": "https://oom.lt/bip/omit_decrease_supreme_brisk_1",
+      "md5": "https://oom.lt/md5/9a6727_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_13_width_13_height_3_mm_depth_1"
+    },
+    "stl_sha256": "013389415b791d4347e7a5d5c7c19bcb2ffb3b0817d1d25592ba77485096d846",
+    "scad_sha256": "8aae23b8fb15cae2009da5d8a031314a10cbce24144f130a624871d7368c5a0d",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "3effa5a7c2eb417838a1abf1bbc5b62707bb7d9dad31647f40f2b4602927eeb1"
+  }
+]

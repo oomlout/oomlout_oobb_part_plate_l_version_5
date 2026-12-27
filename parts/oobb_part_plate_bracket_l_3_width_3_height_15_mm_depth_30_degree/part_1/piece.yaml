@@ -1,0 +1,16 @@
+parent: oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_30_degree
+index: 1
+role: plate
+name: Upright bracket 3 x 3, 30 degrees, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7v6a5r_1
+  bip: https://oom.lt/bip/sister_settle_kingdom_verb_1
+  md5: https://oom.lt/md5/c9988d_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_30_degree_1
+stl_sha256: b0d4cd5987eedd15b68909c040757805f7844b9a08fb7b85469dd55fcbe1f68f
+scad_sha256: d73546f39ab44fac7b0c889d8eaf1143cad2822626e9f9752d8d440ba3bc98b4
+filament: 1
+quantity: 1
+png_sha256: f6c3ebbe02375c7031272af941aa68be1b0985c342e0c94a6345982f072122b1

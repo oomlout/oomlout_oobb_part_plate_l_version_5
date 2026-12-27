@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_10_width_5_height_15_mm_depth
+index: 1
+role: plate
+name: Right-angle L plate 10 x 5, 90 degrees, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/70531g_1
+  bip: https://oom.lt/bip/receive_album_expire_spice_1
+  md5: https://oom.lt/md5/b380bd_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_10_width_5_height_15_mm_depth_1
+stl_sha256: 0fa0676e528e7a70ea62dd67ddc0390d6c94cb285e31b401b4ab791640b8ae94
+scad_sha256: 1f390c537cfc35a19fa7ceebe709e6ea03904299dd12131ef5ade8be9e974956
+filament: 1
+quantity: 1
+png_sha256: 43177722868d14ffb94572eb1d4535ca3c097349eb303da48c900bb4017c4b25

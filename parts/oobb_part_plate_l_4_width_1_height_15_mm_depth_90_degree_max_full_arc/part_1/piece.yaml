@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_4_width_1_height_15_mm_depth_90_degree_max_full_arc
+index: 1
+role: plate
+name: Slotted angle base 4 positions, 90 degree sweep, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6rpnfy_1
+  bip: https://oom.lt/bip/pulse_age_unable_reject_1
+  md5: https://oom.lt/md5/ad809b_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_4_width_1_height_15_mm_depth_90_degree_max_full_arc_1
+stl_sha256: 7545e87bd815f566c7ee8bf59ae3ae4bb18318670f263e329bdaf86a7f57ce8e
+scad_sha256: f4e2298afcdd0cd35360b8092fbd35c13b6bad889d0e2ba3c5a02740feeab54c
+filament: 1
+quantity: 1
+png_sha256: 486ebe892a5d74b909c7b6e532adf82faece9b3d6b61a8d17bcfd7e1757caacc

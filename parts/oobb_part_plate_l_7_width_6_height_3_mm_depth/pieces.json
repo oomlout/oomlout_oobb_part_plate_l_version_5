@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_7_width_6_height_3_mm_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "Right-angle L plate 7 x 6, 90 degrees, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2lksqb_1",
+      "bip": "https://oom.lt/bip/dream_violin_saddle_dynamic_1",
+      "md5": "https://oom.lt/md5/429e8a_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_7_width_6_height_3_mm_depth_1"
+    },
+    "stl_sha256": "960a42374f90c053dd39bf08ef26aa9cd04cde9aa2773088fe3127e37f8a9ff4",
+    "scad_sha256": "6bc36a7c2fe00c94e0e821cbad47e50a3b934355e4cfc5b657499edcadfe8ecd",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "009b85c649f3017bb12df48b11f4283d867e92c9bfd2a33be8f236a558f83bba"
+  }
+]

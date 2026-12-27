@@ -1,0 +1,34 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: plate_l
+taxonomy_4: 6_width
+taxonomy_5: 1_height
+taxonomy_6: 3_mm_depth
+taxonomy_7: 90_degree_max
+taxonomy_8: full_arc
+part_name: plate_l
+width: 6
+height: 1
+thickness: 3
+arc_radius: 37.5
+arc_style: full_arc
+angle_max: 90
+units:
+  width: OOBB
+  height: OOBB
+  thickness: mm
+  angle: degrees
+  radius: mm
+printed_pieces:
+- index: 1
+  role: plate
+  quantity: 1
+  slot: 1
+  plate: 1
+  source: 3dpr
+fabrication:
+  family: full_arc
+  cut_stock: false
+  assembly: false
+  evidence: Published OpenSCAD and STL from 0d5a1a87
+  open_checks: Check the printed mounting holes and mating parts before use.

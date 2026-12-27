@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_3_width_1_height_3_mm_depth_180_degree_max_increment
+index: 1
+role: plate
+name: Indexed angle base 3 positions, 180 degree sweep, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4uwl4w_1
+  bip: https://oom.lt/bip/lady_cat_comfort_goddess_1
+  md5: https://oom.lt/md5/7c8478_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_3_width_1_height_3_mm_depth_180_degree_max_increment_1
+stl_sha256: 515f32ceb40727379d5a57c951ab85b74040e8e14f3732104a6f8a030e69553c
+scad_sha256: 0967d57214e5bbdc5807956324c92686eb360e617f88bd61f41d2a653911f805
+filament: 1
+quantity: 1
+png_sha256: 8732adeb2710c09e0dcbff640ab03a52d696964d310af91ca74205d009c5a5be

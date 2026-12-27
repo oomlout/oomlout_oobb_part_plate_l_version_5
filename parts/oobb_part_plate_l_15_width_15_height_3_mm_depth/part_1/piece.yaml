@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_15_width_15_height_3_mm_depth
+index: 1
+role: plate
+name: Right-angle L plate 15 x 15, 90 degrees, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7c3l8g_1
+  bip: https://oom.lt/bip/rose_cannon_defy_measure_1
+  md5: https://oom.lt/md5/bc042c_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_15_width_15_height_3_mm_depth_1
+stl_sha256: 38de90f29695167523fb47fd7cf275dc10683c8c0e5ba37d679897f133f4463f
+scad_sha256: db1ddf73d6723d36763a8fa6e5a5aeaeccab04110e36e066af5b0795221e417a
+filament: 1
+quantity: 1
+png_sha256: 24fd3c7d86e16e58eea339a0bffd1477035f9dec421361d755e830aba48de2e3

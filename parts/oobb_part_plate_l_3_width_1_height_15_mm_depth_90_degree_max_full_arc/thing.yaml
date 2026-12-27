@@ -14,6 +14,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: sleepnobledolphin
 bip_39_3_word_space: sleep noble dolphin
 bip_39_3_word_underscore: sleep_noble_dolphin
+bip_39_4_word_array:
+- sleep
+- noble
+- dolphin
+- region
+bip_39_4_word_no_space: sleepnobledolphinregion
+bip_39_4_word_space: sleep noble dolphin region
+bip_39_4_word_underscore: sleep_noble_dolphin_region
 bip_39_full_array:
 - sleep
 - noble
@@ -36,6 +44,12 @@ color: ''
 description_extra: ''
 description_main: 3_width_1_height_15_mm_depth_90_degree_max_full_arc
 directory: parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published OpenSCAD and STL from 0d5a1a87
+  family: full_arc
+  open_checks: Check the printed mounting holes and mating parts before use.
 height: 1
 id: oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
 id_no_class: part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
@@ -47,7 +61,6 @@ kwargs:
   arc_radius: 22.5
   arc_style: full_arc
   depth: 15
-  filter: ''
   generate_stl: false
   height: 1
   modes:
@@ -61,11 +74,11 @@ kwargs:
   overwrite: true
   thickness: 15
   typ: fast
-  type: default_plate_l
+  type: oomlout_oobb_part_plate_l_version_5_plate_l
   width: 3
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
 manufacturer: ''
 md5: cb32b5035a4aec171c77893ebbade720
 md5_10: cb32b5035a
@@ -73,10 +86,11 @@ md5_10_upper: CB32B5035A
 md5_5: cb32b
 md5_5_upper: CB32B
 md5_6: cb32b5
-md5_6_alpha: 7xfat
-md5_6_alpha_upper: 7XFAT
+md5_6_alpha: 7xfatg
+md5_6_alpha_legacy: 7xfat
+md5_6_alpha_upper: 7XFATG
 md5_6_upper: CB32B5
-name: plate_l
+name: Oobb Part Plate L 3 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc
 name_no_class: Part Plate L 3 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc
 name_no_size: 3 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc
 name_no_type: Plate L 3 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc
@@ -90,10 +104,19 @@ oobb_details:
   depth: 15
   height: 1
   oobb_name: plate_l
+  printed_pieces:
+  - index: 1
+    name: Slotted angle base 3 positions, 90 degree sweep, 15 mm
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   thickness: 15
   width: 3
 oobb_name: plate_l
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -107,6 +130,12 @@ oomlout_ai_roboclick_1:
       description_extra: ''
       description_main: 3_width_1_height_15_mm_depth_90_degree_max_full_arc
       directory: parts\oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
+      fabrication:
+        assembly: false
+        cut_stock: false
+        evidence: Published OpenSCAD and STL from 0d5a1a87
+        family: full_arc
+        open_checks: Check the printed mounting holes and mating parts before use.
       height: 1
       manufacturer: ''
       name: oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
@@ -123,8 +152,17 @@ oomlout_ai_roboclick_1:
         depth: 15
         height: 1
         oobb_name: plate_l
+        printed_pieces:
+        - index: 1
+          name: Slotted angle base 3 positions, 90 degree sweep, 15 mm
+          plate: 1
+          quantity: 1
+          role: plate
+          slot: 1
+          source: 3dpr
         thickness: 15
         width: 3
+      part_name: plate_l
       part_number: ''
       size: plate_l
       taxonomy_1: oobb
@@ -144,6 +182,12 @@ oomlout_ai_roboclick_1:
       taxonomy_9: ''
       thickness: 15
       type: part
+      units:
+        angle: degrees
+        height: OOBB
+        radius: mm
+        thickness: mm
+        width: OOBB
       url_chat: ''
       width: 3
     dict_data_files: {}
@@ -154,8 +198,9 @@ oomlout_ai_roboclick_1:
   file_test: label_oomp.pdf
   retries_until_complete: 0
 oomp_key: oomp_oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
+part_name: plate_l
 part_number: ''
-project_name: C:\gh\oomlout_oobb_part_plate_l_version_5
+project_name: oomlout_oobb_part_plate_l_version_5
 size: plate_l
 taxonomy_1: oobb
 taxonomy_10: ''
@@ -302,6 +347,14 @@ thing:
   bip_39_3_word_no_space: sleepnobledolphin
   bip_39_3_word_space: sleep noble dolphin
   bip_39_3_word_underscore: sleep_noble_dolphin
+  bip_39_4_word_array:
+  - sleep
+  - noble
+  - dolphin
+  - region
+  bip_39_4_word_no_space: sleepnobledolphinregion
+  bip_39_4_word_space: sleep noble dolphin region
+  bip_39_4_word_underscore: sleep_noble_dolphin_region
   bip_39_full_array:
   - sleep
   - noble
@@ -2991,10 +3044,16 @@ thing:
   - oobb_hole_shape_negative_type_m3_radius_name_15_depth_6.806577_21.445757_0_pos_0_0_0_rot
   - oobb_hole_shape_negative_type_m3_radius_name_15_depth_5.823429_21.733331_0_pos_0_0_0_rot
   depth: 15
-  description: default plate l 3x1x15
+  description: oomlout oobb part plate l version 5 plate l 3x1x15
   description_extra: ''
   description_main: 3_width_1_height_15_mm_depth_90_degree_max_full_arc
   directory: parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
+  fabrication:
+    assembly: false
+    cut_stock: false
+    evidence: Published OpenSCAD and STL from 0d5a1a87
+    family: full_arc
+    open_checks: Check the printed mounting holes and mating parts before use.
   height: 1
   height_mm: 14
   id: oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
@@ -3021,11 +3080,11 @@ thing:
     save_type: none
     thickness: 15
     typ: fast
-    type: default_plate_l
+    type: oomlout_oobb_part_plate_l_version_5_plate_l
     width: 3
-  link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
-  link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
-  link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
+  link_github: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
+  link_main: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
+  link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
   manufacturer: ''
   md5: cb32b5035a4aec171c77893ebbade720
   md5_10: cb32b5035a
@@ -3033,17 +3092,19 @@ thing:
   md5_5: cb32b
   md5_5_upper: CB32B
   md5_6: cb32b5
-  md5_6_alpha: 7xfat
-  md5_6_alpha_upper: 7XFAT
+  md5_6_alpha: 7xfatg
+  md5_6_alpha_legacy: 7xfat
+  md5_6_alpha_upper: 7XFATG
   md5_6_upper: CB32B5
-  name: plate_l
+  name: Oobb Part Plate L 3 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc
   name_no_class: Part Plate L 3 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc
   name_no_size: 3 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc
   name_no_type: Plate L 3 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc
   name_proper: Oobb Part Plate L 3 Width 1 Height 15 Mm Depth 90 Degree Max Full Arc
-  name_short: Default Plate L 3x1x15 15 Depth
+  name_short: Oomlout Plate L Version 5 Plate L
   name_space: oobb part plate l 3 width 1 height 15 mm depth 90 degree max full arc
-  name_text: Oobb Part Default Plate L 3 Width 1 Height 15 mm Depth 15 Depth
+  name_text: Oobb Part Oomlout Oobb Part Plate L Version 5 Plate L 3 Width 1 Height
+    15 mm Depth 15 Depth
   name_upper: OOBB PART PLATE L 3 WIDTH 1 HEIGHT 15 MM DEPTH 90 DEGREE MAX FULL ARC
   oobb_details:
     angle_max: 90
@@ -3052,10 +3113,19 @@ thing:
     depth: 15
     height: 1
     oobb_name: plate_l
+    printed_pieces:
+    - index: 1
+      name: Slotted angle base 3 positions, 90 degree sweep, 15 mm
+      plate: 1
+      quantity: 1
+      role: plate
+      slot: 1
+      source: 3dpr
     thickness: 15
     width: 3
   oobb_name: plate_l
   oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
     actions:
     - command: text_jinja_template
       convert_to_pdf: false
@@ -3069,6 +3139,12 @@ thing:
         description_extra: ''
         description_main: 3_width_1_height_15_mm_depth_90_degree_max_full_arc
         directory: parts\oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
+        fabrication:
+          assembly: false
+          cut_stock: false
+          evidence: Published OpenSCAD and STL from 0d5a1a87
+          family: full_arc
+          open_checks: Check the printed mounting holes and mating parts before use.
         height: 1
         manufacturer: ''
         name: oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
@@ -3085,8 +3161,17 @@ thing:
           depth: 15
           height: 1
           oobb_name: plate_l
+          printed_pieces:
+          - index: 1
+            name: Slotted angle base 3 positions, 90 degree sweep, 15 mm
+            plate: 1
+            quantity: 1
+            role: plate
+            slot: 1
+            source: 3dpr
           thickness: 15
           width: 3
+        part_name: plate_l
         part_number: ''
         size: plate_l
         taxonomy_1: oobb
@@ -3106,6 +3191,12 @@ thing:
         taxonomy_9: ''
         thickness: 15
         type: part
+        units:
+          angle: degrees
+          height: OOBB
+          radius: mm
+          thickness: mm
+          width: OOBB
         url_chat: ''
         width: 3
       dict_data_files: {}
@@ -3116,7 +3207,9 @@ thing:
     file_test: label_oomp.pdf
     retries_until_complete: 0
   oomp_key: oomp_oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc
+  part_name: plate_l
   part_number: ''
+  project_name: oomlout_oobb_part_plate_l_version_5
   short_name: ''
   size: plate_l
   taxonomy_1: oobb
@@ -3249,9 +3342,21 @@ thing:
   thickness: 15
   thickness_mm: 15
   type: part
+  units:
+    angle: degrees
+    height: OOBB
+    radius: mm
+    thickness: mm
+    width: OOBB
   url_chat: ''
   width: 3
   width_mm: 44
 type: part
+units:
+  angle: degrees
+  height: OOBB
+  radius: mm
+  thickness: mm
+  width: OOBB
 url_chat: ''
 width: 3

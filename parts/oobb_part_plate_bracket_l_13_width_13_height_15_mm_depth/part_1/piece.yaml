@@ -1,0 +1,16 @@
+parent: oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth
+index: 1
+role: plate
+name: Upright bracket 13 x 13, 90 degrees, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1fuuuy_1
+  bip: https://oom.lt/bip/ceiling_fish_ritual_armor_1
+  md5: https://oom.lt/md5/24eaf6_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_bracket_l_13_width_13_height_15_mm_depth_1
+stl_sha256: c378f9c00854c171ba717bbb985fb60f5bf1d2a0832f97b28c6cdd24d7801ba0
+scad_sha256: 034a6177f4af14c03b6d06e158001804a0da797720b202791ab871462a7d8ef3
+filament: 1
+quantity: 1
+png_sha256: 295d96e8da9d65b8c5b3e12484912ab062077e91d0a6e44e2cd0d2109a12121b

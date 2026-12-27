@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_3_width_1_height_15_mm_depth_180_degree_max_increment",
+    "index": 1,
+    "role": "plate",
+    "name": "Indexed angle base 3 positions, 180 degree sweep, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7gtnpo_1",
+      "bip": "https://oom.lt/bip/satoshi_ankle_excite_piano_1",
+      "md5": "https://oom.lt/md5/bf6125_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_3_width_1_height_15_mm_depth_180_degree_max_increment_1"
+    },
+    "stl_sha256": "69784dceb7cf8682322f68bf59cc2e331615a72824e90780a52474e714ba1370",
+    "scad_sha256": "1dd20e558d55999023d65a742409b059bc191ecf9bb722acfcb192280801c6d1",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "7fc4cb19fe39ff7887cad2a4dfcde1c55792bea7606a87c896475835f5df01cf"
+  }
+]

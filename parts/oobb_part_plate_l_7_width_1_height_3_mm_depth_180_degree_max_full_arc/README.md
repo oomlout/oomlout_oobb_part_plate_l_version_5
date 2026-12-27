@@ -1,11 +1,11 @@
 <!-- oobb-presentation:start -->
-# Oobb Part Plate L 7 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc
+# Slotted angle base 7 positions, 180 degree sweep, 3 mm
 
 AI-generated images and instructions. Errors possible.
 
 ## Summary
 
-Parametric OOBB L plates, upright brackets and angle variants for modular mounting.
+The slot runs continuously from 15° to 165°. The M6 pivot is at the centre of the sweep. The M3 locking position is 37.5 mm from the pivot. A mating arm and fasteners are separate.
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
@@ -49,6 +49,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: nomineedestroymagic
 bip_39_3_word_space: nominee destroy magic
 bip_39_3_word_underscore: nominee_destroy_magic
+bip_39_4_word_array:
+- nominee
+- destroy
+- magic
+- refuse
+bip_39_4_word_no_space: nomineedestroymagicrefuse
+bip_39_4_word_space: nominee destroy magic refuse
+bip_39_4_word_underscore: nominee_destroy_magic_refuse
 bip_39_full_array:
 - nominee
 - destroy
@@ -71,6 +79,12 @@ color: ''
 description_extra: ''
 description_main: 7_width_1_height_3_mm_depth_180_degree_max_full_arc
 directory: parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_full_arc
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published OpenSCAD and STL from 0d5a1a87
+  family: full_arc
+  open_checks: Check the printed mounting holes and mating parts before use.
 height: 1
 id: oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_full_arc
 id_no_class: part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_full_arc
@@ -82,7 +96,6 @@ kwargs:
   arc_radius: 37.5
   arc_style: full_arc
   depth: 3
-  filter: ''
   generate_stl: false
   height: 1
   modes:
@@ -96,11 +109,11 @@ kwargs:
   overwrite: true
   thickness: 3
   typ: fast
-  type: default_plate_l
+  type: oomlout_oobb_part_plate_l_version_5_plate_l
   width: 7
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_full_arc
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_full_arc
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_full_arc
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_full_arc
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_full_arc
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_full_arc
 manufacturer: ''
 md5: 95e786175a3ec76ec3abdcd3d93b6394
 md5_10: 95e786175a
@@ -108,10 +121,11 @@ md5_10_upper: 95E786175A
 md5_5: 95e78
 md5_5_upper: 95E78
 md5_6: 95e786
-md5_6_alpha: 5ukcm
-md5_6_alpha_upper: 5UKCM
+md5_6_alpha: 5ukcms
+md5_6_alpha_legacy: 5ukcm
+md5_6_alpha_upper: 5UKCMS
 md5_6_upper: 95E786
-name: plate_l
+name: Oobb Part Plate L 7 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc
 name_no_class: Part Plate L 7 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc
 name_no_size: 7 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc
 name_no_type: Plate L 7 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc
@@ -125,10 +139,19 @@ oobb_details:
   depth: 3
   height: 1
   oobb_name: plate_l
+  printed_pieces:
+  - index: 1
+    name: Slotted angle base 7 positions, 180 degree sweep, 3 mm
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   thickness: 3
   width: 7
 oobb_name: plate_l
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -142,6 +165,12 @@ oomlout_ai_roboclick_1:
       description_extra: ''
       description_main: 7_width_1_height_3_mm_depth_180_degree_max_full_arc
       directory: parts\oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_full_arc
+      fabrication:
+        assembly: false
+        cut_stock: false
+        evidence: Published OpenSCAD and STL from 0d5a1a87
+        family: full_arc
+        open_checks: Check the printed mounting holes and mating parts before use.
       height: 1
       manufacturer: ''
       name: oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_full_arc
@@ -158,8 +187,17 @@ oomlout_ai_roboclick_1:
         depth: 3
         height: 1
         oobb_name: plate_l
+        printed_pieces:
+        - index: 1
+          name: Slotted angle base 7 positions, 180 degree sweep, 3 mm
+          plate: 1
+          quantity: 1
+          role: plate
+          slot: 1
+          source: 3dpr
         thickness: 3
         width: 7
+      part_name: plate_l
       part_number: ''
       size: plate_l
       taxonomy_1: oobb
@@ -179,6 +217,12 @@ oomlout_ai_roboclick_1:
       taxonomy_9: ''
       thickness: 3
       type: part
+      units:
+        angle: degrees
+        height: OOBB
+        radius: mm
+        thickness: mm
+        width: OOBB
       url_chat: ''
       width: 7
     dict_data_files: {}
@@ -189,8 +233,9 @@ oomlout_ai_roboclick_1:
   file_test: label_oomp.pdf
   retries_until_complete: 0
 oomp_key: oomp_oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_full_arc
+part_name: plate_l
 part_number: ''
-project_name: C:\gh\oomlout_oobb_part_plate_l_version_5
+project_name: oomlout_oobb_part_plate_l_version_5
 size: plate_l
 taxonomy_1: oobb
 taxonomy_10: ''
@@ -321,6 +366,12 @@ taxonomy_8_upper_length_5: FULL_
 taxonomy_9: ''
 thickness: 3
 type: part
+units:
+  angle: degrees
+  height: OOBB
+  radius: mm
+  thickness: mm
+  width: OOBB
 url_chat: ''
 width: 7
 ```
@@ -329,23 +380,25 @@ width: 7
 
 ## Parts
 
-Choose the required bracket or angle variant. The preview shows the actual exported geometry; mounting hardware is application-specific.
+[<img src="part_1/3dpr.png" alt="Slotted angle base 7 positions, 180 degree sweep, 3 mm" width="180">](part_1/)
+
+[Slotted angle base 7 positions, 180 degree sweep, 3 mm](part_1/) · Plate 1 · Slot 1 · [Code 5ukcms_1](https://oom.lt/a/5ukcms_1)
+
+[Print STL](part_1/3dpr.stl) · [OpenSCAD](part_1/3dpr.scad) · [Editable dimensions](../../config/part_details/oobb_part_plate_l_7_width_1_height_3_mm_depth_180_degree_max_full_arc/working.yaml) · [Build notes](README_AI.md) · [Label](label_oomp.svg)
 
 <!-- oobb-print-projects:start -->
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
 
-**[working.3mf](working.3mf)**
+**[working.3mf](working.3mf)** · Plate 1 · Oobb Part Plate L 7 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc · 1 piece
 
-| Plate | Design | Pieces | Print notes |
-| --- | --- | --- | --- |
-| 1 | Oobb Part Plate L 7 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc | 1 | Print one copy flat; longer plates may be rotated on the bed. |
+Print one piece in the saved orientation.
 
 [Plate details (YAML)](plates.yaml)
 <!-- oobb-print-projects:end -->
 
 ## Assembly
 
-Use the part metadata to select the dimensions and angle. Prepare the print-adjusted mesh in your slicer and check the intended fit before mounting.
+This is one printed component. Check the mounting pattern against the mating piece before fastening. Physical fit remains untested.
 <!-- oobb-presentation:end -->

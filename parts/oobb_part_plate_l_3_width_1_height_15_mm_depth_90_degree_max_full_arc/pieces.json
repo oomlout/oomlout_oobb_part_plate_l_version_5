@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc",
+    "index": 1,
+    "role": "plate",
+    "name": "Slotted angle base 3 positions, 90 degree sweep, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7xfatg_1",
+      "bip": "https://oom.lt/bip/sleep_noble_dolphin_region_1",
+      "md5": "https://oom.lt/md5/cb32b5_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_full_arc_1"
+    },
+    "stl_sha256": "59ec64fca621f4c81993f37d22ef412e46b46a224605eef41dabb7b15eba496e",
+    "scad_sha256": "2f2cd32632e68cdde32688d8ee7e7d5c4c660bb30fd93bac272f9dc279ab01ba",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "ec013af3b3373be9afba2a1e9603f630e3dde059487e3b1ead569603e88d99b8"
+  }
+]

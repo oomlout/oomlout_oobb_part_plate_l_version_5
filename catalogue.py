@@ -1,6 +1,6 @@
 """Deterministic catalogue build, Markdown navigation and validation.
 
-Project geometry remains in working_scad.py. Current parts_source records are the
+Project geometry remains in working_scad.py. Validated config/part_details records are the
 authoritative catalogue; archives and legacy desktop automation are never scanned.
 """
 import argparse
@@ -103,11 +103,17 @@ def page(part, source, destination, cfg):
     lines += ['', '<details>', '<summary>Full part details: all working.yaml fields</summary>', '', fence+'yaml', metadata, fence, '', '</details>', '',
               '## Parts', '', ('Purchased hardware; no printable mesh is generated for this record.' if purchased else cfg['parts']), '',
               '## Assembly', '', ('Use the hardware specification above when sourcing this item.' if purchased else cfg['assembly']), '']
+    if part.get("fabrication"):
+        from working_readmes import piece_links, mounting, title
+        lines[0] = "# " + title(part)
+        lines[lines.index("## Summary")+2] = mounting(part)
+        lines[lines.index("## Parts")+2:lines.index("## Assembly")] = piece_links(source, part, destination, relative)
+        lines[lines.index("## Assembly")+2] = "This is one printed component. Check the mounting pattern against the mating piece before fastening. Physical fit remains untested."
     if (root/'PROJECT_GUIDE.md').exists():
         lines += [f'[Project guide and existing assembly notes]({relative(root / "PROJECT_GUIDE.md", destination)})', '']
     return '\n'.join(lines)
 
-def navigation(root=ROOT):
+def navigation(root=ROOT, part_filter=''):
     root = Path(root).resolve(); cfg = config(root); nav = root/'navigation_oobb'
     if nav.is_symlink() or (hasattr(nav,'is_junction') and nav.is_junction()):
         raise ValueError('Navigation must be an ordinary directory')
@@ -120,6 +126,16 @@ def navigation(root=ROOT):
                 raise ValueError('Review unexpected navigation file: '+str(p))
     leaves={}; dirs={Path('.')}; pages={}
     active=records(root)
+    modular = (root/"config/part_details").is_dir()
+    if modular:
+        from working_readmes import notes, picker
+        from working_printed_pieces import main as publish_pieces
+        defined = {p.parent.name for p in (root/"config/part_details").glob("*/working.yaml")}
+        present = {folder.name for folder, _ in active}
+        if present - defined or any(part_filter in key for key in defined - present):
+            raise ValueError("The active catalogue does not match the plate definitions")
+        publish_pieces(root=root, filter=part_filter)
+        notes(active, root)
     taxonomy_paths={part['id']:Path(*[segment(part[f'taxonomy_{i}']) for i in range(1,16) if part.get(f'taxonomy_{i}') not in (None,'','default')]) for _,part in active}
     prefix_ids={identity for identity,path in taxonomy_paths.items() if any(path != other and path in other.parents for other in taxonomy_paths.values())}
     for source, part in active:
@@ -163,6 +179,10 @@ def navigation(root=ROOT):
            '[Build and maintenance guide](CATALOGUE_BUILD.md)','',
            '## Parts','',cfg['parts'],'','## Assembly','',cfg['assembly'],'']
     if (root/'PROJECT_GUIDE.md').exists():lines+=['[Project guide and existing assembly notes](PROJECT_GUIDE.md)','']
+    if modular:
+        lines[2:2] = ["[Choose a design](#choose-a-design) · [Regeneration notes](README_AI.md)", ""]
+        index = lines.index("## Parts") + 2
+        lines[index:index+2] = picker(active, root)
     pages[dest]=generated(dest,'\n'.join(lines))
     # Compute and validate every page before replacing anything.
     for p,content in pages.items():
@@ -192,10 +212,10 @@ def navigation(root=ROOT):
         for p in sorted((x for x in nav.rglob('*') if x.is_dir()),key=lambda x:len(x.parts),reverse=True):
             if not any(p.iterdir()):p.rmdir()
     main_index = root / 'output/main/plates.yaml'
-    if main_index.is_file():
+    if main_index.is_file() or modular:
         sys.path.insert(0, str(ROOT / 'components/print_profiles'))
         from print_project_readmes import update_print_links
-        update_print_links(root, [*root.glob('parts/*/plates.yaml'), main_index])
+        update_print_links(root, [*root.glob('parts/*/plates.yaml')] + ([main_index] if main_index.exists() else []))
     return {'records':len(leaves),'navigation_files':sum(p.is_file() for p in nav.rglob('*'))}
 
 def sources(root=ROOT, part_filter=''):
@@ -230,13 +250,14 @@ def openscad():
     if not exe:raise FileNotFoundError('Set OPENSCAD_EXE or add OpenSCAD to PATH')
     return exe
 
-def build(part_filter='', workers=2, native=False, legacy_actions=False, populate=False):
+def build(part_filter='', workers=2, native=False, legacy_actions=False, populate=True, slice_profiles=False):
     root=ROOT
     os.chdir(root)
     if populate:
         import working_oomp_populate
         working_oomp_populate.main(filter=part_filter)
-    sync_sources(root,part_filter)
+    import working_oomp
+    working_oomp.main(filter=part_filter)
     import working_scad
     modes=config(root).get('modes',['3dpr'])
     working_scad.main(filter=part_filter,typ='fast',save_type='none',navigation=False,overwrite=True,modes=modes,oomp_run=False,generate_stl=False)
@@ -257,11 +278,8 @@ def build(part_filter='', workers=2, native=False, legacy_actions=False, populat
     def export(scad):
         output=scad.with_suffix('.stl');temporary=scad.with_name(scad.stem+'.building.stl')
         log=logs/(scad.parent.name+'_'+scad.stem+'.log')
-        with log.open('w',encoding='utf-8') as stream:
-            result=subprocess.run([exe,'--hardwarnings','--export-format','binstl','-o',str(temporary),str(scad)],stdout=stream,stderr=subprocess.STDOUT)
-        diagnostics=log.read_text(encoding='utf-8',errors='replace')
-        if result.returncode or 'ERROR:' in diagnostics or 'WARNING:' in diagnostics or not temporary.exists() or temporary.stat().st_size<84:
-            raise RuntimeError(f'OpenSCAD export failed: {scad}; see {log}')
+        import working_export
+        working_export.export(exe, scad, temporary, log)
         from render_parts import dimensions
         dimensions(temporary)
         os.replace(temporary,output)
@@ -273,8 +291,8 @@ def build(part_filter='', workers=2, native=False, legacy_actions=False, populat
     import render_parts
     render_parts.main(part_filter=part_filter,workers=min(workers,2))
     import working_3mf
-    working_3mf.main(filter=part_filter)
-    navigation(root)
+    working_3mf.main(filter=part_filter, slice_profiles=slice_profiles)
+    navigation(root, part_filter)
     return verify(root)
 
 def verify(root=ROOT):
@@ -321,13 +339,14 @@ def cli():
     parser.add_argument('--workers',type=int,default=2,choices=[1,2,3,4])
     parser.add_argument('--native',action='store_true')
     parser.add_argument('--legacy-actions',action='store_true')
-    parser.add_argument('--populate',action='store_true',help='Explicitly rerun the catalogue definition before building')
+    parser.add_argument('--populate', action='store_true', default=True, help='Populate the selected definitions (default)')
+    parser.add_argument('--slice', action='store_true', help='Test the generated projects with Bambu Studio')
     a=parser.parse_args()
-    if a.command=='build':build(a.filter,a.workers,a.native,a.legacy_actions,a.populate)
-    elif a.command=='docs':navigation()
+    if a.command=='build':build(a.filter,a.workers,a.native,a.legacy_actions,a.populate,a.slice)
+    elif a.command=='docs':navigation(part_filter=a.filter)
     elif a.command=='verify':verify()
     else:
         import render_parts
-        render_parts.main(part_filter=a.filter,workers=min(a.workers,2));navigation();verify()
+        render_parts.main(part_filter=a.filter,workers=min(a.workers,2));navigation(part_filter=a.filter);verify()
 
 if __name__=='__main__':cli()

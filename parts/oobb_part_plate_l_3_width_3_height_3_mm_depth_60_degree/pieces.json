@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_3_width_3_height_3_mm_depth_60_degree",
+    "index": 1,
+    "role": "plate",
+    "name": "Flat angled plate 3 x 3, 60 degrees, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/54i12z_1",
+      "bip": "https://oom.lt/bip/local_sketch_page_police_1",
+      "md5": "https://oom.lt/md5/835946_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_3_width_3_height_3_mm_depth_60_degree_1"
+    },
+    "stl_sha256": "9c9c0724fc0afe484d25eb7cae0e7c79ec4ee9ce13b1f8147da27c810c9c9012",
+    "scad_sha256": "ebd909527c30e35dd81eaecd2e8f5e50f315c802f3cae7e3f4c9f04d1fdb33c1",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "5266237ff967dd7ed338cad3f69128e82ea503b0020e26753c88a517c2e79360"
+  }
+]

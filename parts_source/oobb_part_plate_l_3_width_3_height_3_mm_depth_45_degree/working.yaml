@@ -4,6 +4,12 @@ classification: oobb
 color: ''
 description_extra: ''
 description_main: 3_width_3_height_3_mm_depth_45_degree
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published OpenSCAD and STL from 0d5a1a87
+  family: flat
+  open_checks: Check the printed mounting holes and mating parts before use.
 height: 3
 manufacturer: ''
 name: plate_l
@@ -13,6 +19,14 @@ oobb_details:
   depth: 3
   height: 3
   oobb_name: plate_l
+  printed_pieces:
+  - index: 1
+    name: Flat angled plate 3 x 3, 45 degrees, 3 mm
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   thickness: 3
   width: 3
 part_name: plate_l
@@ -35,4 +49,10 @@ taxonomy_8: ''
 taxonomy_9: ''
 thickness: 3
 type: part
+units:
+  angle: degrees
+  height: OOBB
+  radius: mm
+  thickness: mm
+  width: OOBB
 width: 3

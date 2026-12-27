@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_3_width_1_height_3_mm_depth_180_degree_max_full_arc
+index: 1
+role: plate
+name: Slotted angle base 3 positions, 180 degree sweep, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/18ahnv_1
+  bip: https://oom.lt/bip/buzz_dolphin_upset_cinnamon_1
+  md5: https://oom.lt/md5/1f881b_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_3_width_1_height_3_mm_depth_180_degree_max_full_arc_1
+stl_sha256: 116dc75bb36f5bbecced11af8d25a37a34f72de5eb66f1e4fee9679ba63b3795
+scad_sha256: 9e72d13f76d14cf7b668d226134fa1a9bed6ed892644c9e605a8ce71cc7e2f00
+filament: 1
+quantity: 1
+png_sha256: dc4e9d2439c9e04d5d27d35746490f29fbba84e6302631efc043ccc733982f1d

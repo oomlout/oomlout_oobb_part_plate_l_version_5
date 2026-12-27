@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree",
+    "index": 1,
+    "role": "plate",
+    "name": "Upright bracket 5 x 5, 30 degrees, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7llj9e_1",
+      "bip": "https://oom.lt/bip/security_demand_leave_quit_1",
+      "md5": "https://oom.lt/md5/c2c745_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_30_degree_1"
+    },
+    "stl_sha256": "b908ee7d7ef154f42bf4ad969bbb2888a21a6a4987ff376fc47aaa32278877ad",
+    "scad_sha256": "85c0bc5a07c3700b4b82e4ffe4de0301a40d48d85ebf28495d21f332aeb5f98e",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "b362af0234c793a2e9d44225075f8186a31e880295ecdf821163a792cae164d8"
+  }
+]

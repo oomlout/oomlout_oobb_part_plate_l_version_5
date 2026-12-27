@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_8_width_1_height_3_mm_depth_180_degree_max_full_arc",
+    "index": 1,
+    "role": "plate",
+    "name": "Slotted angle base 8 positions, 180 degree sweep, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7b972n_1",
+      "bip": "https://oom.lt/bip/rocket_fame_peace_slender_1",
+      "md5": "https://oom.lt/md5/bb6a4e_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_8_width_1_height_3_mm_depth_180_degree_max_full_arc_1"
+    },
+    "stl_sha256": "191020d16941e71ee445194cc57620f983ae853cda8e93c9d4819b980abd4d55",
+    "scad_sha256": "f46ef06e77b7075bd8bf64d0b5fdf81b91cd00d69056a6a7e99b055805fd1dfa",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "f70db2568cbda91aa4748c68b8365929a1d9c9cbcdefe148726fea3052501ec8"
+  }
+]

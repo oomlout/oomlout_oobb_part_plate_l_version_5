@@ -1,0 +1,16 @@
+parent: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree
+index: 1
+role: plate
+name: Upright bracket 5 x 5, 60 degrees, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/34n5pf_1
+  bip: https://oom.lt/bip/expand_measure_hat_divorce_1
+  md5: https://oom.lt/md5/50313d_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree_1
+stl_sha256: cf1e7a64772e9d6012a018ea98102323c2d27906610051565df1bf5e2e02bd3d
+scad_sha256: d995c48d853fdf775763c926b1fc64a31370a684bdc09bd1f6ff011852e3096e
+filament: 1
+quantity: 1
+png_sha256: fb5170b7a2f54b4a8ae00dbaede7be36ae0eac55f2ecad7ba6afc5c612fcb7cc

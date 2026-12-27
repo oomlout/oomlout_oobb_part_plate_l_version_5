@@ -12,6 +12,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: balancecliffemploy
 bip_39_3_word_space: balance cliff employ
 bip_39_3_word_underscore: balance_cliff_employ
+bip_39_4_word_array:
+- balance
+- cliff
+- employ
+- flight
+bip_39_4_word_no_space: balancecliffemployflight
+bip_39_4_word_space: balance cliff employ flight
+bip_39_4_word_underscore: balance_cliff_employ_flight
 bip_39_full_array:
 - balance
 - cliff
@@ -35,6 +43,12 @@ color: ''
 description_extra: ''
 description_main: 3_width_3_height_15_mm_depth_60_degree
 directory: parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published OpenSCAD and STL from 0d5a1a87
+  family: upright
+  open_checks: Check the printed mounting holes and mating parts before use.
 height: 3
 id: oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree
 id_no_class: part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree
@@ -45,7 +59,6 @@ kwargs:
   angle: 60
   bracket_style: upright
   depth: 15
-  filter: oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree
   generate_stl: false
   height: 3
   modes:
@@ -59,11 +72,11 @@ kwargs:
   overwrite: true
   thickness: 15
   typ: fast
-  type: C:\gh\oomlout_oobb_part_plate_l_version_5_plate_bracket_l
+  type: oomlout_oobb_part_plate_l_version_5_plate_bracket_l
   width: 3
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree
 manufacturer: ''
 md5: 11a55d23ac7c30598c5165241e3785ac
 md5_10: 11a55d23ac
@@ -71,10 +84,11 @@ md5_10_upper: 11A55D23AC
 md5_5: 11a55
 md5_5_upper: 11A55
 md5_6: 11a55d
-md5_6_alpha: osbh
-md5_6_alpha_upper: OSBH
+md5_6_alpha: osbhcx
+md5_6_alpha_legacy: osbh
+md5_6_alpha_upper: OSBHCX
 md5_6_upper: 11A55D
-name: plate_bracket_l
+name: Oobb Part Plate Bracket L 3 Width 3 Height 15 Mm Depth 60 Degree
 name_no_class: Part Plate Bracket L 3 Width 3 Height 15 Mm Depth 60 Degree
 name_no_size: 3 Width 3 Height 15 Mm Depth 60 Degree
 name_no_type: Plate Bracket L 3 Width 3 Height 15 Mm Depth 60 Degree
@@ -87,10 +101,19 @@ oobb_details:
   depth: 15
   height: 3
   oobb_name: plate_bracket_l
+  printed_pieces:
+  - index: 1
+    name: Upright bracket 3 x 3, 60 degrees, 15 mm
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   thickness: 15
   width: 3
 oobb_name: plate_bracket_l
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -103,6 +126,12 @@ oomlout_ai_roboclick_1:
       description_extra: ''
       description_main: 3_width_3_height_15_mm_depth_60_degree
       directory: parts\oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree
+      fabrication:
+        assembly: false
+        cut_stock: false
+        evidence: Published OpenSCAD and STL from 0d5a1a87
+        family: upright
+        open_checks: Check the printed mounting holes and mating parts before use.
       height: 3
       manufacturer: ''
       name: oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree
@@ -115,6 +144,14 @@ oomlout_ai_roboclick_1:
         depth: 15
         height: 3
         oobb_name: plate_bracket_l
+        printed_pieces:
+        - index: 1
+          name: Upright bracket 3 x 3, 60 degrees, 15 mm
+          plate: 1
+          quantity: 1
+          role: plate
+          slot: 1
+          source: 3dpr
         thickness: 15
         width: 3
       part_name: plate_bracket_l
@@ -137,6 +174,12 @@ oomlout_ai_roboclick_1:
       taxonomy_9: ''
       thickness: 15
       type: part
+      units:
+        angle: degrees
+        height: OOBB
+        radius: mm
+        thickness: mm
+        width: OOBB
       url_chat: ''
       width: 3
     dict_data_files: {}
@@ -149,7 +192,7 @@ oomlout_ai_roboclick_1:
 oomp_key: oomp_oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree
 part_name: plate_bracket_l
 part_number: ''
-project_name: C:\gh\oomlout_oobb_part_plate_l_version_5
+project_name: oomlout_oobb_part_plate_l_version_5
 size: plate_bracket_l
 taxonomy_1: oobb
 taxonomy_10: ''
@@ -266,5 +309,11 @@ taxonomy_8: ''
 taxonomy_9: ''
 thickness: 15
 type: part
+units:
+  angle: degrees
+  height: OOBB
+  radius: mm
+  thickness: mm
+  width: OOBB
 url_chat: ''
 width: 3

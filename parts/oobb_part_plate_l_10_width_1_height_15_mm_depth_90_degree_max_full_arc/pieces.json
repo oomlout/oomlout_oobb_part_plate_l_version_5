@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_10_width_1_height_15_mm_depth_90_degree_max_full_arc",
+    "index": 1,
+    "role": "plate",
+    "name": "Slotted angle base 10 positions, 90 degree sweep, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6y0a0g_1",
+      "bip": "https://oom.lt/bip/rapid_tent_away_october_1",
+      "md5": "https://oom.lt/md5/b1fbe8_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_10_width_1_height_15_mm_depth_90_degree_max_full_arc_1"
+    },
+    "stl_sha256": "aea1aec458c1d18ec7e56d17fe24fe8ef835a2d25a8abaa5be32114375547194",
+    "scad_sha256": "f08641f390d489e5bad14ee9832b9941fc0a7225c799ddeea9703d521deb4396",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "06b7b5beadcadd53232a525d13c53ff1cbb6ec659243ca8bc0a510064fe24721"
+  }
+]

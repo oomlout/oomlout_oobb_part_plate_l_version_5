@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_12_width_12_height_3_mm_depth
+index: 1
+role: plate
+name: Right-angle L plate 12 x 12, 90 degrees, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/2gs4ax_1
+  bip: https://oom.lt/bip/dish_people_rent_expect_1
+  md5: https://oom.lt/md5/3f345a_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_12_width_12_height_3_mm_depth_1
+stl_sha256: 41f114a15c11b47bef634601b0f22543dd6960ee5ce269b921e6f7acc39c5de2
+scad_sha256: 3e8431fbf79cde2f7ed8898d515a7f33a7e224b308a9e43fb926cbae4af66fd9
+filament: 1
+quantity: 1
+png_sha256: 37afc77b348c2f6ced97605b871c4a52308de54f28d3479b961480d38b722774

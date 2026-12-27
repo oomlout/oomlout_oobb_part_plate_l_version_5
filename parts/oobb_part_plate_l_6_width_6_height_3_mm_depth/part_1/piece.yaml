@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_6_width_6_height_3_mm_depth
+index: 1
+role: plate
+name: Right-angle L plate 6 x 6, 90 degrees, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/g0c3jz_1
+  bip: https://oom.lt/bip/arena_collect_turkey_run_1
+  md5: https://oom.lt/md5/0b65b3_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_6_width_6_height_3_mm_depth_1
+stl_sha256: 04084d3eae8f510e95e37cd71777b6a545ad97238576dd0671f5b5d695aa47a5
+scad_sha256: 1ef2e756aa9dc7707f01977f637376743848c08e1b3b1d5657f17cb0a5119cf5
+filament: 1
+quantity: 1
+png_sha256: 3f792bb7fe7de5476f25cd41dbfe8b5717cebf493eaab5c42025a8f36cb08e3a

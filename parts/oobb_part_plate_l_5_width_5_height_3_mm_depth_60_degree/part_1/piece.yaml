@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_5_width_5_height_3_mm_depth_60_degree
+index: 1
+role: plate
+name: Flat angled plate 5 x 5, 60 degrees, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/9gt0zz_1
+  bip: https://oom.lt/bip/allow_turkey_broom_want_1
+  md5: https://oom.lt/md5/06bd54_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_5_width_5_height_3_mm_depth_60_degree_1
+stl_sha256: bd60492085d30639d172470e6420217741d25b1a7da4b581b4a1b8b94d6ad41c
+scad_sha256: e23ae104ac2b4fb7aaa01381fb6699795eb17ee69a32be33bd0ecc3e4649a3fa
+filament: 1
+quantity: 1
+png_sha256: 11c38e2486a7f1d8535b386ffeaab2004f40e217328c40b60fa5bed3ad8b4a6f

@@ -12,7 +12,6 @@ import yaml
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "components/print_profiles"))
 from print_projects import publish_print_projects, slice_print_projects
-from print_project_readmes import update_print_links
 from project_summary import SummaryPlate, arrange, xy
 
 from catalogue import config, records
@@ -45,16 +44,14 @@ def main(**kwargs):
         source = folder / filename
         relative_source = source.relative_to(ROOT).as_posix()
         mesh = trimesh.load_mesh(source)
-        # Some OpenSCAD exports contain detached zero-area surface scraps.
-        # Preserve the one closed production solid and reject any other solid.
-        if not mesh.is_volume or mesh.body_count != 1:
-            components = mesh.split(only_watertight=False)
-            solids = [part for part in components if part.is_volume and abs(part.volume) > 1e-6]
-            nontrivial = [part for part in components if not part.is_volume and abs(part.volume) > 1e-6]
-            if len(solids) == 1 and not nontrivial:
-                mesh = solids[0]
+        spec, = record["oobb_details"]["printed_pieces"]
+        if spec["quantity"] != 1 or spec["plate"] != 1:
+            raise ValueError(f"Check plate inventory for {identity}")
         label = record.get("name_proper") or identity.replace("_", " ")
         pieces = [(label, mesh)]
+        note = "Print one piece in the saved orientation."
+        if record["fabrication"]["family"] == "upright":
+            note = "Keep the base on the bed and check support under the raised flange."
         try:
             if mesh.body_count != 1 or not mesh.is_volume:
                 raise ValueError("Production STL requires a closed, single-piece mesh")
@@ -65,6 +62,7 @@ def main(**kwargs):
                 rotated.apply_transform(trimesh.transformations.rotation_matrix(np.pi / 4, [0, 0, 1]))
                 arrange([(label, rotated)], *limits)
                 pieces = [(label, rotated)]
+                note = "Keep the saved 45 degree bed rotation for P1S clearance."
         except ValueError as error:
             if not allow_exclusions:
                 raise ValueError(f"{identity}: {error}") from error
@@ -74,8 +72,8 @@ def main(**kwargs):
             continue
         plates.append(SummaryPlate(
             part_id=identity, name=label, pieces=pieces,
-            source_stls=[relative_source],
-            notes="Print one copy flat; longer plates may be rotated on the bed.",
+            source_stls=[relative_source], filaments=[spec["slot"]],
+            notes=note,
         ))
     indexes = publish_print_projects(
         plates=plates, template=template,
@@ -84,7 +82,6 @@ def main(**kwargs):
     )
     if kwargs["slice_profiles"]:
         slice_print_projects(indexes)
-    update_print_links(ROOT, indexes)
     if allow_exclusions and not kwargs["filter"]:
         report = ROOT / "output/main/p1s_compatibility.yaml"
         report.write_text(yaml.safe_dump({"included": len(plates), "requires_review": excluded},
@@ -95,4 +92,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--filter", default="")
     parser.add_argument("--slice", action="store_true", dest="slice_profiles")
-    main(**vars(parser.parse_args()))
+    args = parser.parse_args()
+    main(**vars(args))
+    from catalogue import navigation
+    navigation(part_filter=args.filter)

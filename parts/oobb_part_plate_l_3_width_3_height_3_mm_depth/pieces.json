@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_3_width_3_height_3_mm_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "Right-angle L plate 3 x 3, 90 degrees, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/84b5tq_1",
+      "bip": "https://oom.lt/bip/alarm_direct_hole_unfair_1",
+      "md5": "https://oom.lt/md5/05c7d1_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_3_width_3_height_3_mm_depth_1"
+    },
+    "stl_sha256": "e35fe75411fb164667ae278e5a3289a7d2ea492b42591cc87d98769be2c16e0f",
+    "scad_sha256": "28fc2b96adf263a3a8c0969781b9c1b3f0d5859bb9ca69c238ff53a8c880f72f",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "f8c94c58b83a33ca6ead59e57cb498e1aa2a92ca4fe674b23fc57b5aabbd1367"
+  }
+]

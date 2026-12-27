@@ -1,0 +1,16 @@
+parent: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth
+index: 1
+role: plate
+name: Upright bracket 5 x 5, 90 degrees, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/2vgr7k_1
+  bip: https://oom.lt/bip/endless_duty_tunnel_test_1
+  md5: https://oom.lt/md5/49a893_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_1
+stl_sha256: e8573c5fc3265496414ba288a884ba3823f91df58d70205e6192a022c6aeffc7
+scad_sha256: 00e50108497512d86dcbc0248dfd2db594297d02bc88bce68306ed26c9435db3
+filament: 1
+quantity: 1
+png_sha256: e0fe893314f1e74d324efe9ffd2f980600a80ebf2abfbe9fc8b326fbe12434ea

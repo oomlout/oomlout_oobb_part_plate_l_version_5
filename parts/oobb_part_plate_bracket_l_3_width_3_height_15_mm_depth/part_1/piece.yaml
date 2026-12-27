@@ -1,0 +1,16 @@
+parent: oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth
+index: 1
+role: plate
+name: Upright bracket 3 x 3, 90 degrees, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4wv80s_1
+  bip: https://oom.lt/bip/law_explain_awake_half_1
+  md5: https://oom.lt/md5/7dea10_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_1
+stl_sha256: d676c0dbd4e6343b4789f92d35fa6ad24db7b18faf7893cfb671fc5f308b7d32
+scad_sha256: 5278e619e5a6d2224bcaf1a86140f30afceb6a8739e0d5a39e1b9425fca209e6
+filament: 1
+quantity: 1
+png_sha256: ab191a4e176c91227eecb9cd448be58c3bfa510928eb6fe40df60b29092a4abb

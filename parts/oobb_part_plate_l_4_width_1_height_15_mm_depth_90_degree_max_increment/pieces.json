@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_4_width_1_height_15_mm_depth_90_degree_max_increment",
+    "index": 1,
+    "role": "plate",
+    "name": "Indexed angle base 4 positions, 90 degree sweep, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2aghfq_1",
+      "bip": "https://oom.lt/bip/deny_panel_title_faith_1",
+      "md5": "https://oom.lt/md5/3ab3f3_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_4_width_1_height_15_mm_depth_90_degree_max_increment_1"
+    },
+    "stl_sha256": "01441c927e49961a60bf0f0f737fd0d7ee3043f3b07dba8a1339d61d56e62363",
+    "scad_sha256": "41f613da128dec5c24a6441734aa0ed20253073aaa30c920c7f1c3053ee118eb",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "47737a60c898e1857663be90088d3b36dde5bd7c61ec7980c1290a16aa48247c"
+  }
+]

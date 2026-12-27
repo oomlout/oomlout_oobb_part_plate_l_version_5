@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_5_width_4_height_3_mm_depth
+index: 1
+role: plate
+name: Right-angle L plate 5 x 4, 90 degrees, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4il7ub_1
+  bip: https://oom.lt/bip/inhale_young_picnic_until_1
+  md5: https://oom.lt/md5/73bfea_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_5_width_4_height_3_mm_depth_1
+stl_sha256: d54917e89d330218908f2a5869e23364b4d1b82ec43045cfd655a609bc523f67
+scad_sha256: 3a41d461bb4b01a81b954f756afb659fd4b9a219739336eb9c3b222941359c56
+filament: 1
+quantity: 1
+png_sha256: cc26a2cbcb1e55d523d19bcec9a28b02a803c80ea619fe0a40975c832f9a9309

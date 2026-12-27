@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_5_width_5_height_3_mm_depth_120_degree
+index: 1
+role: plate
+name: Flat angled plate 5 x 5, 120 degrees, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/67snrl_1
+  bip: https://oom.lt/bip/palm_note_slab_airport_1
+  md5: https://oom.lt/md5/9f52d7_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_5_width_5_height_3_mm_depth_120_degree_1
+stl_sha256: 3cd53d1ca2b33941153c4f124559f58e1fe82df4c6ce0a0f37fc570b6a6110c6
+scad_sha256: 8da7a490105f2cfe1988382f141dc57a482569d90e43cfccc3bada4ac5e9bad8
+filament: 1
+quantity: 1
+png_sha256: c81dd12469b8b9fc7e1aaaff2c7e28e116a9c683824b8698d7936100c7e38f77

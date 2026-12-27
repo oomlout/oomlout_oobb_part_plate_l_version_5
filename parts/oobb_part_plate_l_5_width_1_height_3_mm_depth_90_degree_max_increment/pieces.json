@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_5_width_1_height_3_mm_depth_90_degree_max_increment",
+    "index": 1,
+    "role": "plate",
+    "name": "Indexed angle base 5 positions, 90 degree sweep, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8h4qxf_1",
+      "bip": "https://oom.lt/bip/summer_spoil_lemon_exercise_1",
+      "md5": "https://oom.lt/md5/d93a49_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_5_width_1_height_3_mm_depth_90_degree_max_increment_1"
+    },
+    "stl_sha256": "41920317ce6b8341d45db21e306699bba7866728c07d08a6b095764ba2707762",
+    "scad_sha256": "857f30135d58f89fc5652f2641157313ebb06ea2edf715a1671b8fadef8e6ded",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "7b396b4d055bd13a656cea9031607e333c16de2fca52c155881b52b1aa62787a"
+  }
+]

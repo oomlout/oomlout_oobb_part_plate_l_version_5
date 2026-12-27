@@ -12,6 +12,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: donatecrunchwinter
 bip_39_3_word_space: donate crunch winter
 bip_39_3_word_underscore: donate_crunch_winter
+bip_39_4_word_array:
+- donate
+- crunch
+- winter
+- jar
+bip_39_4_word_no_space: donatecrunchwinterjar
+bip_39_4_word_space: donate crunch winter jar
+bip_39_4_word_underscore: donate_crunch_winter_jar
 bip_39_full_array:
 - donate
 - crunch
@@ -35,6 +43,12 @@ color: ''
 description_extra: ''
 description_main: 5_width_5_height_3_mm_depth_135_degree
 directory: parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_135_degree
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published OpenSCAD and STL from 0d5a1a87
+  family: flat
+  open_checks: Check the printed mounting holes and mating parts before use.
 height: 5
 id: oobb_part_plate_l_5_width_5_height_3_mm_depth_135_degree
 id_no_class: part_plate_l_5_width_5_height_3_mm_depth_135_degree
@@ -45,7 +59,6 @@ kwargs:
   angle: 135
   bracket_style: flat
   depth: 3
-  filter: ''
   generate_stl: false
   height: 5
   modes:
@@ -59,11 +72,11 @@ kwargs:
   overwrite: true
   thickness: 3
   typ: fast
-  type: default_plate_l
+  type: oomlout_oobb_part_plate_l_version_5_plate_l
   width: 5
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_135_degree
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_135_degree
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_135_degree
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_135_degree
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_135_degree
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_135_degree
 manufacturer: ''
 md5: 41069ff03ba398412eb9f0c9d9e7b7a7
 md5_10: 41069ff03b
@@ -71,10 +84,11 @@ md5_10_upper: 41069FF03B
 md5_5: '41069'
 md5_5_upper: '41069'
 md5_6: 41069f
-md5_6_alpha: 2jc7z
-md5_6_alpha_upper: 2JC7Z
+md5_6_alpha: 2jc7zx
+md5_6_alpha_legacy: 2jc7z
+md5_6_alpha_upper: 2JC7ZX
 md5_6_upper: 41069F
-name: plate_l
+name: Oobb Part Plate L 5 Width 5 Height 3 Mm Depth 135 Degree
 name_no_class: Part Plate L 5 Width 5 Height 3 Mm Depth 135 Degree
 name_no_size: 5 Width 5 Height 3 Mm Depth 135 Degree
 name_no_type: Plate L 5 Width 5 Height 3 Mm Depth 135 Degree
@@ -87,10 +101,19 @@ oobb_details:
   depth: 3
   height: 5
   oobb_name: plate_l
+  printed_pieces:
+  - index: 1
+    name: Flat angled plate 5 x 5, 135 degrees, 3 mm
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   thickness: 3
   width: 5
 oobb_name: plate_l
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -103,6 +126,12 @@ oomlout_ai_roboclick_1:
       description_extra: ''
       description_main: 5_width_5_height_3_mm_depth_135_degree
       directory: parts\oobb_part_plate_l_5_width_5_height_3_mm_depth_135_degree
+      fabrication:
+        assembly: false
+        cut_stock: false
+        evidence: Published OpenSCAD and STL from 0d5a1a87
+        family: flat
+        open_checks: Check the printed mounting holes and mating parts before use.
       height: 5
       manufacturer: ''
       name: oobb_part_plate_l_5_width_5_height_3_mm_depth_135_degree
@@ -115,6 +144,14 @@ oomlout_ai_roboclick_1:
         depth: 3
         height: 5
         oobb_name: plate_l
+        printed_pieces:
+        - index: 1
+          name: Flat angled plate 5 x 5, 135 degrees, 3 mm
+          plate: 1
+          quantity: 1
+          role: plate
+          slot: 1
+          source: 3dpr
         thickness: 3
         width: 5
       part_name: plate_l
@@ -137,6 +174,12 @@ oomlout_ai_roboclick_1:
       taxonomy_9: ''
       thickness: 3
       type: part
+      units:
+        angle: degrees
+        height: OOBB
+        radius: mm
+        thickness: mm
+        width: OOBB
       url_chat: ''
       width: 5
     dict_data_files: {}
@@ -149,7 +192,7 @@ oomlout_ai_roboclick_1:
 oomp_key: oomp_oobb_part_plate_l_5_width_5_height_3_mm_depth_135_degree
 part_name: plate_l
 part_number: ''
-project_name: C:\gh\oomlout_oobb_part_plate_l_version_5
+project_name: oomlout_oobb_part_plate_l_version_5
 size: plate_l
 taxonomy_1: oobb
 taxonomy_10: ''
@@ -266,5 +309,11 @@ taxonomy_8: ''
 taxonomy_9: ''
 thickness: 3
 type: part
+units:
+  angle: degrees
+  height: OOBB
+  radius: mm
+  thickness: mm
+  width: OOBB
 url_chat: ''
 width: 5

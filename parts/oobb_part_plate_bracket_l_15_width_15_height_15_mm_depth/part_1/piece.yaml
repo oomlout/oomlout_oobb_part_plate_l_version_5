@@ -1,0 +1,16 @@
+parent: oobb_part_plate_bracket_l_15_width_15_height_15_mm_depth
+index: 1
+role: plate
+name: Upright bracket 15 x 15, 90 degrees, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4337nd_1
+  bip: https://oom.lt/bip/hamster_retreat_stick_debate_1
+  md5: https://oom.lt/md5/68b703_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_bracket_l_15_width_15_height_15_mm_depth_1
+stl_sha256: 1e63a5678597fa0713677573f74f8dc99327cbd3955ed0cf18c5d391bcb1be93
+scad_sha256: 42bfd79545d86a6f51ed3a9db2adb8b4d94a6755387a6f2471da94398dc922df
+filament: 1
+quantity: 1
+png_sha256: bf308f2a27429d6aab8cb891a01f2ad42e911dc46a72295d4657d92160994e04

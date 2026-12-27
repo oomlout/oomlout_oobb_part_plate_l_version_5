@@ -41,7 +41,9 @@ def get_parts(kwargs, oomp_mode):
     if not os.path.isdir(parts_directory):
         return parts
 
-    for folder in os.listdir(parts_directory):
+    for folder in sorted(os.listdir(parts_directory)):
+        if kwargs.get("filter", "") not in folder:
+            continue
         folder_path = os.path.join(parts_directory, folder)
         if not os.path.isdir(folder_path):
             continue
@@ -65,6 +67,7 @@ def get_parts(kwargs, oomp_mode):
         part_kwargs = copy.deepcopy(kwargs)
         part_kwargs.update(copy.deepcopy(loaded_part.get("kwargs", {})))
         part_kwargs.update(copy.deepcopy(oobb_details))
+        part_kwargs.pop("printed_pieces", None)
         part_kwargs.update(copy.deepcopy(kwargs))
         part["kwargs"] = part_kwargs
         part["oobb_name"] = part.get("oobb_name", oobb_details.get("oobb_name", "default"))
@@ -147,12 +150,16 @@ def get_plate_l(thing, **kwargs):
     pos = kwargs.get("pos", [0, 0, 0])
     extra = kwargs.get("extra", "")
 
+    # These two arms predate the shared library's change to a 7 mm radius.
+    radius = kwargs.get("corner_radius", 5)
+
     # Left upright leg.
     p3 = copy.deepcopy(kwargs)
     p3["type"] = "positive"
     p3["shape"] = "oobb_plate"
     p3["width"] = 1
     p3["depth"] = depth
+    p3["radius"] = radius
     leg_pos = copy.deepcopy(pos)
     leg_pos[0] -= (width - 1) / 2 * 15
     p3["pos"] = [leg_pos]
@@ -164,6 +171,7 @@ def get_plate_l(thing, **kwargs):
     p3["shape"] = "oobb_plate"
     p3["height"] = 1
     p3["depth"] = depth
+    p3["radius"] = radius
     leg_pos = copy.deepcopy(pos)
     leg_pos[1] -= (height - 1) / 2 * 15
     p3["pos"] = [leg_pos]

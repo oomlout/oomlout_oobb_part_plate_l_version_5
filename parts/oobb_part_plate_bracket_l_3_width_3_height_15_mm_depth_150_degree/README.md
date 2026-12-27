@@ -1,11 +1,11 @@
 <!-- oobb-presentation:start -->
-# Oobb Part Plate Bracket L 3 Width 3 Height 15 Mm Depth 150 Degree
+# Upright bracket 3 x 3, 150 degrees, 15 mm
 
 AI-generated images and instructions. Errors possible.
 
 ## Summary
 
-Parametric OOBB L plates, upright brackets and angle variants for modular mounting.
+The second flange rises out of the base plane at 150°. The arms are 44 and 44 mm nominally. Use the supplied print orientation and check supports in the slicer.
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
@@ -46,6 +46,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: wordfindalone
 bip_39_3_word_space: word find alone
 bip_39_3_word_underscore: word_find_alone
+bip_39_4_word_array:
+- word
+- find
+- alone
+- raw
+bip_39_4_word_no_space: wordfindaloneraw
+bip_39_4_word_space: word find alone raw
+bip_39_4_word_underscore: word_find_alone_raw
 bip_39_full_array:
 - word
 - find
@@ -69,6 +77,12 @@ color: ''
 description_extra: ''
 description_main: 3_width_3_height_15_mm_depth_150_degree
 directory: parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published OpenSCAD and STL from 0d5a1a87
+  family: upright
+  open_checks: Check the printed mounting holes and mating parts before use.
 height: 3
 id: oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree
 id_no_class: part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree
@@ -79,7 +93,6 @@ kwargs:
   angle: 150
   bracket_style: upright
   depth: 15
-  filter: oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree
   generate_stl: false
   height: 3
   modes:
@@ -93,11 +106,11 @@ kwargs:
   overwrite: true
   thickness: 15
   typ: fast
-  type: C:\gh\oomlout_oobb_part_plate_l_version_5_plate_bracket_l
+  type: oomlout_oobb_part_plate_l_version_5_plate_bracket_l
   width: 3
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree
 manufacturer: ''
 md5: fd6ad41bd949be2fc56299414679d101
 md5_10: fd6ad41bd9
@@ -105,10 +118,11 @@ md5_10_upper: FD6AD41BD9
 md5_5: fd6ad
 md5_5_upper: FD6AD
 md5_6: fd6ad4
-md5_6_alpha: 9vys4
-md5_6_alpha_upper: 9VYS4
+md5_6_alpha: 9vys4t
+md5_6_alpha_legacy: 9vys4
+md5_6_alpha_upper: 9VYS4T
 md5_6_upper: FD6AD4
-name: plate_bracket_l
+name: Oobb Part Plate Bracket L 3 Width 3 Height 15 Mm Depth 150 Degree
 name_no_class: Part Plate Bracket L 3 Width 3 Height 15 Mm Depth 150 Degree
 name_no_size: 3 Width 3 Height 15 Mm Depth 150 Degree
 name_no_type: Plate Bracket L 3 Width 3 Height 15 Mm Depth 150 Degree
@@ -121,10 +135,19 @@ oobb_details:
   depth: 15
   height: 3
   oobb_name: plate_bracket_l
+  printed_pieces:
+  - index: 1
+    name: Upright bracket 3 x 3, 150 degrees, 15 mm
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   thickness: 15
   width: 3
 oobb_name: plate_bracket_l
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -137,6 +160,12 @@ oomlout_ai_roboclick_1:
       description_extra: ''
       description_main: 3_width_3_height_15_mm_depth_150_degree
       directory: parts\oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree
+      fabrication:
+        assembly: false
+        cut_stock: false
+        evidence: Published OpenSCAD and STL from 0d5a1a87
+        family: upright
+        open_checks: Check the printed mounting holes and mating parts before use.
       height: 3
       manufacturer: ''
       name: oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree
@@ -149,6 +178,14 @@ oomlout_ai_roboclick_1:
         depth: 15
         height: 3
         oobb_name: plate_bracket_l
+        printed_pieces:
+        - index: 1
+          name: Upright bracket 3 x 3, 150 degrees, 15 mm
+          plate: 1
+          quantity: 1
+          role: plate
+          slot: 1
+          source: 3dpr
         thickness: 15
         width: 3
       part_name: plate_bracket_l
@@ -171,6 +208,12 @@ oomlout_ai_roboclick_1:
       taxonomy_9: ''
       thickness: 15
       type: part
+      units:
+        angle: degrees
+        height: OOBB
+        radius: mm
+        thickness: mm
+        width: OOBB
       url_chat: ''
       width: 3
     dict_data_files: {}
@@ -183,7 +226,7 @@ oomlout_ai_roboclick_1:
 oomp_key: oomp_oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree
 part_name: plate_bracket_l
 part_number: ''
-project_name: C:\gh\oomlout_oobb_part_plate_l_version_5
+project_name: oomlout_oobb_part_plate_l_version_5
 size: plate_bracket_l
 taxonomy_1: oobb
 taxonomy_10: ''
@@ -300,6 +343,12 @@ taxonomy_8: ''
 taxonomy_9: ''
 thickness: 15
 type: part
+units:
+  angle: degrees
+  height: OOBB
+  radius: mm
+  thickness: mm
+  width: OOBB
 url_chat: ''
 width: 3
 ```
@@ -308,23 +357,25 @@ width: 3
 
 ## Parts
 
-Choose the required bracket or angle variant. The preview shows the actual exported geometry; mounting hardware is application-specific.
+[<img src="part_1/3dpr.png" alt="Upright bracket 3 x 3, 150 degrees, 15 mm" width="180">](part_1/)
+
+[Upright bracket 3 x 3, 150 degrees, 15 mm](part_1/) · Plate 1 · Slot 1 · [Code 9vys4t_1](https://oom.lt/a/9vys4t_1)
+
+[Print STL](part_1/3dpr.stl) · [OpenSCAD](part_1/3dpr.scad) · [Editable dimensions](../../config/part_details/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_150_degree/working.yaml) · [Build notes](README_AI.md) · [Label](label_oomp.svg)
 
 <!-- oobb-print-projects:start -->
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
 
-**[working.3mf](working.3mf)**
+**[working.3mf](working.3mf)** · Plate 1 · Oobb Part Plate Bracket L 3 Width 3 Height 15 Mm Depth 150 Degree · 1 piece
 
-| Plate | Design | Pieces | Print notes |
-| --- | --- | --- | --- |
-| 1 | Oobb Part Plate Bracket L 3 Width 3 Height 15 Mm Depth 150 Degree | 1 | Print one copy flat; longer plates may be rotated on the bed. |
+Keep the base on the bed and check support under the raised flange.
 
 [Plate details (YAML)](plates.yaml)
 <!-- oobb-print-projects:end -->
 
 ## Assembly
 
-Use the part metadata to select the dimensions and angle. Prepare the print-adjusted mesh in your slicer and check the intended fit before mounting.
+This is one printed component. Check the mounting pattern against the mating piece before fastening. Physical fit remains untested.
 <!-- oobb-presentation:end -->

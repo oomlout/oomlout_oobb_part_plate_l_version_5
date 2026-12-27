@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_6_width_1_height_3_mm_depth_180_degree_max_full_arc",
+    "index": 1,
+    "role": "plate",
+    "name": "Slotted angle base 6 positions, 180 degree sweep, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/12psgt_1",
+      "bip": "https://oom.lt/bip/breeze_letter_away_ocean_1",
+      "md5": "https://oom.lt/md5/1b9010_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_6_width_1_height_3_mm_depth_180_degree_max_full_arc_1"
+    },
+    "stl_sha256": "16886e3f115e274827e9a0a81a8d205c85b73630d9b688edb720f5a1d5cff654",
+    "scad_sha256": "a7f5327caaed35a5ce567a4cc765d2aec30c77695819caf0137ed2606daaa1ee",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "3c05a6aa95910c64661d1c384cd762c306a983b3e5f5870570cd0c985edc7ea6"
+  }
+]

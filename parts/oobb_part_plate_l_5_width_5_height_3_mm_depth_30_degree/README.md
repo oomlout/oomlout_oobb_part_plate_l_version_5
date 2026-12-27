@@ -1,11 +1,11 @@
 <!-- oobb-presentation:start -->
-# Oobb Part Plate L 5 Width 5 Height 3 Mm Depth 30 Degree
+# Flat angled plate 5 x 5, 30 degrees, 3 mm
 
 AI-generated images and instructions. Errors possible.
 
 ## Summary
 
-Parametric OOBB L plates, upright brackets and angle variants for modular mounting.
+Both arms lie in the same plane at 30°. Select this version for a flat joint.
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
@@ -46,6 +46,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: shopalienfringe
 bip_39_3_word_space: shop alien fringe
 bip_39_3_word_underscore: shop_alien_fringe
+bip_39_4_word_array:
+- shop
+- alien
+- fringe
+- modify
+bip_39_4_word_no_space: shopalienfringemodify
+bip_39_4_word_space: shop alien fringe modify
+bip_39_4_word_underscore: shop_alien_fringe_modify
 bip_39_full_array:
 - shop
 - alien
@@ -69,6 +77,12 @@ color: ''
 description_extra: ''
 description_main: 5_width_5_height_3_mm_depth_30_degree
 directory: parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published OpenSCAD and STL from 0d5a1a87
+  family: flat
+  open_checks: Check the printed mounting holes and mating parts before use.
 height: 5
 id: oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree
 id_no_class: part_plate_l_5_width_5_height_3_mm_depth_30_degree
@@ -79,7 +93,6 @@ kwargs:
   angle: 30
   bracket_style: flat
   depth: 3
-  filter: ''
   generate_stl: false
   height: 5
   modes:
@@ -93,11 +106,11 @@ kwargs:
   overwrite: true
   thickness: 3
   typ: fast
-  type: default_plate_l
+  type: oomlout_oobb_part_plate_l_version_5_plate_l
   width: 5
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree
 manufacturer: ''
 md5: c6a0c974475d16c6f27110bbbacb5213
 md5_10: c6a0c97447
@@ -105,10 +118,11 @@ md5_10_upper: C6A0C97447
 md5_5: c6a0c
 md5_5_upper: C6A0C
 md5_6: c6a0c9
-md5_6_alpha: 7r07d
-md5_6_alpha_upper: 7R07D
+md5_6_alpha: 7r07dl
+md5_6_alpha_legacy: 7r07d
+md5_6_alpha_upper: 7R07DL
 md5_6_upper: C6A0C9
-name: plate_l
+name: Oobb Part Plate L 5 Width 5 Height 3 Mm Depth 30 Degree
 name_no_class: Part Plate L 5 Width 5 Height 3 Mm Depth 30 Degree
 name_no_size: 5 Width 5 Height 3 Mm Depth 30 Degree
 name_no_type: Plate L 5 Width 5 Height 3 Mm Depth 30 Degree
@@ -121,10 +135,19 @@ oobb_details:
   depth: 3
   height: 5
   oobb_name: plate_l
+  printed_pieces:
+  - index: 1
+    name: Flat angled plate 5 x 5, 30 degrees, 3 mm
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   thickness: 3
   width: 5
 oobb_name: plate_l
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -137,6 +160,12 @@ oomlout_ai_roboclick_1:
       description_extra: ''
       description_main: 5_width_5_height_3_mm_depth_30_degree
       directory: parts\oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree
+      fabrication:
+        assembly: false
+        cut_stock: false
+        evidence: Published OpenSCAD and STL from 0d5a1a87
+        family: flat
+        open_checks: Check the printed mounting holes and mating parts before use.
       height: 5
       manufacturer: ''
       name: oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree
@@ -149,6 +178,14 @@ oomlout_ai_roboclick_1:
         depth: 3
         height: 5
         oobb_name: plate_l
+        printed_pieces:
+        - index: 1
+          name: Flat angled plate 5 x 5, 30 degrees, 3 mm
+          plate: 1
+          quantity: 1
+          role: plate
+          slot: 1
+          source: 3dpr
         thickness: 3
         width: 5
       part_name: plate_l
@@ -171,6 +208,12 @@ oomlout_ai_roboclick_1:
       taxonomy_9: ''
       thickness: 3
       type: part
+      units:
+        angle: degrees
+        height: OOBB
+        radius: mm
+        thickness: mm
+        width: OOBB
       url_chat: ''
       width: 5
     dict_data_files: {}
@@ -183,7 +226,7 @@ oomlout_ai_roboclick_1:
 oomp_key: oomp_oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree
 part_name: plate_l
 part_number: ''
-project_name: C:\gh\oomlout_oobb_part_plate_l_version_5
+project_name: oomlout_oobb_part_plate_l_version_5
 size: plate_l
 taxonomy_1: oobb
 taxonomy_10: ''
@@ -300,6 +343,12 @@ taxonomy_8: ''
 taxonomy_9: ''
 thickness: 3
 type: part
+units:
+  angle: degrees
+  height: OOBB
+  radius: mm
+  thickness: mm
+  width: OOBB
 url_chat: ''
 width: 5
 ```
@@ -308,23 +357,25 @@ width: 5
 
 ## Parts
 
-Choose the required bracket or angle variant. The preview shows the actual exported geometry; mounting hardware is application-specific.
+[<img src="part_1/3dpr.png" alt="Flat angled plate 5 x 5, 30 degrees, 3 mm" width="180">](part_1/)
+
+[Flat angled plate 5 x 5, 30 degrees, 3 mm](part_1/) · Plate 1 · Slot 1 · [Code 7r07dl_1](https://oom.lt/a/7r07dl_1)
+
+[Print STL](part_1/3dpr.stl) · [OpenSCAD](part_1/3dpr.scad) · [Editable dimensions](../../config/part_details/oobb_part_plate_l_5_width_5_height_3_mm_depth_30_degree/working.yaml) · [Build notes](README_AI.md) · [Label](label_oomp.svg)
 
 <!-- oobb-print-projects:start -->
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
 
-**[working.3mf](working.3mf)**
+**[working.3mf](working.3mf)** · Plate 1 · Oobb Part Plate L 5 Width 5 Height 3 Mm Depth 30 Degree · 1 piece
 
-| Plate | Design | Pieces | Print notes |
-| --- | --- | --- | --- |
-| 1 | Oobb Part Plate L 5 Width 5 Height 3 Mm Depth 30 Degree | 1 | Print one copy flat; longer plates may be rotated on the bed. |
+Print one piece in the saved orientation.
 
 [Plate details (YAML)](plates.yaml)
 <!-- oobb-print-projects:end -->
 
 ## Assembly
 
-Use the part metadata to select the dimensions and angle. Prepare the print-adjusted mesh in your slicer and check the intended fit before mounting.
+This is one printed component. Check the mounting pattern against the mating piece before fastening. Physical fit remains untested.
 <!-- oobb-presentation:end -->

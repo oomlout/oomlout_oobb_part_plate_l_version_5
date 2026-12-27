@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_6_width_1_height_15_mm_depth_90_degree_max_increment
+index: 1
+role: plate
+name: Indexed angle base 6 positions, 90 degree sweep, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/8sy4em_1
+  bip: https://oom.lt/bip/ticket_bulb_payment_play_1
+  md5: https://oom.lt/md5/e1a3be_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_6_width_1_height_15_mm_depth_90_degree_max_increment_1
+stl_sha256: 86e991a22747b9afeb1fbaa0efcbb38dafb1127e168dfcd000776492e31b5b28
+scad_sha256: 49570d0dcc776b922aa05360f3cde311e7cde99ff06071223bf760fe518cbfd0
+filament: 1
+quantity: 1
+png_sha256: dca66a70551cd13add0d328dc403e84bed61d5c4f5f3ee2c75a0ace2dd081093

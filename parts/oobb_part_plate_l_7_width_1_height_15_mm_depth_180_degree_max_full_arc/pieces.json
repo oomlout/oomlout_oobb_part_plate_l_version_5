@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_7_width_1_height_15_mm_depth_180_degree_max_full_arc",
+    "index": 1,
+    "role": "plate",
+    "name": "Slotted angle base 7 positions, 180 degree sweep, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1v9hsl_1",
+      "bip": "https://oom.lt/bip/copper_bird_ancient_long_1",
+      "md5": "https://oom.lt/md5/2fe2d0_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_7_width_1_height_15_mm_depth_180_degree_max_full_arc_1"
+    },
+    "stl_sha256": "b94efe7d26aedb4cdb5495b5ffc49541b848748ada6455809be76ce1635ac71b",
+    "scad_sha256": "1d7b318d200f092f38517098820f6966db0b9e42d5c896c808eeb014d63301a1",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "7d5860f625464e3503b8bb6db9bb49d3356faa77001645bcb7c8300f34b9c0dc"
+  }
+]

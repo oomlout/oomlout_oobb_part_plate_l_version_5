@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_9_width_8_height_15_mm_depth
+index: 1
+role: plate
+name: Right-angle L plate 9 x 8, 90 degrees, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/24cm2m_1
+  bip: https://oom.lt/bip/curve_strategy_roast_bulk_1
+  md5: https://oom.lt/md5/365ada_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_9_width_8_height_15_mm_depth_1
+stl_sha256: cc1b5dc6c7a3b6470fcc1ee881ec88c7ff47855fb66fce83abde4ad1cc47ad13
+scad_sha256: c67d6077b97f7bb497cb10efcd42c4ab7a63273999efb93bc23e17ecdcb93261
+filament: 1
+quantity: 1
+png_sha256: 4434b71902ead40753e78a05e69350b6205dd2a380d7bbc1a03aca1d09d20759

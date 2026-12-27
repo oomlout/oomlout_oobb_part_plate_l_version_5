@@ -4,7 +4,7 @@ max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: 78fbfd2525fb8803e316942cf2f34af9f292ad4b1d35f2acf60fd962671adfb2
+  sha256: 9627bfab930a8bf6008e66edefa59088b6684f96f848b6263a848b68f7f9174b
   plates:
   - plate: 1
     catalogue_plate: 1
@@ -13,12 +13,12 @@ files:
     source_stls:
     - parts/oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr.stl
     source_sha256:
-    - a982e49a9e03d640dc8570ff39c2e2da8784bbd9031d5706e9dea6792cf7bd07
+    - 6b83ee114584a286bbfb3847d8b2cd99768b72a76dd2cf720006900fc0429c43
     objects:
     - name: Oobb Part Plate L 5 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc
       filament: 1
     printed_pieces: 1
-    notes: Print one copy flat; longer plates may be rotated on the bed.
+    notes: Print one piece in the saved orientation.
 print_setup:
   printer: Bambu Lab P1S
   nozzle_diameter_mm: 0.4
@@ -42,13 +42,14 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: 78fbfd2525fb8803e316942cf2f34af9f292ad4b1d35f2acf60fd962671adfb2
-  slicer: Bambu Studio 02.09.02.62
+  sha256: 9627bfab930a8bf6008e66edefa59088b6684f96f848b6263a848b68f7f9174b
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1330508
+    gcode_bytes: 1328146
     warnings: ''
+    pause_after_mm: []

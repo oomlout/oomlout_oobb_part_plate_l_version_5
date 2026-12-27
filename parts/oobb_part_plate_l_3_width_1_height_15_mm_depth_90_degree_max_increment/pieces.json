@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_increment",
+    "index": 1,
+    "role": "plate",
+    "name": "Indexed angle base 3 positions, 90 degree sweep, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9iqskk_1",
+      "bip": "https://oom.lt/bip/village_ankle_birth_pulp_1",
+      "md5": "https://oom.lt/md5/f40124_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_3_width_1_height_15_mm_depth_90_degree_max_increment_1"
+    },
+    "stl_sha256": "84f75ae886fb95b6faa5ad26dfedef0f737dced23c71d2759c6f79e0a9c22337",
+    "scad_sha256": "dafb52de9624f58d24310bd5ab896b6c07995963bfe864902c5f05ba5872bcc5",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "e8f2b11a1307884cb3d20b218556c1f48ecc3519f7bddd1958f8a14b52f5993f"
+  }
+]

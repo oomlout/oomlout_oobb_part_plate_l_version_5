@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_9_width_6_height_15_mm_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "Right-angle L plate 9 x 6, 90 degrees, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/4fyitf_1",
+      "bip": "https://oom.lt/bip/impose_aerobic_left_minor_1",
+      "md5": "https://oom.lt/md5/71e085_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_9_width_6_height_15_mm_depth_1"
+    },
+    "stl_sha256": "7ac9b1bea0d58c597e3603961c90b4306acd7f0a03eb99da272f8d7ea16a80b7",
+    "scad_sha256": "4ebb7f036050ff4613bc8b26d88ab3a479fd632097252f76ddc668dd93a77e7d",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "e7afa97490766c0ebc6d122cbc292623165b3c1f241f5dd472273f5dd13df609"
+  }
+]

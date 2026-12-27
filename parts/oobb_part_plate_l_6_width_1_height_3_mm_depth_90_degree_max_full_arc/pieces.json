@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_6_width_1_height_3_mm_depth_90_degree_max_full_arc",
+    "index": 1,
+    "role": "plate",
+    "name": "Slotted angle base 6 positions, 90 degree sweep, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6f74ms_1",
+      "bip": "https://oom.lt/bip/pig_salt_picnic_just_1",
+      "md5": "https://oom.lt/md5/a497d6_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_6_width_1_height_3_mm_depth_90_degree_max_full_arc_1"
+    },
+    "stl_sha256": "564185ba40a49307b1129bbc550f41609e994823e2e24c7fc5868e2d70478fed",
+    "scad_sha256": "3f48f6e825df0a11bfb2e86cf6f60764b2727d035fa4398cd71578ce7e6791d0",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "c10362342f0d4dcb00a27f4c2ac805df8c13585e23ca37a13ad5577112227383"
+  }
+]

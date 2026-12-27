@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_6_width_1_height_3_mm_depth_90_degree_max_increment
+index: 1
+role: plate
+name: Indexed angle base 6 positions, 90 degree sweep, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/5mra1q_1
+  bip: https://oom.lt/bip/motion_shadow_filter_magnet_1
+  md5: https://oom.lt/md5/905899_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_6_width_1_height_3_mm_depth_90_degree_max_increment_1
+stl_sha256: 98d148f4784238f9c8c7893e5f71dd8f97ba6ea019d57a7decead701da878b90
+scad_sha256: 9405c0c4325bed496d7e47a84d84f3cd9c166135b2433280b57ed54289456e44
+filament: 1
+quantity: 1
+png_sha256: 8004d88569d7a237809d0268a2ba3cb8a1522cb9b214bfedfada14809a771f1e

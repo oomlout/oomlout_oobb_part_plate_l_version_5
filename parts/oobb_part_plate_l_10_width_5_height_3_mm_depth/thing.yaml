@@ -11,6 +11,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: cramswitchlion
 bip_39_3_word_space: cram switch lion
 bip_39_3_word_underscore: cram_switch_lion
+bip_39_4_word_array:
+- cram
+- switch
+- lion
+- cart
+bip_39_4_word_no_space: cramswitchlioncart
+bip_39_4_word_space: cram switch lion cart
+bip_39_4_word_underscore: cram_switch_lion_cart
 bip_39_full_array:
 - cram
 - switch
@@ -29,9 +37,16 @@ bip_39_full_space: cram switch lion cart arm spider script team search kit main 
 bip_39_full_underscore: cram_switch_lion_cart_arm_spider_script_team_search_kit_main_crew
 classification: oobb
 color: ''
+corner_radius: 5
 description_extra: ''
 description_main: 10_width_5_height_3_mm_depth
 directory: parts/oobb_part_plate_l_10_width_5_height_3_mm_depth
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published OpenSCAD and STL from 0d5a1a87
+  family: standard
+  open_checks: Check the printed mounting holes and mating parts before use.
 height: 5
 id: oobb_part_plate_l_10_width_5_height_3_mm_depth
 id_no_class: part_plate_l_10_width_5_height_3_mm_depth
@@ -39,8 +54,8 @@ id_no_size: 10_width_5_height_3_mm_depth
 id_no_type: plate_l_10_width_5_height_3_mm_depth
 id_oobb: oobb_part_plate_l_10_width_5_height_3_mm_depth
 kwargs:
+  corner_radius: 5
   depth: 3
-  filter: ''
   generate_stl: false
   height: 5
   modes:
@@ -54,11 +69,11 @@ kwargs:
   overwrite: true
   thickness: 3
   typ: fast
-  type: default_plate_l
+  type: oomlout_oobb_part_plate_l_version_5_plate_l
   width: 10
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_10_width_5_height_3_mm_depth
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_10_width_5_height_3_mm_depth
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_10_width_5_height_3_mm_depth
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_10_width_5_height_3_mm_depth
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_10_width_5_height_3_mm_depth
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_10_width_5_height_3_mm_depth
 manufacturer: ''
 md5: 323b86089180bba3706ef5c20f5e1919
 md5_10: 323b860891
@@ -66,10 +81,11 @@ md5_10_upper: 323B860891
 md5_5: 323b8
 md5_5_upper: 323B8
 md5_6: 323b86
-md5_6_alpha: 1yk5i
-md5_6_alpha_upper: 1YK5I
+md5_6_alpha: 1yk5iv
+md5_6_alpha_legacy: 1yk5i
+md5_6_alpha_upper: 1YK5IV
 md5_6_upper: 323B86
-name: plate_l
+name: Oobb Part Plate L 10 Width 5 Height 3 Mm Depth
 name_no_class: Part Plate L 10 Width 5 Height 3 Mm Depth
 name_no_size: 10 Width 5 Height 3 Mm Depth
 name_no_type: Plate L 10 Width 5 Height 3 Mm Depth
@@ -77,13 +93,23 @@ name_proper: Oobb Part Plate L 10 Width 5 Height 3 Mm Depth
 name_space: oobb part plate l 10 width 5 height 3 mm depth
 name_upper: OOBB PART PLATE L 10 WIDTH 5 HEIGHT 3 MM DEPTH
 oobb_details:
+  corner_radius: 5
   depth: 3
   height: 5
   oobb_name: plate_l
+  printed_pieces:
+  - index: 1
+    name: Right-angle L plate 10 x 5, 90 degrees, 3 mm
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   thickness: 3
   width: 10
 oobb_name: plate_l
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -91,9 +117,16 @@ oomlout_ai_roboclick_1:
     dict_data:
       classification: oobb
       color: ''
+      corner_radius: 5
       description_extra: ''
       description_main: 10_width_5_height_3_mm_depth
       directory: parts\oobb_part_plate_l_10_width_5_height_3_mm_depth
+      fabrication:
+        assembly: false
+        cut_stock: false
+        evidence: Published OpenSCAD and STL from 0d5a1a87
+        family: standard
+        open_checks: Check the printed mounting holes and mating parts before use.
       height: 5
       manufacturer: ''
       name: oobb_part_plate_l_10_width_5_height_3_mm_depth
@@ -101,11 +134,21 @@ oomlout_ai_roboclick_1:
       name_space: oobb part plate l 10 width 5 height 3 mm depth
       name_upper: OOBB PART PLATE L 10 WIDTH 5 HEIGHT 3 MM DEPTH
       oobb_details:
+        corner_radius: 5
         depth: 3
         height: 5
         oobb_name: plate_l
+        printed_pieces:
+        - index: 1
+          name: Right-angle L plate 10 x 5, 90 degrees, 3 mm
+          plate: 1
+          quantity: 1
+          role: plate
+          slot: 1
+          source: 3dpr
         thickness: 3
         width: 10
+      part_name: plate_l
       part_number: ''
       size: plate_l
       taxonomy_1: oobb
@@ -125,6 +168,12 @@ oomlout_ai_roboclick_1:
       taxonomy_9: ''
       thickness: 3
       type: part
+      units:
+        angle: degrees
+        height: OOBB
+        radius: mm
+        thickness: mm
+        width: OOBB
       url_chat: ''
       width: 10
     dict_data_files: {}
@@ -135,8 +184,9 @@ oomlout_ai_roboclick_1:
   file_test: label_oomp.pdf
   retries_until_complete: 0
 oomp_key: oomp_oobb_part_plate_l_10_width_5_height_3_mm_depth
+part_name: plate_l
 part_number: ''
-project_name: C:\gh\oomlout_oobb_part_plate_l_version_5
+project_name: oomlout_oobb_part_plate_l_version_5
 size: plate_l
 taxonomy_1: oobb
 taxonomy_10: ''
@@ -252,6 +302,14 @@ thing:
   bip_39_3_word_no_space: cramswitchlion
   bip_39_3_word_space: cram switch lion
   bip_39_3_word_underscore: cram_switch_lion
+  bip_39_4_word_array:
+  - cram
+  - switch
+  - lion
+  - cart
+  bip_39_4_word_no_space: cramswitchlioncart
+  bip_39_4_word_space: cram switch lion cart
+  bip_39_4_word_underscore: cram_switch_lion_cart
   bip_39_full_array:
   - cram
   - switch
@@ -278,6 +336,7 @@ thing:
       - -67.5
       - 0
       - 0
+      r: 5
       shape: rounded_rectangle
       size:
       - 14
@@ -291,6 +350,7 @@ thing:
       - 0
       - -30.0
       - 0
+      r: 5
       shape: rounded_rectangle
       size:
       - 149
@@ -1718,7 +1778,8 @@ thing:
         shape: cylinder
         type: negative
   components_objects:
-  - depth: 3
+  - corner_radius: 5
+    depth: 3
     filter: ''
     generate_stl: false
     height: 5
@@ -1733,13 +1794,15 @@ thing:
     - -67.5
     - 0
     - 0
+    radius: 5
     save_type: none
     shape: oobb_plate
     thickness: 3
     typ: fast
     type: positive
     width: 1
-  - depth: 3
+  - corner_radius: 5
+    depth: 3
     filter: ''
     generate_stl: false
     height: 1
@@ -1754,6 +1817,7 @@ thing:
     - 0
     - -30.0
     - 0
+    radius: 5
     save_type: none
     shape: oobb_plate
     thickness: 3
@@ -1761,6 +1825,7 @@ thing:
     type: positive
     width: 10
   - both_holes: true
+    corner_radius: 5
     depth: 3
     filter: ''
     generate_stl: false
@@ -1786,14 +1851,21 @@ thing:
     type: p
     width: 10
   components_string:
-  - oobb_plate_shape_positive_type_3_depth_-67.5_0_0_pos_fast_typ_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_false_oomp_run_false_generate_stl_project_oomp_mode_5_height_plate_l_oobb_name_3_thickness_1_width
-  - oobb_plate_shape_positive_type_3_depth_0_-30.0_0_pos_fast_typ_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_false_oomp_run_false_generate_stl_project_oomp_mode_1_height_plate_l_oobb_name_3_thickness_10_width
-  - oobb_holes_shape_p_type_3_depth_fast_typ_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_false_oomp_run_false_generate_stl_project_oomp_mode_5_height_plate_l_oobb_name_3_thickness_10_width_true_both_holes_'top'_'left'_holes
+  - oobb_plate_shape_positive_type_3_depth_-67.5_0_0_pos_fast_typ_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_false_oomp_run_false_generate_stl_project_oomp_mode_5_corner_radius_5_height_plate_l_oobb_name_3_thickness_1_width_5_radius
+  - oobb_plate_shape_positive_type_3_depth_0_-30.0_0_pos_fast_typ_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_false_oomp_run_false_generate_stl_project_oomp_mode_5_corner_radius_1_height_plate_l_oobb_name_3_thickness_10_width_5_radius
+  - oobb_holes_shape_p_type_3_depth_fast_typ_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_false_oomp_run_false_generate_stl_project_oomp_mode_5_corner_radius_5_height_plate_l_oobb_name_3_thickness_10_width_true_both_holes_'top'_'left'_holes
+  corner_radius: 5
   depth: 3
-  description: default plate l 10x5x3
+  description: oomlout oobb part plate l version 5 plate l 10x5x3
   description_extra: ''
   description_main: 10_width_5_height_3_mm_depth
   directory: parts/oobb_part_plate_l_10_width_5_height_3_mm_depth
+  fabrication:
+    assembly: false
+    cut_stock: false
+    evidence: Published OpenSCAD and STL from 0d5a1a87
+    family: standard
+    open_checks: Check the printed mounting holes and mating parts before use.
   height: 5
   height_mm: 74
   id: oobb_part_plate_l_10_width_5_height_3_mm_depth
@@ -1801,6 +1873,7 @@ thing:
   id_no_size: 10_width_5_height_3_mm_depth
   id_no_type: plate_l_10_width_5_height_3_mm_depth
   kwargs:
+    corner_radius: 5
     depth: 3
     filter: ''
     generate_stl: false
@@ -1817,11 +1890,11 @@ thing:
     save_type: none
     thickness: 3
     typ: fast
-    type: default_plate_l
+    type: oomlout_oobb_part_plate_l_version_5_plate_l
     width: 10
-  link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_10_width_5_height_3_mm_depth
-  link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_10_width_5_height_3_mm_depth
-  link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_10_width_5_height_3_mm_depth
+  link_github: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_10_width_5_height_3_mm_depth
+  link_main: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_10_width_5_height_3_mm_depth
+  link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_10_width_5_height_3_mm_depth
   manufacturer: ''
   md5: 323b86089180bba3706ef5c20f5e1919
   md5_10: 323b860891
@@ -1829,26 +1902,38 @@ thing:
   md5_5: 323b8
   md5_5_upper: 323B8
   md5_6: 323b86
-  md5_6_alpha: 1yk5i
-  md5_6_alpha_upper: 1YK5I
+  md5_6_alpha: 1yk5iv
+  md5_6_alpha_legacy: 1yk5i
+  md5_6_alpha_upper: 1YK5IV
   md5_6_upper: 323B86
-  name: plate_l
+  name: Oobb Part Plate L 10 Width 5 Height 3 Mm Depth
   name_no_class: Part Plate L 10 Width 5 Height 3 Mm Depth
   name_no_size: 10 Width 5 Height 3 Mm Depth
   name_no_type: Plate L 10 Width 5 Height 3 Mm Depth
   name_proper: Oobb Part Plate L 10 Width 5 Height 3 Mm Depth
-  name_short: Default Plate L 10x5x3 3 Depth
+  name_short: Oomlout Plate L Version 5 Plate L
   name_space: oobb part plate l 10 width 5 height 3 mm depth
-  name_text: Oobb Part Default Plate L 10 Width 5 Height 3 mm Depth 3 Depth
+  name_text: Oobb Part Oomlout Oobb Part Plate L Version 5 Plate L 10 Width 5 Height
+    3 mm Depth 3 Depth
   name_upper: OOBB PART PLATE L 10 WIDTH 5 HEIGHT 3 MM DEPTH
   oobb_details:
+    corner_radius: 5
     depth: 3
     height: 5
     oobb_name: plate_l
+    printed_pieces:
+    - index: 1
+      name: Right-angle L plate 10 x 5, 90 degrees, 3 mm
+      plate: 1
+      quantity: 1
+      role: plate
+      slot: 1
+      source: 3dpr
     thickness: 3
     width: 10
   oobb_name: plate_l
   oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
     actions:
     - command: text_jinja_template
       convert_to_pdf: false
@@ -1856,9 +1941,16 @@ thing:
       dict_data:
         classification: oobb
         color: ''
+        corner_radius: 5
         description_extra: ''
         description_main: 10_width_5_height_3_mm_depth
         directory: parts\oobb_part_plate_l_10_width_5_height_3_mm_depth
+        fabrication:
+          assembly: false
+          cut_stock: false
+          evidence: Published OpenSCAD and STL from 0d5a1a87
+          family: standard
+          open_checks: Check the printed mounting holes and mating parts before use.
         height: 5
         manufacturer: ''
         name: oobb_part_plate_l_10_width_5_height_3_mm_depth
@@ -1866,11 +1958,21 @@ thing:
         name_space: oobb part plate l 10 width 5 height 3 mm depth
         name_upper: OOBB PART PLATE L 10 WIDTH 5 HEIGHT 3 MM DEPTH
         oobb_details:
+          corner_radius: 5
           depth: 3
           height: 5
           oobb_name: plate_l
+          printed_pieces:
+          - index: 1
+            name: Right-angle L plate 10 x 5, 90 degrees, 3 mm
+            plate: 1
+            quantity: 1
+            role: plate
+            slot: 1
+            source: 3dpr
           thickness: 3
           width: 10
+        part_name: plate_l
         part_number: ''
         size: plate_l
         taxonomy_1: oobb
@@ -1890,6 +1992,12 @@ thing:
         taxonomy_9: ''
         thickness: 3
         type: part
+        units:
+          angle: degrees
+          height: OOBB
+          radius: mm
+          thickness: mm
+          width: OOBB
         url_chat: ''
         width: 10
       dict_data_files: {}
@@ -1900,7 +2008,9 @@ thing:
     file_test: label_oomp.pdf
     retries_until_complete: 0
   oomp_key: oomp_oobb_part_plate_l_10_width_5_height_3_mm_depth
+  part_name: plate_l
   part_number: ''
+  project_name: oomlout_oobb_part_plate_l_version_5
   short_name: ''
   size: plate_l
   taxonomy_1: oobb
@@ -2005,9 +2115,21 @@ thing:
   thickness: 3
   thickness_mm: 3
   type: part
+  units:
+    angle: degrees
+    height: OOBB
+    radius: mm
+    thickness: mm
+    width: OOBB
   url_chat: ''
   width: 10
   width_mm: 149
 type: part
+units:
+  angle: degrees
+  height: OOBB
+  radius: mm
+  thickness: mm
+  width: OOBB
 url_chat: ''
 width: 10

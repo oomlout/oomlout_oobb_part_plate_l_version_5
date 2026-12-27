@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_6_width_5_height_15_mm_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "Right-angle L plate 6 x 5, 90 degrees, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/12r6gw_1",
+      "bip": "https://oom.lt/bip/breeze_rhythm_cruel_female_1",
+      "md5": "https://oom.lt/md5/1b9718_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_6_width_5_height_15_mm_depth_1"
+    },
+    "stl_sha256": "66cf6b2853170b0cd8b460130daeff7a2b2b0fcc8b52b2fee2dc111a5c3c6fc6",
+    "scad_sha256": "83e480bbba314f596069676e2cd481fb0b7e84953549dd74a3a349cd7b3373ee",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "60c2f3ebe53154a966c5d08e2a14c163b8dab41239753cb7aecfc8e6f578f427"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_3_width_1_height_15_mm_depth_180_degree_max_full_arc",
+    "index": 1,
+    "role": "plate",
+    "name": "Slotted angle base 3 positions, 180 degree sweep, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6gc1rj_1",
+      "bip": "https://oom.lt/bip/pistol_dawn_throw_orbit_1",
+      "md5": "https://oom.lt/md5/a566ff_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_3_width_1_height_15_mm_depth_180_degree_max_full_arc_1"
+    },
+    "stl_sha256": "18db1823f226934efd8552ee4020bb9254c4a7264b204106d965549689e5c7c6",
+    "scad_sha256": "f408b712668bc1d2afc1a06c4744d5cb25ea44cdbce3009f940317229a059e6d",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "ebce4b31081357e5261a3ca38e4a70fd553ebcaebae11f72deaeac1b79bbd3ca"
+  }
+]

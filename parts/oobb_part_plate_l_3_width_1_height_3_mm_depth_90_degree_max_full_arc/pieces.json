@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_3_width_1_height_3_mm_depth_90_degree_max_full_arc",
+    "index": 1,
+    "role": "plate",
+    "name": "Slotted angle base 3 positions, 90 degree sweep, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7orzzg_1",
+      "bip": "https://oom.lt/bip/air_siren_vessel_body_1",
+      "md5": "https://oom.lt/md5/05792f_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_3_width_1_height_3_mm_depth_90_degree_max_full_arc_1"
+    },
+    "stl_sha256": "a84266ba43a978ea1b7151149dfb941c9546bb631e6b4b794256ec669a7aebbe",
+    "scad_sha256": "47e70410ee59cd9fdcbac0de5a5d73c51d4bbe2127dccbe03730f321c3f69f9b",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "a7d56312107401913a017b23c5afee4d1c39a9da5315bc2b2fc62861ac466061"
+  }
+]

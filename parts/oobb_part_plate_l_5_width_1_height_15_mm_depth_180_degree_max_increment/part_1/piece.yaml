@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_increment
+index: 1
+role: plate
+name: Indexed angle base 5 positions, 180 degree sweep, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7r9wwm_1
+  bip: https://oom.lt/bip/short_moon_belt_borrow_1
+  md5: https://oom.lt/md5/c6d1f0_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_increment_1
+stl_sha256: 181ed89820473daa3a06ecc9f4011a1b1137cab73e2bc7b9b0f9246bf50ca0d2
+scad_sha256: e22c8c60d892636e8fefce6958811d9be4ff55c72c8bc35703d855df62e3e315
+filament: 1
+quantity: 1
+png_sha256: cd0e23848d481910a3d416ec34874d6d5222f6ec410d790defe22a885f3ac10b

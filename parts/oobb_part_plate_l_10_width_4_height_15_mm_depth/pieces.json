@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_10_width_4_height_15_mm_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "Right-angle L plate 10 x 4, 90 degrees, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/67k96p_1",
+      "bip": "https://oom.lt/bip/palace_drastic_present_cycle_1",
+      "md5": "https://oom.lt/md5/9f284a_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_10_width_4_height_15_mm_depth_1"
+    },
+    "stl_sha256": "47a24d1aa6d5efcaf5b3cda38ff3486bca292b04269d9aeaac23ce128a0eee1b",
+    "scad_sha256": "9608879cf720cbce7818e31fbb62ffe071e30edf51a1653c7d0e0969c9c6f6cb",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "072347393ef0fc941734517cbee4029567b41f7f8ccf790e0f19922672729467"
+  }
+]

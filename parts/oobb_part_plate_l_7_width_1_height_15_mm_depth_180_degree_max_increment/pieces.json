@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_7_width_1_height_15_mm_depth_180_degree_max_increment",
+    "index": 1,
+    "role": "plate",
+    "name": "Indexed angle base 7 positions, 180 degree sweep, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/hhyspv_1",
+      "bip": "https://oom.lt/bip/arrest_predict_damage_repeat_1",
+      "md5": "https://oom.lt/md5/0c7534_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_7_width_1_height_15_mm_depth_180_degree_max_increment_1"
+    },
+    "stl_sha256": "1adebbd61180188a8b482728541d1b5e7de3f328c6c2f43ccf713e786c07b604",
+    "scad_sha256": "87f2c331ef6321e723c4b0b0c937476803a22b93d8814d6ffe9d745505c50ba4",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "65eaa3e4764ba9f4ab0c894046afdfadd846c043df03d40736417551f73e259b"
+  }
+]

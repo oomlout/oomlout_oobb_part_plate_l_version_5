@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_5_width_4_height_15_mm_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "Right-angle L plate 5 x 4, 90 degrees, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/389ape_1",
+      "bip": "https://oom.lt/bip/fan_calm_east_join_1",
+      "md5": "https://oom.lt/md5/52c411_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_5_width_4_height_15_mm_depth_1"
+    },
+    "stl_sha256": "e64b40550302952033a7de366a862304486356c54c84fbcd3f57c3ca08484ed8",
+    "scad_sha256": "e34eace9580ca227859d3ecff35e860bc86cebb0f2d9a53f3c21284b8784b050",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "d49c3be4d3b197288551baae02aebf644227c2e0bafb03c6ba37d409b83fb955"
+  }
+]

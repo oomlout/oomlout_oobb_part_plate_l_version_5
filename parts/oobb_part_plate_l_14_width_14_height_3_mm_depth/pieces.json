@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_14_width_14_height_3_mm_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "Right-angle L plate 14 x 14, 90 degrees, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/114i2r_1",
+      "bip": "https://oom.lt/bip/bounce_icon_plate_clerk_1",
+      "md5": "https://oom.lt/md5/1a6e0a_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_14_width_14_height_3_mm_depth_1"
+    },
+    "stl_sha256": "45811f03d7bf41969be24e718fceb3f7b8f9bf2f858aca9892ea43ac0cd59ecd",
+    "scad_sha256": "5954d1d8121a7a35fc40795cfba061c182a1c0dc1ad559723790bc4d5b644df7",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "5f3b09154d40db4b9d98b375472df614610dac3d5ec1d3cb23360fdeb6f2612e"
+  }
+]

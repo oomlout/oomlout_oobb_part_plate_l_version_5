@@ -1,0 +1,16 @@
+parent: oobb_part_plate_bracket_l_14_width_14_height_15_mm_depth
+index: 1
+role: plate
+name: Upright bracket 14 x 14, 90 degrees, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/2vzp8a_1
+  bip: https://oom.lt/bip/energy_dumb_cement_because_1
+  md5: https://oom.lt/md5/4a087c_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_bracket_l_14_width_14_height_15_mm_depth_1
+stl_sha256: f5f1361cfac82e845c3a3d7a7baad6a4769bdc6e22bb77ae7d27c3bc73ecb7f4
+scad_sha256: c1863089bd4f343f46fd319c66a93d50252a7ed856523f35581675003786d6ae
+filament: 1
+quantity: 1
+png_sha256: 721e01ffc8736be985405af9b3d3fc06bbc52f28c26b2b244d8a173ec03e086f

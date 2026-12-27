@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_6_width_1_height_3_mm_depth_180_degree_max_increment",
+    "index": 1,
+    "role": "plate",
+    "name": "Indexed angle base 6 positions, 180 degree sweep, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1pjiyl_1",
+      "bip": "https://oom.lt/bip/cloth_liar_output_own_1",
+      "md5": "https://oom.lt/md5/2bd01a_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_6_width_1_height_3_mm_depth_180_degree_max_increment_1"
+    },
+    "stl_sha256": "e526b42da081000e0f928c19e802bc490bad84eee91cbfac73b6e6d5aadeb305",
+    "scad_sha256": "45578bc389f764cbf3d14b514332aaaaa6f3b9ce9d9af6b30adcb009eec1adeb",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "d88b411efc35b2d197f2a3a0ec5de262f437ed335138a723135d83cc11e5e41b"
+  }
+]

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_8_width_1_height_3_mm_depth_90_degree_max_full_arc
+index: 1
+role: plate
+name: Slotted angle base 8 positions, 90 degree sweep, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1amvzx_1
+  bip: https://oom.lt/bip/cancel_online_vendor_chicken_1
+  md5: https://oom.lt/md5/21335f_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_8_width_1_height_3_mm_depth_90_degree_max_full_arc_1
+stl_sha256: b43092bf808ab26202e3d1912e0ed6141d4f1389edfc22231b5faf50ccc8ae24
+scad_sha256: ea89c589abdd37e63add96cd95053254197262fab3b8a101547d1da48e15a56d
+filament: 1
+quantity: 1
+png_sha256: dc504e167069de1567fc708fc86e300992dd5d214141745fcaa807c68b0cdf11

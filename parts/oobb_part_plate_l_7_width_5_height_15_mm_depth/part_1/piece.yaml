@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_7_width_5_height_15_mm_depth
+index: 1
+role: plate
+name: Right-angle L plate 7 x 5, 90 degrees, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/2bq10t_1
+  bip: https://oom.lt/bip/describe_stage_cereal_bread_1
+  md5: https://oom.lt/md5/3b9a84_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_7_width_5_height_15_mm_depth_1
+stl_sha256: 73379b1e6e387e39c48d88e6c80146320d6077b76b5cbddd0292d04b7255a8e0
+scad_sha256: aa1d192c8c8f2bf19c3d20f86fbb0aaf30a89277aab23c5a26b1aff77f4b9d76
+filament: 1
+quantity: 1
+png_sha256: ff711866262ecc1b287c70a8380d62dab7a577adc10ec2db675f5b7ee4250490

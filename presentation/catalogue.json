@@ -1319,37 +1319,37 @@
       "id": "oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_full_arc",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr.stl",
-      "source_sha256": "9b82b335a37b814a524391a41f7facb94e789eadcb2ba47a75647b90f00c5592",
+      "source_sha256": "8b2bdccb5d2a601655a5ad6580379e69a723683e48cb9bc5c0afd1ac0f2fd78d",
       "image": "parts/oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
       "dimensions_mm": [
         134.0,
         49.811,
         15.0
       ],
-      "key": "06dcf746573186a979fdf448",
+      "key": "068c54d63be019706da15da0",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Plate L 5 Width 1 Height 15 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
-      "image_sha256": "1e44226d5c4a1bba1ea35467d60171310ef28ccd9ae40ea2ce0ca87d65cf749c"
+      "image_sha256": "b1ceda7f9c2f3fe1b015d49905afe52a22082cb3e89bd4a59c58d75de64929d6"
     },
     {
       "id": "oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_increment",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_increment/3dpr.stl",
-      "source_sha256": "b6277195a92e7f591d5bfec7eb0859cb21aff5cfe57f1e5d80ef5b6f26a80913",
+      "source_sha256": "181ed89820473daa3a06ecc9f4011a1b1137cab73e2bc7b9b0f9246bf50ca0d2",
       "image": "parts/oobb_part_plate_l_5_width_1_height_15_mm_depth_180_degree_max_increment/3dpr_presentation.png",
       "dimensions_mm": [
         134.0,
         49.811,
         15.0
       ],
-      "key": "7f72cdfe761ce913501d24ad",
+      "key": "08a67c1978cbfbb1286029e9",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Plate L 5 Width 1 Height 15 Mm Depth 180 Degree Max Increment \u2014 Print layout",
-      "image_sha256": "936153ea0545963b039cc344bcbc9b2a2860d794967c79c4bcfeddec611981ea"
+      "image_sha256": "2baa777b4441cf42746ce6097084c0ca8eb4eba54739043123b9e6275aa55788"
     },
     {
       "id": "oobb_part_plate_l_5_width_1_height_15_mm_depth_90_degree_max_full_arc",
@@ -1391,37 +1391,37 @@
       "id": "oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_full_arc",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr.stl",
-      "source_sha256": "a982e49a9e03d640dc8570ff39c2e2da8784bbd9031d5706e9dea6792cf7bd07",
+      "source_sha256": "6b83ee114584a286bbfb3847d8b2cd99768b72a76dd2cf720006900fc0429c43",
       "image": "parts/oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_full_arc/3dpr_presentation.png",
       "dimensions_mm": [
         134.0,
         49.811,
         3.0
       ],
-      "key": "056eb2b9dcc40521ff069ddf",
+      "key": "ce51839944ee650e35559775",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Plate L 5 Width 1 Height 3 Mm Depth 180 Degree Max Full Arc \u2014 Print layout",
-      "image_sha256": "917d97637653da39d97fee76cfd2e2ef7a3751fad323e779cd0bf913c567007c"
+      "image_sha256": "9e1e65685ae540abab62f5de937452792c29f88d3bbfe3460e4a0ad614cdfcb8"
     },
     {
       "id": "oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_increment",
       "variant": "3dpr",
       "source": "parts/oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_increment/3dpr.stl",
-      "source_sha256": "6b17b28a4a5a4345bcb75fb859fe5582920d2f46a637a2b6bbecad18d2dce538",
+      "source_sha256": "bcd6e8f0b6ff2e635da9a43f28ea9edfc8f49127a339a74a19c2c595afd1421f",
       "image": "parts/oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_increment/3dpr_presentation.png",
       "dimensions_mm": [
         134.0,
         49.811,
         3.0
       ],
-      "key": "03fc29721bbf7b0559b9e8ed",
+      "key": "b15d4257c332d2d2b2997339",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Plate L 5 Width 1 Height 3 Mm Depth 180 Degree Max Increment \u2014 Print layout",
-      "image_sha256": "93021c88470769c5862230c39e448f6c6e4e12393bbc3a4846f15063e173f269"
+      "image_sha256": "a799edbb42559da55158a41222a6631883f53703b792dd90df7cb1c815ad4419"
     },
     {
       "id": "oobb_part_plate_l_5_width_1_height_3_mm_depth_90_degree_max_full_arc",

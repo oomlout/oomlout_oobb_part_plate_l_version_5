@@ -4,6 +4,12 @@ classification: oobb
 color: ''
 description_extra: ''
 description_main: 5_width_5_height_15_mm_depth_60_degree
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published OpenSCAD and STL from 0d5a1a87
+  family: upright
+  open_checks: Check the printed mounting holes and mating parts before use.
 height: 5
 manufacturer: ''
 name: plate_bracket_l
@@ -13,6 +19,14 @@ oobb_details:
   depth: 15
   height: 5
   oobb_name: plate_bracket_l
+  printed_pieces:
+  - index: 1
+    name: Upright bracket 5 x 5, 60 degrees, 15 mm
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   thickness: 15
   width: 5
 part_name: plate_bracket_l
@@ -35,4 +49,10 @@ taxonomy_8: ''
 taxonomy_9: ''
 thickness: 15
 type: part
+units:
+  angle: degrees
+  height: OOBB
+  radius: mm
+  thickness: mm
+  width: OOBB
 width: 5

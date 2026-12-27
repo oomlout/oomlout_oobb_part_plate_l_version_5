@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_increment
+index: 1
+role: plate
+name: Indexed angle base 5 positions, 180 degree sweep, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3shn9w_1
+  bip: https://oom.lt/bip/gentle_follow_giraffe_hobby_1
+  md5: https://oom.lt/md5/612b55_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_increment_1
+stl_sha256: bcd6e8f0b6ff2e635da9a43f28ea9edfc8f49127a339a74a19c2c595afd1421f
+scad_sha256: 1d68f542ea37caab6d07e45de16043ec90882e77386946dca2e5b2337fd5dbf9
+filament: 1
+quantity: 1
+png_sha256: d4963df447d1af3341b6740787151d492a548f97922d51b3a6246e1c7ad079f0

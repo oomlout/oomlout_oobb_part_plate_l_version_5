@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_7_width_4_height_3_mm_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "Right-angle L plate 7 x 4, 90 degrees, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/4bj2yx_1",
+      "bip": "https://oom.lt/bip/huge_skull_mango_arrive_1",
+      "md5": "https://oom.lt/md5/6eb95a_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_7_width_4_height_3_mm_depth_1"
+    },
+    "stl_sha256": "2cfd3750917ddcb8dc17553ebc814829d7453605f25ea82bb481cbcec8140c2a",
+    "scad_sha256": "01dffbd9d90357a240f1b4a77ec87bfb449abf7048f9fe645ea9a28b7bbbe6f5",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "0860bf1b69143b76d3e07a70e0b85596f8836ed700928902270b1296670d33bc"
+  }
+]

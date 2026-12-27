@@ -11,6 +11,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: rebuildmeltoccur
 bip_39_3_word_space: rebuild melt occur
 bip_39_3_word_underscore: rebuild_melt_occur
+bip_39_4_word_array:
+- rebuild
+- melt
+- occur
+- elevator
+bip_39_4_word_no_space: rebuildmeltoccurelevator
+bip_39_4_word_space: rebuild melt occur elevator
+bip_39_4_word_underscore: rebuild_melt_occur_elevator
 bip_39_full_array:
 - rebuild
 - melt
@@ -30,9 +38,16 @@ bip_39_full_space: rebuild melt occur elevator attend cat bright stock quit pyra
 bip_39_full_underscore: rebuild_melt_occur_elevator_attend_cat_bright_stock_quit_pyramid_style_creek
 classification: oobb
 color: ''
+corner_radius: 5
 description_extra: ''
 description_main: 8_width_5_height_15_mm_depth
 directory: parts/oobb_part_plate_l_8_width_5_height_15_mm_depth
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published OpenSCAD and STL from 0d5a1a87
+  family: standard
+  open_checks: Check the printed mounting holes and mating parts before use.
 height: 5
 id: oobb_part_plate_l_8_width_5_height_15_mm_depth
 id_no_class: part_plate_l_8_width_5_height_15_mm_depth
@@ -40,8 +55,8 @@ id_no_size: 8_width_5_height_15_mm_depth
 id_no_type: plate_l_8_width_5_height_15_mm_depth
 id_oobb: oobb_part_plate_l_8_width_5_height_15_mm_depth
 kwargs:
+  corner_radius: 5
   depth: 15
-  filter: ''
   generate_stl: false
   height: 5
   modes:
@@ -55,11 +70,11 @@ kwargs:
   overwrite: true
   thickness: 15
   typ: fast
-  type: default_plate_l
+  type: oomlout_oobb_part_plate_l_version_5_plate_l
   width: 8
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_8_width_5_height_15_mm_depth
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_8_width_5_height_15_mm_depth
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_8_width_5_height_15_mm_depth
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_8_width_5_height_15_mm_depth
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_8_width_5_height_15_mm_depth
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_8_width_5_height_15_mm_depth
 manufacturer: ''
 md5: b351566323f0e8478706b0afd5e35f19
 md5_10: b351566323
@@ -67,10 +82,11 @@ md5_10_upper: B351566323
 md5_5: b3515
 md5_5_upper: B3515
 md5_6: b35156
-md5_6_alpha: 6zvpy
-md5_6_alpha_upper: 6ZVPY
+md5_6_alpha: 6zvpyd
+md5_6_alpha_legacy: 6zvpy
+md5_6_alpha_upper: 6ZVPYD
 md5_6_upper: B35156
-name: plate_l
+name: Oobb Part Plate L 8 Width 5 Height 15 Mm Depth
 name_no_class: Part Plate L 8 Width 5 Height 15 Mm Depth
 name_no_size: 8 Width 5 Height 15 Mm Depth
 name_no_type: Plate L 8 Width 5 Height 15 Mm Depth
@@ -78,13 +94,23 @@ name_proper: Oobb Part Plate L 8 Width 5 Height 15 Mm Depth
 name_space: oobb part plate l 8 width 5 height 15 mm depth
 name_upper: OOBB PART PLATE L 8 WIDTH 5 HEIGHT 15 MM DEPTH
 oobb_details:
+  corner_radius: 5
   depth: 15
   height: 5
   oobb_name: plate_l
+  printed_pieces:
+  - index: 1
+    name: Right-angle L plate 8 x 5, 90 degrees, 15 mm
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   thickness: 15
   width: 8
 oobb_name: plate_l
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -92,9 +118,16 @@ oomlout_ai_roboclick_1:
     dict_data:
       classification: oobb
       color: ''
+      corner_radius: 5
       description_extra: ''
       description_main: 8_width_5_height_15_mm_depth
       directory: parts\oobb_part_plate_l_8_width_5_height_15_mm_depth
+      fabrication:
+        assembly: false
+        cut_stock: false
+        evidence: Published OpenSCAD and STL from 0d5a1a87
+        family: standard
+        open_checks: Check the printed mounting holes and mating parts before use.
       height: 5
       manufacturer: ''
       name: oobb_part_plate_l_8_width_5_height_15_mm_depth
@@ -102,11 +135,21 @@ oomlout_ai_roboclick_1:
       name_space: oobb part plate l 8 width 5 height 15 mm depth
       name_upper: OOBB PART PLATE L 8 WIDTH 5 HEIGHT 15 MM DEPTH
       oobb_details:
+        corner_radius: 5
         depth: 15
         height: 5
         oobb_name: plate_l
+        printed_pieces:
+        - index: 1
+          name: Right-angle L plate 8 x 5, 90 degrees, 15 mm
+          plate: 1
+          quantity: 1
+          role: plate
+          slot: 1
+          source: 3dpr
         thickness: 15
         width: 8
+      part_name: plate_l
       part_number: ''
       size: plate_l
       taxonomy_1: oobb
@@ -126,6 +169,12 @@ oomlout_ai_roboclick_1:
       taxonomy_9: ''
       thickness: 15
       type: part
+      units:
+        angle: degrees
+        height: OOBB
+        radius: mm
+        thickness: mm
+        width: OOBB
       url_chat: ''
       width: 8
     dict_data_files: {}
@@ -136,8 +185,9 @@ oomlout_ai_roboclick_1:
   file_test: label_oomp.pdf
   retries_until_complete: 0
 oomp_key: oomp_oobb_part_plate_l_8_width_5_height_15_mm_depth
+part_name: plate_l
 part_number: ''
-project_name: C:\gh\oomlout_oobb_part_plate_l_version_5
+project_name: oomlout_oobb_part_plate_l_version_5
 size: plate_l
 taxonomy_1: oobb
 taxonomy_10: ''
@@ -253,6 +303,14 @@ thing:
   bip_39_3_word_no_space: rebuildmeltoccur
   bip_39_3_word_space: rebuild melt occur
   bip_39_3_word_underscore: rebuild_melt_occur
+  bip_39_4_word_array:
+  - rebuild
+  - melt
+  - occur
+  - elevator
+  bip_39_4_word_no_space: rebuildmeltoccurelevator
+  bip_39_4_word_space: rebuild melt occur elevator
+  bip_39_4_word_underscore: rebuild_melt_occur_elevator
   bip_39_full_array:
   - rebuild
   - melt
@@ -279,6 +337,7 @@ thing:
       - -52.5
       - 0
       - 0
+      r: 5
       shape: rounded_rectangle
       size:
       - 14
@@ -292,6 +351,7 @@ thing:
       - 0
       - -30.0
       - 0
+      r: 5
       shape: rounded_rectangle
       size:
       - 119
@@ -1521,7 +1581,8 @@ thing:
         shape: cylinder
         type: negative
   components_objects:
-  - depth: 15
+  - corner_radius: 5
+    depth: 15
     filter: ''
     generate_stl: false
     height: 5
@@ -1536,13 +1597,15 @@ thing:
     - -52.5
     - 0
     - 0
+    radius: 5
     save_type: none
     shape: oobb_plate
     thickness: 15
     typ: fast
     type: positive
     width: 1
-  - depth: 15
+  - corner_radius: 5
+    depth: 15
     filter: ''
     generate_stl: false
     height: 1
@@ -1557,6 +1620,7 @@ thing:
     - 0
     - -30.0
     - 0
+    radius: 5
     save_type: none
     shape: oobb_plate
     thickness: 15
@@ -1564,6 +1628,7 @@ thing:
     type: positive
     width: 8
   - both_holes: true
+    corner_radius: 5
     depth: 15
     filter: ''
     generate_stl: false
@@ -1589,14 +1654,21 @@ thing:
     type: p
     width: 8
   components_string:
-  - oobb_plate_shape_positive_type_15_depth_-52.5_0_0_pos_fast_typ_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_false_oomp_run_false_generate_stl_project_oomp_mode_5_height_plate_l_oobb_name_15_thickness_1_width
-  - oobb_plate_shape_positive_type_15_depth_0_-30.0_0_pos_fast_typ_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_false_oomp_run_false_generate_stl_project_oomp_mode_1_height_plate_l_oobb_name_15_thickness_8_width
-  - oobb_holes_shape_p_type_15_depth_fast_typ_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_false_oomp_run_false_generate_stl_project_oomp_mode_5_height_plate_l_oobb_name_15_thickness_8_width_true_both_holes_'top'_'left'_holes
+  - oobb_plate_shape_positive_type_15_depth_-52.5_0_0_pos_fast_typ_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_false_oomp_run_false_generate_stl_project_oomp_mode_5_corner_radius_5_height_plate_l_oobb_name_15_thickness_1_width_5_radius
+  - oobb_plate_shape_positive_type_15_depth_0_-30.0_0_pos_fast_typ_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_false_oomp_run_false_generate_stl_project_oomp_mode_5_corner_radius_1_height_plate_l_oobb_name_15_thickness_8_width_5_radius
+  - oobb_holes_shape_p_type_15_depth_fast_typ_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_false_oomp_run_false_generate_stl_project_oomp_mode_5_corner_radius_5_height_plate_l_oobb_name_15_thickness_8_width_true_both_holes_'top'_'left'_holes
+  corner_radius: 5
   depth: 15
-  description: default plate l 8x5x15
+  description: oomlout oobb part plate l version 5 plate l 8x5x15
   description_extra: ''
   description_main: 8_width_5_height_15_mm_depth
   directory: parts/oobb_part_plate_l_8_width_5_height_15_mm_depth
+  fabrication:
+    assembly: false
+    cut_stock: false
+    evidence: Published OpenSCAD and STL from 0d5a1a87
+    family: standard
+    open_checks: Check the printed mounting holes and mating parts before use.
   height: 5
   height_mm: 74
   id: oobb_part_plate_l_8_width_5_height_15_mm_depth
@@ -1604,6 +1676,7 @@ thing:
   id_no_size: 8_width_5_height_15_mm_depth
   id_no_type: plate_l_8_width_5_height_15_mm_depth
   kwargs:
+    corner_radius: 5
     depth: 15
     filter: ''
     generate_stl: false
@@ -1620,11 +1693,11 @@ thing:
     save_type: none
     thickness: 15
     typ: fast
-    type: default_plate_l
+    type: oomlout_oobb_part_plate_l_version_5_plate_l
     width: 8
-  link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_8_width_5_height_15_mm_depth
-  link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_8_width_5_height_15_mm_depth
-  link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_8_width_5_height_15_mm_depth
+  link_github: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_8_width_5_height_15_mm_depth
+  link_main: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_8_width_5_height_15_mm_depth
+  link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_8_width_5_height_15_mm_depth
   manufacturer: ''
   md5: b351566323f0e8478706b0afd5e35f19
   md5_10: b351566323
@@ -1632,26 +1705,38 @@ thing:
   md5_5: b3515
   md5_5_upper: B3515
   md5_6: b35156
-  md5_6_alpha: 6zvpy
-  md5_6_alpha_upper: 6ZVPY
+  md5_6_alpha: 6zvpyd
+  md5_6_alpha_legacy: 6zvpy
+  md5_6_alpha_upper: 6ZVPYD
   md5_6_upper: B35156
-  name: plate_l
+  name: Oobb Part Plate L 8 Width 5 Height 15 Mm Depth
   name_no_class: Part Plate L 8 Width 5 Height 15 Mm Depth
   name_no_size: 8 Width 5 Height 15 Mm Depth
   name_no_type: Plate L 8 Width 5 Height 15 Mm Depth
   name_proper: Oobb Part Plate L 8 Width 5 Height 15 Mm Depth
-  name_short: Default Plate L 8x5x15 15 Depth
+  name_short: Oomlout Plate L Version 5 Plate L
   name_space: oobb part plate l 8 width 5 height 15 mm depth
-  name_text: Oobb Part Default Plate L 8 Width 5 Height 15 mm Depth 15 Depth
+  name_text: Oobb Part Oomlout Oobb Part Plate L Version 5 Plate L 8 Width 5 Height
+    15 mm Depth 15 Depth
   name_upper: OOBB PART PLATE L 8 WIDTH 5 HEIGHT 15 MM DEPTH
   oobb_details:
+    corner_radius: 5
     depth: 15
     height: 5
     oobb_name: plate_l
+    printed_pieces:
+    - index: 1
+      name: Right-angle L plate 8 x 5, 90 degrees, 15 mm
+      plate: 1
+      quantity: 1
+      role: plate
+      slot: 1
+      source: 3dpr
     thickness: 15
     width: 8
   oobb_name: plate_l
   oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
     actions:
     - command: text_jinja_template
       convert_to_pdf: false
@@ -1659,9 +1744,16 @@ thing:
       dict_data:
         classification: oobb
         color: ''
+        corner_radius: 5
         description_extra: ''
         description_main: 8_width_5_height_15_mm_depth
         directory: parts\oobb_part_plate_l_8_width_5_height_15_mm_depth
+        fabrication:
+          assembly: false
+          cut_stock: false
+          evidence: Published OpenSCAD and STL from 0d5a1a87
+          family: standard
+          open_checks: Check the printed mounting holes and mating parts before use.
         height: 5
         manufacturer: ''
         name: oobb_part_plate_l_8_width_5_height_15_mm_depth
@@ -1669,11 +1761,21 @@ thing:
         name_space: oobb part plate l 8 width 5 height 15 mm depth
         name_upper: OOBB PART PLATE L 8 WIDTH 5 HEIGHT 15 MM DEPTH
         oobb_details:
+          corner_radius: 5
           depth: 15
           height: 5
           oobb_name: plate_l
+          printed_pieces:
+          - index: 1
+            name: Right-angle L plate 8 x 5, 90 degrees, 15 mm
+            plate: 1
+            quantity: 1
+            role: plate
+            slot: 1
+            source: 3dpr
           thickness: 15
           width: 8
+        part_name: plate_l
         part_number: ''
         size: plate_l
         taxonomy_1: oobb
@@ -1693,6 +1795,12 @@ thing:
         taxonomy_9: ''
         thickness: 15
         type: part
+        units:
+          angle: degrees
+          height: OOBB
+          radius: mm
+          thickness: mm
+          width: OOBB
         url_chat: ''
         width: 8
       dict_data_files: {}
@@ -1703,7 +1811,9 @@ thing:
     file_test: label_oomp.pdf
     retries_until_complete: 0
   oomp_key: oomp_oobb_part_plate_l_8_width_5_height_15_mm_depth
+  part_name: plate_l
   part_number: ''
+  project_name: oomlout_oobb_part_plate_l_version_5
   short_name: ''
   size: plate_l
   taxonomy_1: oobb
@@ -1808,9 +1918,21 @@ thing:
   thickness: 15
   thickness_mm: 15
   type: part
+  units:
+    angle: degrees
+    height: OOBB
+    radius: mm
+    thickness: mm
+    width: OOBB
   url_chat: ''
   width: 8
   width_mm: 119
 type: part
+units:
+  angle: degrees
+  height: OOBB
+  radius: mm
+  thickness: mm
+  width: OOBB
 url_chat: ''
 width: 8

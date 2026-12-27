@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_8_width_7_height_15_mm_depth
+index: 1
+role: plate
+name: Right-angle L plate 8 x 7, 90 degrees, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/tdp3pg_1
+  bip: https://oom.lt/bip/belt_feed_tomorrow_soul_1
+  md5: https://oom.lt/md5/14ea97_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_8_width_7_height_15_mm_depth_1
+stl_sha256: 9da532f200c965fe5dddf34f1d104ab5685d9c404b70af83d7ca097ead4b8c6d
+scad_sha256: 42e5cda2c32519c71faaf616382f2a396d0491d6f41f65fd6e5b9f100559908e
+filament: 1
+quantity: 1
+png_sha256: 720a6421e79bf6dcc09f3164612e7a6a21dd9bf4f1b9eb32e1edfa9dda693a8f

@@ -1,11 +1,11 @@
 <!-- oobb-presentation:start -->
-# Oobb Part Plate Bracket L 5 Width 5 Height 15 Mm Depth 60 Degree
+# Upright bracket 5 x 5, 60 degrees, 15 mm
 
 AI-generated images and instructions. Errors possible.
 
 ## Summary
 
-Parametric OOBB L plates, upright brackets and angle variants for modular mounting.
+The second flange rises out of the base plane at 60°. The arms are 74 and 74 mm nominally. Use the supplied print orientation and check supports in the slicer.
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
@@ -46,6 +46,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: expandmeasurehat
 bip_39_3_word_space: expand measure hat
 bip_39_3_word_underscore: expand_measure_hat
+bip_39_4_word_array:
+- expand
+- measure
+- hat
+- divorce
+bip_39_4_word_no_space: expandmeasurehatdivorce
+bip_39_4_word_space: expand measure hat divorce
+bip_39_4_word_underscore: expand_measure_hat_divorce
 bip_39_full_array:
 - expand
 - measure
@@ -69,6 +77,12 @@ color: ''
 description_extra: ''
 description_main: 5_width_5_height_15_mm_depth_60_degree
 directory: parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published OpenSCAD and STL from 0d5a1a87
+  family: upright
+  open_checks: Check the printed mounting holes and mating parts before use.
 height: 5
 id: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree
 id_no_class: part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree
@@ -79,7 +93,6 @@ kwargs:
   angle: 60
   bracket_style: upright
   depth: 15
-  filter: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree
   generate_stl: false
   height: 5
   modes:
@@ -93,11 +106,11 @@ kwargs:
   overwrite: true
   thickness: 15
   typ: fast
-  type: C:\gh\oomlout_oobb_part_plate_l_version_5_plate_bracket_l
+  type: oomlout_oobb_part_plate_l_version_5_plate_bracket_l
   width: 5
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree
 manufacturer: ''
 md5: 50313da6200b08ea580c0b30092397d1
 md5_10: 50313da620
@@ -105,10 +118,11 @@ md5_10_upper: 50313DA620
 md5_5: '50313'
 md5_5_upper: '50313'
 md5_6: 50313d
-md5_6_alpha: 34n5p
-md5_6_alpha_upper: 34N5P
+md5_6_alpha: 34n5pf
+md5_6_alpha_legacy: 34n5p
+md5_6_alpha_upper: 34N5PF
 md5_6_upper: 50313D
-name: plate_bracket_l
+name: Oobb Part Plate Bracket L 5 Width 5 Height 15 Mm Depth 60 Degree
 name_no_class: Part Plate Bracket L 5 Width 5 Height 15 Mm Depth 60 Degree
 name_no_size: 5 Width 5 Height 15 Mm Depth 60 Degree
 name_no_type: Plate Bracket L 5 Width 5 Height 15 Mm Depth 60 Degree
@@ -121,10 +135,19 @@ oobb_details:
   depth: 15
   height: 5
   oobb_name: plate_bracket_l
+  printed_pieces:
+  - index: 1
+    name: Upright bracket 5 x 5, 60 degrees, 15 mm
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   thickness: 15
   width: 5
 oobb_name: plate_bracket_l
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -137,6 +160,12 @@ oomlout_ai_roboclick_1:
       description_extra: ''
       description_main: 5_width_5_height_15_mm_depth_60_degree
       directory: parts\oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree
+      fabrication:
+        assembly: false
+        cut_stock: false
+        evidence: Published OpenSCAD and STL from 0d5a1a87
+        family: upright
+        open_checks: Check the printed mounting holes and mating parts before use.
       height: 5
       manufacturer: ''
       name: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree
@@ -149,6 +178,14 @@ oomlout_ai_roboclick_1:
         depth: 15
         height: 5
         oobb_name: plate_bracket_l
+        printed_pieces:
+        - index: 1
+          name: Upright bracket 5 x 5, 60 degrees, 15 mm
+          plate: 1
+          quantity: 1
+          role: plate
+          slot: 1
+          source: 3dpr
         thickness: 15
         width: 5
       part_name: plate_bracket_l
@@ -171,6 +208,12 @@ oomlout_ai_roboclick_1:
       taxonomy_9: ''
       thickness: 15
       type: part
+      units:
+        angle: degrees
+        height: OOBB
+        radius: mm
+        thickness: mm
+        width: OOBB
       url_chat: ''
       width: 5
     dict_data_files: {}
@@ -183,7 +226,7 @@ oomlout_ai_roboclick_1:
 oomp_key: oomp_oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree
 part_name: plate_bracket_l
 part_number: ''
-project_name: C:\gh\oomlout_oobb_part_plate_l_version_5
+project_name: oomlout_oobb_part_plate_l_version_5
 size: plate_bracket_l
 taxonomy_1: oobb
 taxonomy_10: ''
@@ -300,6 +343,12 @@ taxonomy_8: ''
 taxonomy_9: ''
 thickness: 15
 type: part
+units:
+  angle: degrees
+  height: OOBB
+  radius: mm
+  thickness: mm
+  width: OOBB
 url_chat: ''
 width: 5
 ```
@@ -308,23 +357,25 @@ width: 5
 
 ## Parts
 
-Choose the required bracket or angle variant. The preview shows the actual exported geometry; mounting hardware is application-specific.
+[<img src="part_1/3dpr.png" alt="Upright bracket 5 x 5, 60 degrees, 15 mm" width="180">](part_1/)
+
+[Upright bracket 5 x 5, 60 degrees, 15 mm](part_1/) · Plate 1 · Slot 1 · [Code 34n5pf_1](https://oom.lt/a/34n5pf_1)
+
+[Print STL](part_1/3dpr.stl) · [OpenSCAD](part_1/3dpr.scad) · [Editable dimensions](../../config/part_details/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_60_degree/working.yaml) · [Build notes](README_AI.md) · [Label](label_oomp.svg)
 
 <!-- oobb-print-projects:start -->
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
 
-**[working.3mf](working.3mf)**
+**[working.3mf](working.3mf)** · Plate 1 · Oobb Part Plate Bracket L 5 Width 5 Height 15 Mm Depth 60 Degree · 1 piece
 
-| Plate | Design | Pieces | Print notes |
-| --- | --- | --- | --- |
-| 1 | Oobb Part Plate Bracket L 5 Width 5 Height 15 Mm Depth 60 Degree | 1 | Print one copy flat; longer plates may be rotated on the bed. |
+Keep the base on the bed and check support under the raised flange.
 
 [Plate details (YAML)](plates.yaml)
 <!-- oobb-print-projects:end -->
 
 ## Assembly
 
-Use the part metadata to select the dimensions and angle. Prepare the print-adjusted mesh in your slicer and check the intended fit before mounting.
+This is one printed component. Check the mounting pattern against the mating piece before fastening. Physical fit remains untested.
 <!-- oobb-presentation:end -->

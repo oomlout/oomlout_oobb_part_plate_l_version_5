@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree",
+    "index": 1,
+    "role": "plate",
+    "name": "Upright bracket 3 x 3, 60 degrees, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/osbhcx_1",
+      "bip": "https://oom.lt/bip/balance_cliff_employ_flight_1",
+      "md5": "https://oom.lt/md5/11a55d_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_bracket_l_3_width_3_height_15_mm_depth_60_degree_1"
+    },
+    "stl_sha256": "349f3400ebae4a21572870fa4e693e2473b80b9a94c653d988a518d298cedceb",
+    "scad_sha256": "2e14790ba36028766fddb5f029b7cadb5c0657c920096ac46cf34f4ba1ce014f",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "1d76f0290a6d70dbd22635adf3b4b6e67be5216dbb97f18c4115290c80234c86"
+  }
+]

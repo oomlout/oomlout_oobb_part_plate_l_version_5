@@ -1,0 +1,16 @@
+parent: oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_135_degree
+index: 1
+role: plate
+name: Upright bracket 5 x 5, 135 degrees, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/87b59y_1
+  bip: https://oom.lt/bip/split_thumb_kit_sustain_1
+  md5: https://oom.lt/md5/d23c2d_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_135_degree_1
+stl_sha256: c026c35e5d1f060639367b4482d186faf61155358d6dfbc25e8b628428ed9247
+scad_sha256: f2536417f2ff2e7542f956caf09227eba26e095aba6838e937e216817f1f4f09
+filament: 1
+quantity: 1
+png_sha256: b3a109e76371457641d442128102464626f12f256b0ceb2f0799d5db15abb574

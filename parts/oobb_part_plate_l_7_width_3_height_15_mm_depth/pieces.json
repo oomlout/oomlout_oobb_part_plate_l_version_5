@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_7_width_3_height_15_mm_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "Right-angle L plate 7 x 3, 90 degrees, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/239kmv_1",
+      "bip": "https://oom.lt/bip/culture_predict_polar_erupt_1",
+      "md5": "https://oom.lt/md5/359536_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_7_width_3_height_15_mm_depth_1"
+    },
+    "stl_sha256": "a4f6e18086fac8f381f0051df38a68cd516ca8e912562a679a6e7b6cedafbcca",
+    "scad_sha256": "3a9b1853830ed3010ed15fded1bedb04cf21372284a744df81179ddde16b3425",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "b10a7b74ba699f41c329d802a3c4a902773a38be8c641c996846209504b5484b"
+  }
+]

@@ -1,0 +1,13 @@
+# Slotted angle base 7 positions, 90 degree sweep, 3 mm
+
+The slot runs continuously from 15° to 75°. The M6 pivot is at the centre of the sweep. The M3 locking position is 37.5 mm from the pivot. A mating arm and fasteners are separate.
+
+[Source record](../../config/part_details/oobb_part_plate_l_7_width_1_height_3_mm_depth_90_degree_max_full_arc/working.yaml) · [Build guide](../../README_AI.md) · [Indexed print](part_1/)
+
+~~~powershell
+python action_make_all.py --filter oobb_part_plate_l_7_width_1_height_3_mm_depth_90_degree_max_full_arc --slice
+~~~
+
+Compare the [editable CAD](3dpr.scad), [print mesh](3dpr.stl) and [slicer report](plates.yaml). Run the full build after changing geometry to update the combined projects.
+
+Check the printed mounting holes and mating parts before use.

@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_9_width_6_height_3_mm_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "Right-angle L plate 9 x 6, 90 degrees, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/76x8lw_1",
+      "bip": "https://oom.lt/bip/reunion_plate_furnace_write_1",
+      "md5": "https://oom.lt/md5/b854c5_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_9_width_6_height_3_mm_depth_1"
+    },
+    "stl_sha256": "5fc7203e1ca7be883e60177c1a281b101c03fab63cebbebdb33c33f44773efbe",
+    "scad_sha256": "7707aba9ce8b45938b889628c6986d86e0bd86536dfd535814208dc80375735f",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "8e1f9638a1653f1c1d7eab3019f7ea35da68b16a00b39b807ed4ee10c12acbd4"
+  }
+]

@@ -1,11 +1,11 @@
 <!-- oobb-presentation:start -->
-# Oobb Part Plate L 6 Width 3 Height 15 Mm Depth
+# Right-angle L plate 6 x 3, 90 degrees, 15 mm
 
 AI-generated images and instructions. Errors possible.
 
 ## Summary
 
-Parametric OOBB L plates, upright brackets and angle variants for modular mounting.
+A flat right-angle plate on the 15 mm OOBB grid. Both legs have 5 mm corner radii. Thickness is 15 mm.
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
@@ -19,6 +19,7 @@ This is an entirely AI-generated coding project. The source code is largely unre
 
 | Field | Value |
 | --- | --- |
+| Corner Radius | 5 |
 | Depth | 15 |
 | Height | 3 |
 | Oobb Name | plate_l |
@@ -43,6 +44,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: thumbsincebubble
 bip_39_3_word_space: thumb since bubble
 bip_39_3_word_underscore: thumb_since_bubble
+bip_39_4_word_array:
+- thumb
+- since
+- bubble
+- victory
+bip_39_4_word_no_space: thumbsincebubblevictory
+bip_39_4_word_space: thumb since bubble victory
+bip_39_4_word_underscore: thumb_since_bubble_victory
 bip_39_full_array:
 - thumb
 - since
@@ -62,9 +71,16 @@ bip_39_full_space: thumb since bubble victory explain reform furnace harsh monst
 bip_39_full_underscore: thumb_since_bubble_victory_explain_reform_furnace_harsh_monster_fly_enhance_reason
 classification: oobb
 color: ''
+corner_radius: 5
 description_extra: ''
 description_main: 6_width_3_height_15_mm_depth
 directory: parts/oobb_part_plate_l_6_width_3_height_15_mm_depth
+fabrication:
+  assembly: false
+  cut_stock: false
+  evidence: Published OpenSCAD and STL from 0d5a1a87
+  family: standard
+  open_checks: Check the printed mounting holes and mating parts before use.
 height: 3
 id: oobb_part_plate_l_6_width_3_height_15_mm_depth
 id_no_class: part_plate_l_6_width_3_height_15_mm_depth
@@ -72,8 +88,8 @@ id_no_size: 6_width_3_height_15_mm_depth
 id_no_type: plate_l_6_width_3_height_15_mm_depth
 id_oobb: oobb_part_plate_l_6_width_3_height_15_mm_depth
 kwargs:
+  corner_radius: 5
   depth: 15
-  filter: ''
   generate_stl: false
   height: 3
   modes:
@@ -87,11 +103,11 @@ kwargs:
   overwrite: true
   thickness: 15
   typ: fast
-  type: default_plate_l
+  type: oomlout_oobb_part_plate_l_version_5_plate_l
   width: 6
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_6_width_3_height_15_mm_depth
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_6_width_3_height_15_mm_depth
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_plate_l_6_width_3_height_15_mm_depth
+link_github: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_6_width_3_height_15_mm_depth
+link_main: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_6_width_3_height_15_mm_depth
+link_redirect: https://github.com/oomlout/oomlout_oobb_part_plate_l_version_5/tree/main/parts/oobb_part_plate_l_6_width_3_height_15_mm_depth
 manufacturer: ''
 md5: e179247579d5096897934a8f4b3d2a59
 md5_10: e179247579
@@ -99,10 +115,11 @@ md5_10_upper: E179247579
 md5_5: e1792
 md5_5_upper: E1792
 md5_6: e17924
-md5_6_alpha: 8sppg
-md5_6_alpha_upper: 8SPPG
+md5_6_alpha: 8sppgx
+md5_6_alpha_legacy: 8sppg
+md5_6_alpha_upper: 8SPPGX
 md5_6_upper: E17924
-name: plate_l
+name: Oobb Part Plate L 6 Width 3 Height 15 Mm Depth
 name_no_class: Part Plate L 6 Width 3 Height 15 Mm Depth
 name_no_size: 6 Width 3 Height 15 Mm Depth
 name_no_type: Plate L 6 Width 3 Height 15 Mm Depth
@@ -110,13 +127,23 @@ name_proper: Oobb Part Plate L 6 Width 3 Height 15 Mm Depth
 name_space: oobb part plate l 6 width 3 height 15 mm depth
 name_upper: OOBB PART PLATE L 6 WIDTH 3 HEIGHT 15 MM DEPTH
 oobb_details:
+  corner_radius: 5
   depth: 15
   height: 3
   oobb_name: plate_l
+  printed_pieces:
+  - index: 1
+    name: Right-angle L plate 6 x 3, 90 degrees, 15 mm
+    plate: 1
+    quantity: 1
+    role: plate
+    slot: 1
+    source: 3dpr
   thickness: 15
   width: 6
 oobb_name: plate_l
 oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -124,9 +151,16 @@ oomlout_ai_roboclick_1:
     dict_data:
       classification: oobb
       color: ''
+      corner_radius: 5
       description_extra: ''
       description_main: 6_width_3_height_15_mm_depth
       directory: parts\oobb_part_plate_l_6_width_3_height_15_mm_depth
+      fabrication:
+        assembly: false
+        cut_stock: false
+        evidence: Published OpenSCAD and STL from 0d5a1a87
+        family: standard
+        open_checks: Check the printed mounting holes and mating parts before use.
       height: 3
       manufacturer: ''
       name: oobb_part_plate_l_6_width_3_height_15_mm_depth
@@ -134,11 +168,21 @@ oomlout_ai_roboclick_1:
       name_space: oobb part plate l 6 width 3 height 15 mm depth
       name_upper: OOBB PART PLATE L 6 WIDTH 3 HEIGHT 15 MM DEPTH
       oobb_details:
+        corner_radius: 5
         depth: 15
         height: 3
         oobb_name: plate_l
+        printed_pieces:
+        - index: 1
+          name: Right-angle L plate 6 x 3, 90 degrees, 15 mm
+          plate: 1
+          quantity: 1
+          role: plate
+          slot: 1
+          source: 3dpr
         thickness: 15
         width: 6
+      part_name: plate_l
       part_number: ''
       size: plate_l
       taxonomy_1: oobb
@@ -158,6 +202,12 @@ oomlout_ai_roboclick_1:
       taxonomy_9: ''
       thickness: 15
       type: part
+      units:
+        angle: degrees
+        height: OOBB
+        radius: mm
+        thickness: mm
+        width: OOBB
       url_chat: ''
       width: 6
     dict_data_files: {}
@@ -168,8 +218,9 @@ oomlout_ai_roboclick_1:
   file_test: label_oomp.pdf
   retries_until_complete: 0
 oomp_key: oomp_oobb_part_plate_l_6_width_3_height_15_mm_depth
+part_name: plate_l
 part_number: ''
-project_name: C:\gh\oomlout_oobb_part_plate_l_version_5
+project_name: oomlout_oobb_part_plate_l_version_5
 size: plate_l
 taxonomy_1: oobb
 taxonomy_10: ''
@@ -272,6 +323,12 @@ taxonomy_8: ''
 taxonomy_9: ''
 thickness: 15
 type: part
+units:
+  angle: degrees
+  height: OOBB
+  radius: mm
+  thickness: mm
+  width: OOBB
 url_chat: ''
 width: 6
 ```
@@ -280,23 +337,25 @@ width: 6
 
 ## Parts
 
-Choose the required bracket or angle variant. The preview shows the actual exported geometry; mounting hardware is application-specific.
+[<img src="part_1/3dpr.png" alt="Right-angle L plate 6 x 3, 90 degrees, 15 mm" width="180">](part_1/)
+
+[Right-angle L plate 6 x 3, 90 degrees, 15 mm](part_1/) · Plate 1 · Slot 1 · [Code 8sppgx_1](https://oom.lt/a/8sppgx_1)
+
+[Print STL](part_1/3dpr.stl) · [OpenSCAD](part_1/3dpr.scad) · [Editable dimensions](../../config/part_details/oobb_part_plate_l_6_width_3_height_15_mm_depth/working.yaml) · [Build notes](README_AI.md) · [Label](label_oomp.svg)
 
 <!-- oobb-print-projects:start -->
 ### Print plates
 
 Bambu Lab P1S · 0.4 mm nozzle · PLA
 
-**[working.3mf](working.3mf)**
+**[working.3mf](working.3mf)** · Plate 1 · Oobb Part Plate L 6 Width 3 Height 15 Mm Depth · 1 piece
 
-| Plate | Design | Pieces | Print notes |
-| --- | --- | --- | --- |
-| 1 | Oobb Part Plate L 6 Width 3 Height 15 Mm Depth | 1 | Print one copy flat; longer plates may be rotated on the bed. |
+Print one piece in the saved orientation.
 
 [Plate details (YAML)](plates.yaml)
 <!-- oobb-print-projects:end -->
 
 ## Assembly
 
-Use the part metadata to select the dimensions and angle. Prepare the print-adjusted mesh in your slicer and check the intended fit before mounting.
+This is one printed component. Check the mounting pattern against the mating piece before fastening. Physical fit remains untested.
 <!-- oobb-presentation:end -->

@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_l_5_width_1_height_3_mm_depth_90_degree_max_full_arc",
+    "index": 1,
+    "role": "plate",
+    "name": "Slotted angle base 5 positions, 90 degree sweep, 3 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/90evzf_1",
+      "bip": "https://oom.lt/bip/tragic_pepper_stomach_cycle_1",
+      "md5": "https://oom.lt/md5/e6f45f_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_l_5_width_1_height_3_mm_depth_90_degree_max_full_arc_1"
+    },
+    "stl_sha256": "c5a5dfeb1823da263fdba4f42aba4f39ac1e68bc0f52804befde0eddc1e6558a",
+    "scad_sha256": "fbcd4bf6e3692c513afe694b938e9c21637953602cac971751871e53144f3890",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "3376b2cfeca3fea597bd00fe16423bc2567339b796a752f0c85a6dd008199c2d"
+  }
+]

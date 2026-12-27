@@ -1,0 +1,21 @@
+[
+  {
+    "parent": "oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_120_degree",
+    "index": 1,
+    "role": "plate",
+    "name": "Upright bracket 5 x 5, 120 degrees, 15 mm",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/8yvoxl_1",
+      "bip": "https://oom.lt/bip/total_travel_fox_violin_1",
+      "md5": "https://oom.lt/md5/e5dcf1_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth_120_degree_1"
+    },
+    "stl_sha256": "308f6016dedb7be1dd64e5ce71823fef5377e8eccbe26e91c4e285f42846274b",
+    "scad_sha256": "57fb01809633d41730f401999ba4181e6c565c57a7cb937b1cf7668f136eb7d9",
+    "filament": 1,
+    "quantity": 1,
+    "png_sha256": "4cd4cfe34615d9c3ba9f092e65fb705ed2f01b577201bf72889efc02591ec426"
+  }
+]

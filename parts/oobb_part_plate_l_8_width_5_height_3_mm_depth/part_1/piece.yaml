@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_8_width_5_height_3_mm_depth
+index: 1
+role: plate
+name: Right-angle L plate 8 x 5, 90 degrees, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7xxsdu_1
+  bip: https://oom.lt/bip/slide_list_industry_glad_1
+  md5: https://oom.lt/md5/cb904d_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_8_width_5_height_3_mm_depth_1
+stl_sha256: bef2620fa9705aaa5a2bb04871cadee72f98d9a069f9688b3f732ed77d92866d
+scad_sha256: d3b0d0ab909ba454068d4496c27272b642db7005a73235530bc28a47de3af352
+filament: 1
+quantity: 1
+png_sha256: 07ab570c73f7451879f70d9fca401e6cafa92475aa248989b8f524cc00ec245b

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_full_arc
+index: 1
+role: plate
+name: Slotted angle base 5 positions, 180 degree sweep, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6a6d6u_1
+  bip: https://oom.lt/bip/patient_chair_pact_budget_1
+  md5: https://oom.lt/md5/a104ba_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_5_width_1_height_3_mm_depth_180_degree_max_full_arc_1
+stl_sha256: 6b83ee114584a286bbfb3847d8b2cd99768b72a76dd2cf720006900fc0429c43
+scad_sha256: 357913602ec4119592270b19fc4baa5355437a20c279f70539296e510f42e9bf
+filament: 1
+quantity: 1
+png_sha256: 3f183e61145fa423dcfd9554e57df0a86abfac75734c714083be5d74259a8b41

@@ -1,0 +1,16 @@
+parent: oobb_part_plate_l_9_width_9_height_3_mm_depth
+index: 1
+role: plate
+name: Right-angle L plate 9 x 9, 90 degrees, 3 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3j7mmh_1
+  bip: https://oom.lt/bip/action_cactus_long_legal_1
+  md5: https://oom.lt/md5/028402_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_l_9_width_9_height_3_mm_depth_1
+stl_sha256: d776fa7387783fa523dc54f4e7bf4692b9e2f858bd43f3d7fc137dc25cdf2696
+scad_sha256: 401b1e64a667cad6967a6251af3569e9fed97ad6e0f119d07ccf89cecd7550be
+filament: 1
+quantity: 1
+png_sha256: ecd868638a88421ffbcb15735de93313b85232a0dbc53df5e3abdd19a7e2067f

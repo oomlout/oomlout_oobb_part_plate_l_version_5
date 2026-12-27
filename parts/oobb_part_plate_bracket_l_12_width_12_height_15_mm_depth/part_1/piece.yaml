@@ -1,0 +1,16 @@
+parent: oobb_part_plate_bracket_l_12_width_12_height_15_mm_depth
+index: 1
+role: plate
+name: Upright bracket 12 x 12, 90 degrees, 15 mm
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/8kah5q_1
+  bip: https://oom.lt/bip/swarm_space_hunt_flash_1
+  md5: https://oom.lt/md5/db7a09_1
+  oomp: https://oom.lt/oomp/oobb_part_plate_bracket_l_12_width_12_height_15_mm_depth_1
+stl_sha256: f5ff8ea807cda49205af17613def0b03e6f1872d9326d8225dcf9cc2deff7535
+scad_sha256: b0845a86d0b59951cfb26ac82ae59ea7c0292ad0dfd01d3d267d50adaf19b8e5
+filament: 1
+quantity: 1
+png_sha256: 4cc22ebb6fe94a4319c5b6cb83f63e9fd82b8d97f61dd7c8d3f3e444d1f3c962

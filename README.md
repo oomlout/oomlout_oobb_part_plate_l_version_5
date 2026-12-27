@@ -8,11 +8,11 @@ Join two faces with an OOBB L plate. Choose a flat L for a coplanar joint or an 
 
 [![a shelf corner](showcase/in-use.jpg)](showcase/workshop.blend)
 
-*A 5 × 5 upright bracket sits under a shelf. The horizontal arm meets the board and the vertical arm follows the upright. The wood is illustrative.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+*Two 5 × 5 upright brackets connect the black base plate to the yellow upright. Both rows of M6 bolts are set back from the inside corner for head and driver clearance.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
 
 **Before you print** — Check the included angle and the distance from the corner to each fastener. Allow space for the driver.
 
-[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · AI-generated CAD illustration. Check physical fit before use.
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [Scene models and hardware](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
 <!-- workshop:end -->
 
 [Choose a design](#choose-a-design) · [Regeneration notes](README_AI.md)

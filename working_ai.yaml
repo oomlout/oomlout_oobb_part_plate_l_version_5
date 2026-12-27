@@ -10,8 +10,8 @@ project:
     alt: a shelf corner
     image: showcase/in-use.jpg
     file: showcase/workshop.blend
-    caption: A 5 × 5 upright bracket sits under a shelf. The horizontal arm meets the board and the vertical arm
-      follows the upright. The wood is illustrative.
+    caption: Two 5 × 5 upright brackets connect the black base plate to the yellow upright. Both rows of M6 bolts
+      are set back from the inside corner for head and driver clearance.
   check: Check the included angle and the distance from the corner to each fastener. Allow space for the driver.
   links:
     - label: Example design
@@ -25,6 +25,8 @@ project:
   credits:
     - label: OOBB system
       url: https://github.com/oomlout/oomlout_oobb_version_5
+    - label: Scene models and hardware
+      path: showcase/SOURCES.md
   notice: AI-generated CAD illustration. Check physical fit before use.
 
 part:

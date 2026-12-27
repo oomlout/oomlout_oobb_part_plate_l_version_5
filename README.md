@@ -1,6 +1,20 @@
 <!-- oobb-presentation:start -->
 # OOBB L plates
 
+<!-- workshop:start -->
+Join two faces with an OOBB L plate. Choose a flat L for a coplanar joint or an upright bracket for a change of plane.
+
+[Example design](parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth/) · [Print project](parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth/working.3mf) · [Print layout](parts/oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth/3dpr.stl) · [Browse sizes](navigation_oobb/)
+
+[![a shelf corner](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*A 5 × 5 upright bracket sits under a shelf. The horizontal arm meets the board and the vertical arm follows the upright. The wood is illustrative.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Check the included angle and the distance from the corner to each fastener. Allow space for the driver.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 [Choose a design](#choose-a-design) · [Regeneration notes](README_AI.md)
 
 Parametric OOBB L plates, upright brackets and angle variants for modular mounting.

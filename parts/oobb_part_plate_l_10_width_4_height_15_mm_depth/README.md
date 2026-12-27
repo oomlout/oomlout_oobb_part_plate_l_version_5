@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Right-angle L plate 10 x 4, 90 degrees, 15 mm
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 AI-generated images and instructions. Errors possible.
 
 ## Summary

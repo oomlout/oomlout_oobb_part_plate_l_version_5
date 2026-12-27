@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Slotted angle base 9 positions, 90 degree sweep, 3 mm
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 AI-generated images and instructions. Errors possible.
 
 ## Summary

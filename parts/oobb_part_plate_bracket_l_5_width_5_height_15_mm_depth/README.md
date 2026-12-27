@@ -2,6 +2,10 @@
 # Upright bracket 5 x 5, 90 degrees, 15 mm
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
+**Before you print** — Check the included angle and the distance from the corner to each fastener. Allow space for the driver.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

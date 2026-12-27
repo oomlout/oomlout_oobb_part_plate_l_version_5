@@ -2,6 +2,8 @@
 # Indexed angle base 9 positions, 180 degree sweep, 3 mm
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

@@ -41,7 +41,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_plate_bracket_l_5_width_5_height_15_mm_depth` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Measure the included angle, both arm lengths and the hole row facing each mating surface. Check the printed mounting holes and mating parts before use.
+**Check the result** — Measure the included angle, both arm lengths and the hole row facing each mating surface. Check the included angle and the distance from the corner to each fastener. Allow space for the driver. Check the printed mounting holes and mating parts before use.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [First of 1 indexed pieces](part_1/)
 <!-- workshop:end -->

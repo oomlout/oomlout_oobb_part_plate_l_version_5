@@ -2,6 +2,8 @@
 # Right-angle L plate 8 x 5, 90 degrees, 15 mm
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 
